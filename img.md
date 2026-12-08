@@ -88,7 +88,23 @@ Events:
 2. Independence Day: <img width="818" height="432" alt="image" src="https://github.com/user-attachments/assets/782fde94-b775-4437-a800-93854e80d0ca" />
 
 NSS Comittee Members:
+Lead by Faculty Coordinator: Viram Pandey Sir and Suprit Narvankar maam
 1. NSS Head- Rajesh Rastogi <img width="251" height="207" alt="image" src="https://github.com/user-attachments/assets/ddf8a04d-ca55-44e2-b8bd-78fdfa57f070" />
+2. NSS Head- Janhavi Marathe <img width="138" height="143" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/6aaeac01-adeb-4f16-94b1-6d4bfba127f3" />
+
+Aavishkar Comittee Members:
+Project 1: A Community-Driven Framework for Traceable Urban Waste Reporting and Resolution in Vasai-Virar: Worked upon by Sham Kasre and Janhavi Marathe
+Project 2: Cyber Physical Platform for Precision Farming in South Maharashtra (पश्चिम महाराष्ट्र आणि मराठवाडा): Worked upon by Purva Shinde and Aqdas Ansari
+Project 3: CIVYANTRA: An Intelligent Digital Ecosystem for Construction Stakeholder Integration and Workforce Coordination: Worked upon by Pratik Poojary, Rajesh Rastogi, Aakash Gupta.
+Lead By Faculty Coordinator: Apoorva Sawant maam and Sahil Sawant Sir
+1.Aavishkar head- Soham Kasare: <img width="115" height="109" alt="Untitled design (9)" src="https://github.com/user-attachments/assets/b7fc6500-2dc3-405c-96eb-c16188916b8e" />
+2. Aavishkar head- Purva shinde: <img width="91" height="114" alt="Untitled design (10)" src="https://github.com/user-attachments/assets/9dcd41c3-e1c8-452c-9994-ef28cdf20dbd" />
+3. Rajesh Rastogi: <img width="162" height="179" alt="Untitled design (4)" src="https://github.com/user-attachments/assets/7d23925b-ab23-4819-9e1f-f63eb4afc3b6" />
+4. Aakash Gupta: <img width="162" height="179" alt="Untitled design (5)" src="https://github.com/user-attachments/assets/074229c4-4641-4972-bc28-4f8353586e5f" />
+5. Aqdas Ansari: <img width="162" height="179" alt="Untitled design (6)" src="https://github.com/user-attachments/assets/1ff32a83-0b4b-4ca4-a0a0-d2cf602310cf" />
+6. Pratik Poojary: <img width="162" height="158" alt="Untitled design (7)" src="https://github.com/user-attachments/assets/0f052b04-9d24-4293-b3e9-ad7893de1845" />
+7: Janhavi Marathe<img width="138" height="143" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/914fdd47-0927-42f0-8f3b-d342182a776a" />
+
 
 NSS Events: 
 1. Blood Donation Camp at Mira Road Station: <img width="806" height="407" alt="image" src="https://github.com/user-attachments/assets/d128a6e9-a24c-46d5-828c-07be6ffe4ace" />
