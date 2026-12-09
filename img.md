@@ -154,6 +154,30 @@ Events Conducted:
 <img width="756" height="750" alt="bloodd1" src="https://github.com/user-attachments/assets/65156144-cc65-4cae-a702-83cdb05b6477" />
 <img width="802" height="805" alt="bloodd6" src="https://github.com/user-attachments/assets/f3b7bbe4-d88e-447b-828b-94b4d31391cf" />
 
+Sports Cell
+lead by Prof. Shivam Shukla, 
+
+Proud moment for our college! Our students participated in two intercollegiate sports events organised under AIKYAM FEST at Dr. Antonio Da Silva College of Commerce, Dadar, and proudly secured Second Prize in both events! 🥈🥈
+A team of 5 talented students represented our college, led by our Sports Head, Daksh Ramani.
+Congratulations to all the participants for their dedication, sportsmanship, teamwork and outstanding performance. Your achievement has made our institution proud! 👏🔥
+<img width="847" height="635" alt="image" src="https://github.com/user-attachments/assets/eaccebf9-f3a8-43cf-8f0d-e46433661d8b" />
+
+events conducted:
+1. Carrom organised on 21st September 2026:
+   <img width="1152" height="641" alt="carrom3" src="https://github.com/user-attachments/assets/00ea21ed-3162-42fb-8ef8-4d6e662debf4" />
+<img width="1008" height="667" alt="carrom4" src="https://github.com/user-attachments/assets/01f8abf5-dbaf-4a32-af9e-35c23e99f455" />
+<img width="973" height="646" alt="carrom5" src="https://github.com/user-attachments/assets/c65ae939-46af-4297-bcf5-13b5df4884c7" />
+<img width="602" height="816" alt="carrom1" src="https://github.com/user-attachments/assets/39f9b6ef-2b50-40d9-8814-28cf48ebda0c" />
+<img width="362" height="642" alt="carrom2" src="https://github.com/user-attachments/assets/a60f1018-ecd4-48f5-a5bf-cc95fceea871" />
+2. Chess organised on 21st September 2026:
+   <img width="895" height="668" alt="chess1" src="https://github.com/user-attachments/assets/8181da64-d4f8-4bf6-a606-6ae644208d0e" />
+<img width="501" height="668" alt="chess2" src="https://github.com/user-attachments/assets/e51cdd9c-d9ac-42d7-884e-080ce60fb68d" />
+<img width="1002" height="672" alt="chess3" src="https://github.com/user-attachments/assets/3d7e899e-8649-4d3c-bc3f-91d3b5ebded5" />
+3. Free Fire organised on 05 November 2026: <img width="492" height="732" alt="Screenshot 2026-12-09 134504" src="https://github.com/user-attachments/assets/4a39c06d-f566-4a9d-b1c0-a5797169da45" />
+4. BGMI Competition to be organised on 15th December: <img width="465" height="698" alt="Screenshot 2026-12-09 134530" src="https://github.com/user-attachments/assets/728b36d9-a2b5-4dce-82e5-4c41a91333e4" />
+5. Football Tournament organised on 06 November 2026: <img width="493" height="728" alt="Screenshot 2026-12-09 134441" src="https://github.com/user-attachments/assets/9eae49e9-481c-4f0f-84ea-59d11ac092f9" />
+
+  
 
 
 
