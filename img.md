@@ -17,17 +17,23 @@ Teavhers:
 2. Suprit Narvankar: <img width="275" height="292" alt="image" src="https://github.com/user-attachments/assets/903324a8-ad48-41c1-97f3-add8afb06491" />
 3. Shivam Shukla: <img width="255" height="292" alt="image" src="https://github.com/user-attachments/assets/3bc69014-5317-4a8a-98b1-e0d72ceb2a68" />
 4. Simran Hussain: <img width="251" height="292" alt="image" src="https://github.com/user-attachments/assets/9d474017-e3c3-41c5-b5df-efce3252259b" />
-5. Vikram Pandey: <img width="242" height="293" alt="image" src="https://github.com/user-attachments/assets/1873d209-6150-4be8-9875-2a1266538952" />
+5. Vikram Pandey: <img width="576" height="711" alt="image" src="https://github.com/user-attachments/assets/5e74d758-9ba6-44e1-a0af-d0775f51802d" />
 6. vishwa Parmar: <img width="266" height="297" alt="image" src="https://github.com/user-attachments/assets/9e476538-3234-4875-8563-bf687c3cb497" />
 7. Neha Takwani: <img width="283" height="300" alt="image" src="https://github.com/user-attachments/assets/75ed652f-a3a0-49a5-8f5c-06c4a305f3f7" />
 8. Apoorva Sawant: <img width="265" height="298" alt="image" src="https://github.com/user-attachments/assets/ee8c8e8d-7992-474a-ad2c-f9e92867d7d6" />
-9. Ritika manjhiyani: <img width="230" height="302" alt="image" src="https://github.com/user-attachments/assets/ae0aacea-a726-4b72-9260-b42b92648524" />
+9. Ritika manjhiyani: <img width="413" height="531" alt="image" src="https://github.com/user-attachments/assets/24c796cc-31ce-47f6-90ae-ac9dbcc1eb37" />
+
 10. Sahil Sawant: <img width="236" height="307" alt="image" src="https://github.com/user-attachments/assets/80c870f1-f460-4640-b731-cd9c479b785b" />
 11. Laxmi Pandey: <img width="266" height="300" alt="image" src="https://github.com/user-attachments/assets/c85bb45f-cfa6-481e-90b9-570242d3144b" />
 12. Manoj Thakur: <img width="265" height="298" alt="image" src="https://github.com/user-attachments/assets/c64de0b7-47b7-44bc-9f48-91d779ff0f18" />
 13: Dr. nitin Sharma: <img width="267" height="300" alt="image" src="https://github.com/user-attachments/assets/5e868cc9-2270-4b44-8d11-3c42cd79a3fe" />
+14: Akshata Ambedkar: <img width="987" height="1080" alt="11" src="https://github.com/user-attachments/assets/02c222b3-1636-46fc-9b10-393049438b8b" />
+
 Non teaching Staff:
-1. Gaurav Maru: <img width="377" height="425" alt="image" src="https://github.com/user-attachments/assets/d7e3a994-aba1-4ec8-a7c3-510f2a6d6e57" />
+1. Gaurav Maru: Lab In Charge:  <img width="377" height="425" alt="image" src="https://github.com/user-attachments/assets/d7e3a994-aba1-4ec8-a7c3-510f2a6d6e57" />
+2. Pranali Waghmare: Librarian: <img width="1029" height="1326" alt="16" src="https://github.com/user-attachments/assets/1b7d1ed0-8d9f-4c7d-b130-3ecfbd1538dc" />
+3. Sneha Gill: Admin Office Staff :<img width="1080" height="1920" alt="17" src="https://github.com/user-attachments/assets/481a07d3-aaf4-4342-b961-0020582e20a3" />
+
 
 Events in Wilfred:
 1. Garba Nights: <img width="448" height="287" alt="image" src="https://github.com/user-attachments/assets/379f0979-babb-4d87-9dcb-37072b48aab7" /> GARBA
@@ -105,6 +111,44 @@ Lead By Faculty Coordinator: Apoorva Sawant maam and Sahil Sawant Sir
 6. Pratik Poojary: <img width="162" height="158" alt="Untitled design (7)" src="https://github.com/user-attachments/assets/0f052b04-9d24-4293-b3e9-ad7893de1845" />
 7: Janhavi Marathe<img width="138" height="143" alt="Untitled design (8)" src="https://github.com/user-attachments/assets/914fdd47-0927-42f0-8f3b-d342182a776a" />
 
+Research Cell:
+Founded Under Leadership of Prof. Sujata Yadav, and led by Faculty Coordinators: Prof. Apoorva Sawant and Prof. Sahil Sawant. 
+Aavishkar 2026 Competition happened in S.K. College Nerul, our contingent participated in the Research Competition.: <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/c36bcd7c-1fb9-4faa-b217-f33ba4587c98" />
+Projects Undertaken:
+1. Swaccha Disha: <img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/04993306-1761-4fac-a015-5cc6b72e8310" /> Urban cleanliness complaints require more than reporting; they demand clear accountability, timely action, and verified resolution. SWACHH DISHA is a browser-based web application prototype designed to streamline community-driven waste reporting through a role-based complaint management workflow. The system provides four dedicated interfaces: Citizen, Area Host, Collector, and Admin, enabling coordinated management of complaints through a structured lifecycle: New→ Assigned → Working Cleaned. The methodology involved identifying gaps in complaint hand-offs, defining role-specific responsibilities, developing the prototype using HTML, CSS, and JavaScript, and evaluating its workflow through functional test scenarios. Citizens can submit complaints with live photographs, GPS coordinates, and timestamps. An image-hash-based similarity check identifies potentially duplicate open complaints. Collectors can update task progress and submit completion evidence, while Area Hosts and Administrators monitor assignments and dashboard indicators. Currently, the prototype stores complaint records using browser local storage. Its primary cocacbution is a structured and traceable complaint-resolution workflow that connects citizens, collection personnel, and administrators. However, its effectiveness in real-world field conditions has not yet been established. Future work will involve a ward-level pilot study to evaluate response time, closure time, overdue complaints, re-opening rates, and user feedback, followed by deployment using a secure, shared backend. keywords: Urban Waste Management, Role-Based Workflow, GPS-Enabled Reporting, Duplicate Complaint Detection. Complaint Traceability
+2. Krishi Vision: <img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/a140a876-9f2a-427c-9a53-c73e4d6909a6" /> Small-scale farmers often face challenges in crop management, disease detection, land measurement, and financial transparency. To address these issues, Krishi Vision introduces an integrated Cyber-Physical System for precision agriculture. It combines Al-based plant disease detection, crop yield prediction, digital land measurement, and Kisan Rakshak for voice-based loan auditing and group debt tracking. The system achieved 91.4% disease detection accuracy, an R² score of 0.89 for yield prediction, and less than 1.2% variation in land measurement conversions. Krishi Vision aims to make farming more efficient, transparent, and technology-driven while strengthening farmers' cooperation and decision-making. keywords: Precision Agriculture, Smart Farming. Artificial Intelligence, Plant Disease Detection, Crop Yield Prediction, GeoJSON, Financial Transparency, Cooperative Farming
+3. CivYantra: <img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/c702fe56-3a23-42d8-9919-7eae3969070d" /> Construction projects often suffer from fragmented communication, paper records, and manual follow-ups, leading to delayed updates, inaccurate attendance, and poor material tracking. CIVYANTRA is an intelligent, web-based platform that connects owners, engineers, contractors, suppliers, and workers in one centralized ecosystem. Developed using a five-stage methodology, the system integrates seven stakeholder modules with one unified dashboard for real-time project visibility. It digitizes five major manual processes: task assignment, attendance recording, material monitoring, issue reporting, and progress tracking. By reducing repetitive administrative work, CIVYANTRA improves transparency, accountability, and decision-making, offering a scalable foundation for future mobile access and analytics support. keywords: Construction workforce management, Stakeholder integration, Web-based digital ecosystem, Task and attendance tracking, Material-stock monitoring, Real-time project monitoring.
+Ongoing Collaboration with E-MC2 Labs and CDRC at VJTI, where students are working on applications of Artificial Intelligence, Internet of Things and Power Systems: <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7e2fe4aa-bb48-459c-bf4b-05d32f7e3247" />
+
+
+
+
+
+
+
+Cultural Cell:
+<img width="583" height="407" alt="august1" src="https://github.com/user-attachments/assets/72c3d501-d251-4133-9848-1dc59e39a4c0" />
+<img width="533" height="382" alt="February2" src="https://github.com/user-attachments/assets/6137ab7e-2230-4116-ba8b-54539f890892" />
+<img width="545" height="245" alt="February1" src="https://github.com/user-attachments/assets/27f7e5cf-ef97-4286-b3fe-06c62eda3a29" />
+<img width="636" height="460" alt="january6" src="https://github.com/user-attachments/assets/26013e43-624c-4a1c-8faa-37fb8ee3c8c7" />
+<img width="637" height="452" alt="january5" src="https://github.com/user-attachments/assets/f92e68f3-58aa-4b25-bdfc-50bf630d1676" />
+<img width="612" height="346" alt="january4" src="https://github.com/user-attachments/assets/4b92506d-f09e-4266-9f8d-d2d4ee2cd076" />
+<img width="535" height="667" alt="january3" src="https://github.com/user-attachments/assets/6d710667-5809-4c91-ab28-6eb895a0cc0a" />
+<img width="592" height="365" alt="january2" src="https://github.com/user-attachments/assets/0fb290de-890c-459a-b43f-f6ee277619cd" />
+<img width="597" height="386" alt="January1" src="https://github.com/user-attachments/assets/a9b69247-d601-404d-a101-6daecd734512" />
+<img width="525" height="658" alt="December4" src="https://github.com/user-attachments/assets/8e26bab0-0712-41e7-a17a-693dc5d53514" />
+<img width="523" height="622" alt="December3" src="https://github.com/user-attachments/assets/a3eb9181-80c5-4ab9-a756-12c93e547264" />
+<img width="486" height="595" alt="December2" src="https://github.com/user-attachments/assets/718f7556-f482-431a-a75d-6ff1ad434dbb" />
+<img width="652" height="483" alt="December1" src="https://github.com/user-attachments/assets/00a71e8d-722f-475f-a049-27d9fa310d3f" />
+<img width="607" height="418" alt="November3" src="https://github.com/user-attachments/assets/0b22fd2b-79f3-464a-8b58-4d4216e5136c" />
+<img width="582" height="431" alt="Novemebr2" src="https://github.com/user-attachments/assets/fc59cab0-02a8-48d2-a867-c13b21cd7146" />
+<img width="651" height="495" alt="November1" src="https://github.com/user-attachments/assets/16929996-a30b-41ef-88f0-70db03433e1a" />
+<img width="495" height="493" alt="October1" src="https://github.com/user-attachments/assets/9f4d9d91-250f-4755-b819-fd4cf55d7c02" />
+<img width="616" height="473" alt="October2" src="https://github.com/user-attachments/assets/483d611a-66c0-4580-81de-eb3fe36161fe" />
+<img width="590" height="442" alt="september2" src="https://github.com/user-attachments/assets/8bd1e660-5fc0-4d71-afbc-872cf7143504" />
+<img width="580" height="430" alt="september1" src="https://github.com/user-attachments/assets/fb4ea902-3895-4dd5-b2f6-5f3350a037a3" />
+<img width="581" height="426" alt="august2" src="https://github.com/user-attachments/assets/d981c3df-3407-4a10-b1c8-2eaa2fd0141b" />
+<img width="403" height="455" alt="February3" src="https://github.com/user-attachments/assets/d196f66e-fb19-45e7-972a-cf5b6eccde0c" />
 
 NSS Events: 
 1. Blood Donation Camp at Mira Road Station: <img width="806" height="407" alt="image" src="https://github.com/user-attachments/assets/d128a6e9-a24c-46d5-828c-07be6ffe4ace" />
