@@ -4505,13 +4505,33 @@
             },
             'examination': {
                 label: 'Examination Cell',
-                badge: 'Assessment & Evaluation',
+                badge: 'Assessment & Evaluation • AY 2026-27',
                 icon: 'fa-solid fa-file-signature',
                 title: 'Examination & Evaluation Cell',
                 subtitle: 'Ensuring fair, transparent, and timely conduct of internal assessments, semester examinations, and University of Mumbai results.',
-                coordinator: 'Prof. Dewang Ashar (Chief Conductor of Examinations)',
+                coordinator: 'Prof. Dewang Ashar (Chief Exam Coordinator)',
                 email: 'exams@stwilfredscollege.com',
                 overview: 'The Examination Cell manages the entire lifecycle of continuous internal evaluation (CIE) and semester-end examinations strictly in compliance with University of Mumbai ordinances and NEP 2020 credit evaluation guidelines.',
+                notices2026: [
+                    {
+                        number: '01',
+                        title: 'Examination Notice 1 – Academic Year 2026-27',
+                        subtitle: 'Official Examination Circular & Schedule Guidelines (AY 2026-27)',
+                        url: 'https://drive.google.com/file/d/1JjydTDDL_ZvZfN-elLoUZfSpoF2BMwWl/view?usp=sharing'
+                    },
+                    {
+                        number: '02',
+                        title: 'Examination Notice 2 – Academic Year 2026-27',
+                        subtitle: 'Assessment Rules, Hall Ticket & Evaluation Instructions (AY 2026-27)',
+                        url: 'https://drive.google.com/file/d/1eg_juXrDlVppmwtlvbFA0odokL7wNYIS/view?usp=sharing'
+                    },
+                    {
+                        number: '03',
+                        title: 'Examination Notice 3 – Academic Year 2026-27',
+                        subtitle: 'University Examination Form & Important Dates Circular (AY 2026-27)',
+                        url: 'https://drive.google.com/file/d/1X6--7YjwvEFlq_06GN-wLTLL9hefjcSH/view?usp=sharing'
+                    }
+                ],
                 objectives: [
                     'Publishing examination timetables, hall tickets, and seating arrangements well in advance.',
                     'Ensuring strict confidentiality, smooth supervision, and fair evaluation of answer scripts.',
@@ -4619,17 +4639,67 @@
                 return;
             }
 
-            // Render standard cell body for other cells
+            // Render standard cell body for other cells (including Chief Exam Coordinator & AY 2026-27 Notices for Examination Cell)
+            const coordinatorAvatarHTML = key === 'examination'
+                ? `<img src="https://github.com/user-attachments/assets/02d57aae-ea27-4546-8723-37a4517d55cc" alt="Prof. Dewang Ashar" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=DA'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow-xs shrink-0">`
+                : '';
+
+            const examNoticesHTML = (cell.notices2026 && cell.notices2026.length)
+                ? `
+                    <div class="bg-amber-50/70 border border-amber-200 rounded-2xl p-5 sm:p-6 space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-amber-200/80 pb-3">
+                            <h4 class="text-base sm:text-lg font-extrabold text-navy-900 font-serif flex items-center gap-2">
+                                <i class="fa-solid fa-bullhorn text-gold-600"></i> Main Notices for Academic Year 2026-27
+                            </h4>
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-navy-900 text-gold-400">
+                                Official PDF Circulars
+                            </span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+                            ${cell.notices2026.map(notice => `
+                                <a href="${notice.url}" target="_blank" rel="noopener noreferrer" class="bg-white p-4 rounded-xl border border-amber-200 shadow-2xs hover:border-navy-900 hover:shadow-md transition flex flex-col justify-between group">
+                                    <div>
+                                        <div class="flex items-center justify-between gap-2 mb-2">
+                                            <span class="w-7 h-7 rounded-full bg-navy-900 text-gold-400 font-extrabold text-xs flex items-center justify-center shrink-0">
+                                                ${notice.number}
+                                            </span>
+                                            <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full">
+                                                AY 2026-27
+                                            </span>
+                                        </div>
+                                        <h5 class="font-extrabold text-navy-900 text-xs sm:text-sm group-hover:text-gold-600 transition">
+                                            ${notice.title}
+                                        </h5>
+                                        <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                                            ${notice.subtitle}
+                                        </p>
+                                    </div>
+                                    <div class="mt-4 pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs font-extrabold text-navy-900">
+                                        <span>View Official Notice</span>
+                                        <i class="fa-solid fa-arrow-up-right-from-square text-gold-600 group-hover:translate-x-0.5 transition-transform"></i>
+                                    </div>
+                                </a>
+                            `).join('')}
+                        </div>
+                    </div>
+                `
+                : '';
+
             body.innerHTML = `
                 <div class="bg-navy-50 border border-navy-100 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                    <div>
-                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-navy-800 block">Cell In-Charge / Coordinator</span>
-                        <p class="text-sm font-extrabold text-navy-900 mt-0.5">${cell.coordinator}</p>
+                    <div class="flex items-center gap-3.5">
+                        ${coordinatorAvatarHTML}
+                        <div>
+                            <span class="text-[10px] font-extrabold uppercase tracking-wider text-navy-800 block">Chief Exam Coordinator / Cell In-Charge</span>
+                            <p class="text-sm sm:text-base font-extrabold text-navy-900 mt-0.5">${cell.coordinator}</p>
+                        </div>
                     </div>
                     <a href="mailto:${cell.email}" class="inline-flex items-center gap-2 bg-white border border-navy-200 text-navy-900 hover:bg-navy-900 hover:text-white transition px-3.5 py-2 rounded-lg text-xs font-bold shrink-0">
                         <i class="fa-solid fa-envelope text-gold-600"></i> ${cell.email}
                     </a>
                 </div>
+
+                ${examNoticesHTML}
 
                 <div>
                     <h4 class="text-base sm:text-lg font-extrabold text-navy-900 font-serif mb-2 flex items-center gap-2">
