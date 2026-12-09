@@ -121,6 +121,30 @@ Projects Undertaken:
 Ongoing Collaboration with E-MC2 Labs and CDRC at VJTI, where students are working on applications of Artificial Intelligence, Internet of Things and Power Systems: <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/7e2fe4aa-bb48-459c-bf4b-05d32f7e3247" />
 
 
+NSS CELL:
+National Service Scheme (NSS) led by Prof. Vikram Pandey and Prof. Suprit Narvankar.
+Events Conducted:
+1. Mumbai Book Festival (on 29th November 2026)
+<img width="756" height="578" alt="Book fest2" src="https://github.com/user-attachments/assets/690a8691-cce1-44c4-bd46-d3aae5bb9f05" />
+<img width="742" height="502" alt="Book fest1" src="https://github.com/user-attachments/assets/aa64c4d9-db1f-4507-983e-40e700b515d3" />
+<img width="792" height="461" alt="Book fest4" src="https://github.com/user-attachments/assets/9d3d8da3-1c56-4673-8412-ef061e02e7a9" />
+<img width="763" height="582" alt="Book fest3" src="https://github.com/user-attachments/assets/aee2d0a7-93fb-4d11-92d5-69574a3fd683" />
+
+2. Stop Drugs Campaign- Nasha Mukti Abhiyaan at Mira Road Station (on 8 July 2026)
+<img width="825" height="368" alt="NashaMukti5" src="https://github.com/user-attachments/assets/6472ee42-a362-432e-955b-747a4718359f" />
+<img width="400" height="382" alt="NashaMukti4" src="https://github.com/user-attachments/assets/ee944af1-af1c-4753-b3bd-286b28828229" />
+<img width="402" height="381" alt="NashaMukti3" src="https://github.com/user-attachments/assets/c9fe0b88-34a2-4bad-b87f-591b1bb46ded" />
+<img width="637" height="387" alt="NashaMukti1" src="https://github.com/user-attachments/assets/3b563b75-fcd7-481e-83f0-c18d06a10d01" />
+<img width="635" height="357" alt="NashaMukti2" src="https://github.com/user-attachments/assets/3d914ad7-3a85-434d-a754-fe03fce9ee4e" />
+
+3. Blood Donation Campaign on Mira Road Station (15th August 2026 - Independence Day)
+<img width="797" height="818" alt="Screenshot 2026-12-09 110520" src="https://github.com/user-attachments/assets/58d12496-a085-46ca-9974-6fb4b0781b60" />
+<img width="747" height="791" alt="bloodd5" src="https://github.com/user-attachments/assets/80967057-3017-4cf3-b58d-11e4fba53c21" />
+<img width="747" height="817" alt="bloodd4" src="https://github.com/user-attachments/assets/fcfe8fe8-6816-4928-966a-c670ca299b3e" />
+<img width="757" height="751" alt="bloodd3" src="https://github.com/user-attachments/assets/65cf6aa9-290e-4f21-a03b-9bb9b5997f35" />
+<img width="762" height="681" alt="bloodd2" src="https://github.com/user-attachments/assets/e925d8f1-5107-4760-99d9-7d930eb25d91" />
+<img width="756" height="750" alt="bloodd1" src="https://github.com/user-attachments/assets/65156144-cc65-4cae-a702-83cdb05b6477" />
+<img width="802" height="805" alt="bloodd6" src="https://github.com/user-attachments/assets/f3b7bbe4-d88e-447b-828b-94b4d31391cf" />
 
 
 
