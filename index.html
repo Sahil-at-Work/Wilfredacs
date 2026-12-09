@@ -4548,25 +4548,13 @@
             },
             'sports': {
                 label: 'Sports Cell',
-                badge: 'Athletics & Physical Education',
+                badge: 'Sports & Athletics Committee • AIKYAM Winners',
                 icon: 'fa-solid fa-trophy',
                 title: 'Sports & Athletics Cell',
-                subtitle: 'Promoting physical fitness, sportsmanship, discipline, and competitive excellence at university and state levels.',
-                coordinator: 'Prof. Manoj Thakur (Sports Director)',
+                subtitle: 'Led by Prof. Shivam Shukla & Sports Head Daksh Ramani — Fostering sportsmanship, athletic excellence, and competitive spirit.',
+                coordinator: 'Prof. Shivam Shukla (Faculty Coordinator) & Daksh Ramani (Sports Head)',
                 email: 'sports@stwilfredscollege.com',
-                overview: 'The Sports Cell encourages every student to balance academics with active sports participation through structured coaching camps, annual athletic meets, and inter-college tournaments.',
-                objectives: [
-                    'Organizing the Annual Sports Meet and Wilfred Premier League tournaments.',
-                    'Selecting and coaching college teams for University of Mumbai inter-collegiate events.',
-                    'Providing indoor and outdoor sports equipment and fitness guidance.',
-                    'Instilling teamwork, resilience, and healthy lifestyle habits.'
-                ],
-                highlights: [
-                    { title: 'Wilfred Premier League', desc: 'Inter-departmental cricket, football, and box-cricket championships.' },
-                    { title: 'Track & Field Athletics', desc: 'Sprints, relay races, long jump, and shot-put competitions at the Annual Sports Meet.' },
-                    { title: 'Indoor Sports Arena', desc: 'Regular tournaments in chess, carrom, table tennis, and badminton.' },
-                    { title: 'University Representation', desc: 'Dedicated support for athletes competing in Zonal and State tournaments.' }
-                ]
+                isCustomSports: true
             },
             'research': {
                 label: 'Research & Innovation',
@@ -4620,6 +4608,13 @@
             // Render dedicated full NSS Cell & Committee showcase when 'nss' is selected
             if (key === 'nss') {
                 body.innerHTML = renderNssFullShowcaseHTML(true);
+                openModal('cellDetailModal');
+                return;
+            }
+
+            // Render dedicated full Sports Cell showcase when 'sports' is selected
+            if (key === 'sports') {
+                body.innerHTML = renderSportsCellHTML();
                 openModal('cellDetailModal');
                 return;
             }
@@ -5127,6 +5122,212 @@
             openScopedLightbox(allNssGalleryImages, globalIdx);
         }
 
+        // ==================== SPORTS CELL DATA & SCOPED LIGHTBOX ====================
+        const sportsEventsConducted = [
+            {
+                number: '01',
+                title: 'Carrom Tournament',
+                date: '21st September 2026',
+                badge: 'Indoor Board Championship • 21st Sept 2026',
+                description: 'Inter-departmental Carrom competition organised on 21st September 2026, showcasing precision, focus, and competitive sportsmanship among students.',
+                images: [
+                    { src: 'https://github.com/user-attachments/assets/00ea21ed-3162-42fb-8ef8-4d6e662debf4', caption: 'Carrom Organised on 21st September 2026 – Match Highlight 1' },
+                    { src: 'https://github.com/user-attachments/assets/01f8abf5-dbaf-4a32-af9e-35c23e99f455', caption: 'Carrom Organised on 21st September 2026 – Match Highlight 2' },
+                    { src: 'https://github.com/user-attachments/assets/c65ae939-46af-4297-bcf5-13b5df4884c7', caption: 'Carrom Organised on 21st September 2026 – Match Highlight 3' },
+                    { src: 'https://github.com/user-attachments/assets/39f9b6ef-2b50-40d9-8814-28cf48ebda0c', caption: 'Carrom Organised on 21st September 2026 – Tournament Poster & Glimpse 4' },
+                    { src: 'https://github.com/user-attachments/assets/a60f1018-ecd4-48f5-a5bf-cc95fceea871', caption: 'Carrom Organised on 21st September 2026 – Player Action 5' }
+                ]
+            },
+            {
+                number: '02',
+                title: 'Chess Championship',
+                date: '21st September 2026',
+                badge: 'Strategic Mind Sport • 21st Sept 2026',
+                description: 'College-level Chess tournament organised on 21st September 2026, testing tactical brilliance, concentration, and strategic decision-making.',
+                images: [
+                    { src: 'https://github.com/user-attachments/assets/8181da64-d4f8-4bf6-a606-6ae644208d0e', caption: 'Chess Organised on 21st September 2026 – Tournament Highlight 1' },
+                    { src: 'https://github.com/user-attachments/assets/e51cdd9c-d9ac-42d7-884e-080ce60fb68d', caption: 'Chess Organised on 21st September 2026 – Tournament Highlight 2' },
+                    { src: 'https://github.com/user-attachments/assets/3d7e899e-8649-4d3c-bc3f-91d3b5ebded5', caption: 'Chess Organised on 21st September 2026 – Tournament Highlight 3' }
+                ]
+            },
+            {
+                number: '03',
+                title: 'Free Fire E-Sports Tournament',
+                date: '05 November 2026',
+                badge: 'E-Sports Arena • 05 Nov 2026',
+                description: 'High-energy Free Fire gaming tournament organised on 05 November 2026, bringing student squads together in an exciting competitive e-sports showdown.',
+                images: [
+                    { src: 'https://github.com/user-attachments/assets/4a39c06d-f566-4a9d-b1c0-a5797169da45', caption: 'Free Fire Organised on 05 November 2026' }
+                ]
+            },
+            {
+                number: '04',
+                title: 'BGMI Competition',
+                date: '15th December (Upcoming)',
+                badge: 'Upcoming E-Sports Championship • 15th Dec',
+                description: 'BGMI Competition to be organised on 15th December by the Sports Cell, offering students a premier battle-royale competitive platform.',
+                images: [
+                    { src: 'https://github.com/user-attachments/assets/728b36d9-4dce-4dce-82e5-4c41a91333e4', caption: 'BGMI Competition to be Organised on 15th December' }
+                ]
+            },
+            {
+                number: '05',
+                title: 'Football Tournament',
+                date: '06 November 2026',
+                badge: 'Outdoor Field Championship • 06 Nov 2026',
+                description: 'Inter-class Football Tournament organised on 06 November 2026, celebrating team spirit, endurance, and athletic excellence on the pitch.',
+                images: [
+                    { src: 'https://github.com/user-attachments/assets/9eae49e9-481c-4f0f-84ea-59d11ac092f9', caption: 'Football Tournament Organised on 06 November 2026' }
+                ]
+            }
+        ];
+
+        const allSportsGalleryImages = [
+            {
+                src: 'https://github.com/user-attachments/assets/eaccebf9-f3a8-43cf-8f0d-e46433661d8b',
+                caption: 'AIKYAM FEST at Dr. Antonio Da Silva College of Commerce, Dadar – Second Prize in Both Events! 🥈🥈',
+                month: 'Intercollegiate Achievement • Sports Head: Daksh Ramani'
+            },
+            ...sportsEventsConducted.flatMap(ev =>
+                ev.images.map(img => ({
+                    src: img.src,
+                    caption: img.caption,
+                    month: `${ev.title} (${ev.date})`
+                }))
+            )
+        ];
+
+        function openSportsLightbox(globalIdx) {
+            openScopedLightbox(allSportsGalleryImages, globalIdx);
+        }
+
+        function renderSportsCellHTML() {
+            let photoCounter = 1; // Index 0 is the AIKYAM Fest achievement photo
+
+            const eventsHTML = sportsEventsConducted.map(ev => {
+                const isSingle = ev.images.length === 1;
+                const gridCols = isSingle ? 'grid-cols-1 max-w-md' : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3';
+
+                const galleryCards = ev.images.map(img => {
+                    const idx = photoCounter++;
+                    return `
+                        <div onclick="openSportsLightbox(${idx})" class="group relative rounded-xl overflow-hidden border border-slate-200 bg-slate-900 shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer ${isSingle ? 'aspect-[3/4]' : 'aspect-[4/3]'}">
+                            <img src="${img.src}" alt="${img.caption}" loading="lazy" onerror="this.src='https://placehold.co/600x450/062356/fbbf24?text=Sports+Event'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/15 to-transparent opacity-65 group-hover:opacity-95 transition-opacity duration-300"></div>
+                            <div class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/95 text-navy-900 flex items-center justify-center text-xs shadow-md opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all duration-300">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </div>
+                            <div class="absolute bottom-2.5 left-3 right-3 text-white">
+                                <p class="text-[11px] font-bold leading-snug line-clamp-2">${img.caption}</p>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+
+                return `
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+                            <h5 class="text-base sm:text-lg font-extrabold text-navy-900 font-serif flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-full bg-navy-900 text-gold-400 font-extrabold text-xs flex items-center justify-center shrink-0">${ev.number}</span>
+                                <span>${ev.title}</span>
+                            </h5>
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-50 text-amber-800 border border-amber-200">
+                                <i class="fa-regular fa-calendar mr-1"></i> ${ev.date}
+                            </span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${ev.description}</p>
+                        <div class="grid ${gridCols} gap-3.5 pt-1">
+                            ${galleryCards}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            return `
+                <!-- Sports Cell Leadership Header Banner -->
+                <div class="bg-gradient-to-r from-navy-950 via-navy-900 to-navy-800 text-white rounded-2xl p-6 shadow-lg border border-navy-700">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/15 pb-4">
+                        <div>
+                            <span class="text-[11px] font-extrabold uppercase tracking-widest text-gold-400">Athletics, Indoor Games & E-Sports</span>
+                            <h4 class="text-xl sm:text-2xl font-extrabold font-serif mt-1">Sports Cell</h4>
+                            <p class="text-xs sm:text-sm text-slate-200 mt-1">
+                                Led by <strong class="text-gold-400">Prof. Shivam Shukla</strong> & Sports Head <strong class="text-gold-400">Daksh Ramani</strong>.
+                            </p>
+                        </div>
+                        <a href="mailto:sports@stwilfredscollege.com" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition shrink-0">
+                            <i class="fa-solid fa-envelope"></i> sports@stwilfredscollege.com
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 text-xs">
+                        <div class="bg-white/10 rounded-xl p-3.5 border border-white/10 flex items-center gap-3.5">
+                            <img src="https://github.com/user-attachments/assets/3bc69014-5317-4a8a-98b1-e0d72ceb2a68" alt="Prof. Shivam Shukla" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=SS'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow shrink-0">
+                            <div>
+                                <span class="text-[10px] uppercase tracking-wider text-gold-400 font-bold block">Faculty In-Charge</span>
+                                <p class="font-extrabold text-white text-sm">Prof. Shivam Shukla</p>
+                                <p class="text-slate-300 text-[11px]">Sports Cell Coordinator</p>
+                            </div>
+                        </div>
+                        <div class="bg-white/10 rounded-xl p-3.5 border border-white/10 flex items-center gap-3.5">
+                            <div class="w-14 h-14 rounded-full bg-gold-500 text-navy-950 flex items-center justify-center text-xl font-extrabold border-2 border-white shadow shrink-0">
+                                <i class="fa-solid fa-medal"></i>
+                            </div>
+                            <div>
+                                <span class="text-[10px] uppercase tracking-wider text-gold-400 font-bold block">Student Leadership</span>
+                                <p class="font-extrabold text-white text-sm">Daksh Ramani</p>
+                                <p class="text-slate-300 text-[11px]">Sports Head • St. Wilfred's College</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proud Moment Achievement Highlight: AIKYAM FEST -->
+                <div class="bg-gradient-to-br from-amber-50 via-white to-navy-50 rounded-2xl border-2 border-gold-400/70 p-5 sm:p-6 shadow-md space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-amber-200/80 pb-3">
+                        <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-gold-500 text-navy-950 shadow-2xs">
+                            🥈🥈 Double Second Prize Winner • AIKYAM FEST
+                        </span>
+                        <span class="text-xs font-bold text-navy-900">Dr. Antonio Da Silva College of Commerce, Dadar</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+                        <div onclick="openSportsLightbox(0)" class="lg:col-span-6 group relative rounded-xl overflow-hidden border border-slate-200 bg-slate-900 shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer">
+                            <img src="https://github.com/user-attachments/assets/eaccebf9-f3a8-43cf-8f0d-e46433661d8b" alt="AIKYAM FEST Second Prize Winners" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/95 text-navy-900 flex items-center justify-center text-xs shadow-md opacity-0 group-hover:opacity-100 transition">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-6 space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                            <h5 class="text-lg sm:text-xl font-extrabold text-navy-900 font-serif">
+                                Proud Moment for Our College! 🏆
+                            </h5>
+                            <p>
+                                Our students participated in two intercollegiate sports events organised under <strong class="text-navy-900">AIKYAM FEST</strong> at <strong class="text-navy-900">Dr. Antonio Da Silva College of Commerce, Dadar</strong>, and proudly secured <strong class="text-amber-700">Second Prize in both events! 🥈🥈</strong>
+                            </p>
+                            <p>
+                                A team of <strong>5 talented students</strong> represented our college, led by our Sports Head, <strong class="text-navy-900">Daksh Ramani</strong>.
+                            </p>
+                            <p class="font-bold text-navy-900 bg-white p-3.5 rounded-xl border border-amber-200">
+                                Congratulations to all the participants for their dedication, sportsmanship, teamwork and outstanding performance. Your achievement has made our institution proud! 👏🔥
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events Conducted (1 to 5) -->
+                <div class="space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                        <h5 class="text-lg sm:text-xl font-extrabold text-navy-900 font-serif flex items-center gap-2">
+                            <i class="fa-solid fa-trophy text-gold-600"></i> Events Conducted by Sports Cell
+                        </h5>
+                        <span class="text-xs font-bold text-slate-500">Click any photograph or poster to view full size</span>
+                    </div>
+                    <div class="space-y-5">
+                        ${eventsHTML}
+                    </div>
+                </div>
+            `;
+        }
+
         // ==================== RESEARCH & INNOVATION CELL DATA + SCOPED LIGHTBOX ====================
         const allResearchGalleryImages = [
             {
@@ -5601,6 +5802,7 @@
         }
 
         // Student Corner Data & Popup Controls (3 Clubs: Student Committee, NSS Committee, Aavishkar Club)
+// Student Corner Data & Popup Controls (3 Clubs: Student Committee, NSS Committee, Aavishkar Club)
         const studentCornerData = {
             'council': {
                 title: 'Student Committee',
@@ -5639,45 +5841,271 @@
             },
             'aavishkar': {
                 title: 'Aavishkar Club (Research & Innovation)',
-                subtitle: 'Fostering a culture of scientific inquiry, innovation, and inter-collegiate research paper presentations for the University of Mumbai Aavishkar Research Convention.',
-                badge: 'Innovation & Research Club',
-                facultyCoordinator: 'Led by Faculty Coordinators: Apoorva Sawant Ma\'am & Sahil Sawant Sir',
-                membersTitle: 'Aavishkar Committee Members & Designations',
-                members: [
-                    { name: 'Soham Kasare', designation: 'Aavishkar Head', stream: 'Aavishkar Committee', photo: 'https://github.com/user-attachments/assets/b7fc6500-2dc3-405c-96eb-c16188916b8e' },
-                    { name: 'Purva Shinde', designation: 'Aavishkar Head', stream: 'Aavishkar Committee', photo: 'https://github.com/user-attachments/assets/9dcd41c3-e1c8-452c-9994-ef28cdf20dbd' },
-                    { name: 'Rajesh Rastogi', designation: 'Research Member', stream: 'Aavishkar Committee', photo: 'https://github.com/user-attachments/assets/7d23925b-ab23-4819-9e1f-f63eb4afc3b6' },
-                    { name: 'Aakash Gupta', designation: 'Research Member', stream: 'Aavishkar Committee', photo: 'https://github.com/user-attachments/assets/074229c4-4641-4972-bc28-4f8353586e5f' },
-                    { name: 'Aqdas Ansari', designation: 'Research Member', stream: 'Aavishkar Committee', photo: 'https://github.com/user-attachments/assets/1ff32a83-0b4b-4ca4-a0a0-d2cf602310cf' },
-                    { name: 'Pratik Poojary', designation: 'Research Member', stream: 'Aavishkar Committee', photo: 'https://github.com/user-attachments/assets/0f052b04-9d24-4293-b3e9-ad7893de1845' },
-                    { name: 'Janhavi Marathe', designation: 'Research Member', stream: 'Aavishkar Committee', photo: 'https://github.com/user-attachments/assets/914fdd47-0927-42f0-8f3b-d342182a776a' }
-                ],
-                activitiesTitle: 'Student Research Projects Worked Upon',
-                activities: [
-                    {
-                        name: 'A Community-Driven Framework for Traceable Urban Waste Reporting and Resolution in Vasai-Virar',
-                        tag: 'Project 1 • Civic Tech & Urban Sustainability',
-                        team: 'Worked upon by: Soham Kasare and Janhavi Marathe',
-                        image: 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=800&q=80',
-                        description: 'A participatory civic-technology framework designed to enable geo-tagged urban waste reporting, transparent tracking, and accountable municipal resolution across the Vasai-Virar region.'
-                    },
-                    {
-                        name: 'Cyber Physical Platform for Precision Farming in South Maharashtra (पश्चिम महाराष्ट्र आणि मराठवाडा)',
-                        tag: 'Project 2 • AgriTech & Cyber-Physical Systems',
-                        team: 'Worked upon by: Purva Shinde and Aqdas Ansari',
-                        image: 'https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=800&q=80',
-                        description: 'An integrated sensor and data-driven precision agriculture platform tailored for farmers in Paschim Maharashtra and Marathwada to optimize irrigation, soil health, and crop yield.'
-                    },
-                    {
-                        name: 'CIVYANTRA: An Intelligent Digital Ecosystem for Construction Stakeholder Integration and Workforce Coordination',
-                        tag: 'Project 3 • Smart Construction & Digital Ecosystem',
-                        team: 'Worked upon by: Pratik Poojary, Rajesh Rastogi, and Aakash Gupta',
-                        image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80',
-                        description: 'An intelligent digital ecosystem streamlining real-time coordination among builders, site engineers, contractors, and workforce teams for efficient construction project execution.'
-                    }
-                ]
+                isCustomAavishkar: true
             }
         };
+
+        // ==================== AAVISHKAR STUDENT COMMITTEE FULL SHOWCASE & SCOPED LIGHTBOX ====================
+        const allAavishkarClubGalleryImages = [
+            {
+                src: 'https://github.com/user-attachments/assets/04993306-1761-4fac-a015-5cc6b72e8310',
+                caption: 'Project 1: SWACHH DISHA – Traceable Urban Waste Reporting & Resolution in Vasai-Virar',
+                month: 'Aavishkar Project 01 • Soham Kasare & Janhavi Marathe'
+            },
+            {
+                src: 'https://github.com/user-attachments/assets/a140a876-9f2a-427c-9a53-c73e4d6909a6',
+                caption: 'Project 2: Krishi Vision – Cyber Physical Platform for Precision Farming in South Maharashtra',
+                month: 'Aavishkar Project 02 • Purva Shinde & Aqdas Ansari'
+            },
+            {
+                src: 'https://github.com/user-attachments/assets/c702fe56-3a23-42d8-9919-7eae3969070d',
+                caption: 'Project 3: CIVYANTRA – Intelligent Digital Ecosystem for Construction Stakeholder Integration',
+                month: 'Aavishkar Project 03 • Pratik Poojary, Rajesh Rastogi & Aakash Gupta'
+            },
+            {
+                src: 'https://github.com/user-attachments/assets/9ab42e7f-926d-4172-a3cf-7f0c0443ff48',
+                caption: '1. Aavishkar Certificate Distribution (7th December)',
+                month: 'Aavishkar Works Done • 7th December'
+            },
+            {
+                src: 'https://github.com/user-attachments/assets/c36bcd7c-1fb9-4faa-b217-f33ba4587c98',
+                caption: '2. Aavishkar 2026 Competition at S.K. College, Nerul (27 Nov 2026)',
+                month: 'Aavishkar Works Done • 27th November 2026'
+            },
+            {
+                src: 'https://github.com/user-attachments/assets/e66821ba-65b0-4f3e-a5d1-93536bc7c887',
+                caption: '3. Industrial Visit to Vishwa Labs',
+                month: 'Aavishkar Works Done • Industrial Exposure'
+            }
+        ];
+
+        function openAavishkarClubLightbox(idx) {
+            openScopedLightbox(allAavishkarClubGalleryImages, idx);
+        }
+
+        function renderAavishkarStudentCommitteeHTML() {
+            const aavishkarMembers = [
+                { name: 'Soham Kasare', designation: 'Aavishkar Head', photo: 'https://github.com/user-attachments/assets/b7fc6500-2dc3-405c-96eb-c16188916b8e' },
+                { name: 'Purva Shinde', designation: 'Aavishkar Head', photo: 'https://github.com/user-attachments/assets/9dcd41c3-e1c8-452c-9994-ef28cdf20dbd' },
+                { name: 'Rajesh Rastogi', designation: 'Committee Member', photo: 'https://github.com/user-attachments/assets/7d23925b-ab23-4819-9e1f-f63eb4afc3b6' },
+                { name: 'Aakash Gupta', designation: 'Committee Member', photo: 'https://github.com/user-attachments/assets/074229c4-4641-4972-bc28-4f8353586e5f' },
+                { name: 'Aqdas Ansari', designation: 'Committee Member', photo: 'https://github.com/user-attachments/assets/1ff32a83-0b4b-4ca4-a0a0-d2cf602310cf' },
+                { name: 'Pratik Poojary', designation: 'Committee Member', photo: 'https://github.com/user-attachments/assets/0f052b04-9d24-4293-b3e9-ad7893de1845' },
+                { name: 'Janhavi Marathe', designation: 'Committee Member', photo: 'https://github.com/user-attachments/assets/914fdd47-0927-42f0-8f3b-d342182a776a' }
+            ];
+
+            const projects = [
+                {
+                    lightboxIdx: 0,
+                    badge: 'Project 1 • Civic Tech & Urban Waste Management',
+                    title: 'Project 1: A Community-Driven Framework for Traceable Urban Waste Reporting and Resolution in Vasai-Virar',
+                    poster: 'https://github.com/user-attachments/assets/04993306-1761-4fac-a015-5cc6b72e8310',
+                    contributors: [
+                        { name: 'Soham Kasare', role: 'Lead Developer & Researcher', photo: 'https://github.com/user-attachments/assets/b7fc6500-2dc3-405c-96eb-c16188916b8e' },
+                        { name: 'Janhavi Marathe', role: 'Co-Researcher & Workflow Analyst', photo: 'https://github.com/user-attachments/assets/914fdd47-0927-42f0-8f3b-d342182a776a' }
+                    ],
+                    abstract: 'Urban cleanliness complaints require more than reporting; they demand clear accountability, timely action, and verified resolution. SWACHH DISHA is a browser-based web application prototype designed to streamline community-driven waste reporting through a role-based complaint management workflow. The system provides four dedicated interfaces: Citizen, Area Host, Collector, and Admin, enabling coordinated management of complaints through a structured lifecycle: New → Assigned → Working → Cleaned. The methodology involved identifying gaps in complaint hand-offs, defining role-specific responsibilities, developing the prototype using HTML, CSS, and JavaScript, and evaluating its workflow through functional test scenarios. Citizens can submit complaints with live photographs, GPS coordinates, and timestamps. An image-hash-based similarity check identifies potentially duplicate open complaints. Collectors can update task progress and submit completion evidence, while Area Hosts and Administrators monitor assignments and dashboard indicators. Currently, the prototype stores complaint records using browser local storage. Its primary contribution is a structured and traceable complaint-resolution workflow that connects citizens, collection personnel, and administrators. Future work will involve a ward-level pilot study to evaluate response time, closure time, overdue complaints, re-opening rates, and user feedback, followed by deployment using a secure, shared backend.',
+                    keywords: ['Urban Waste Management', 'Role-Based Workflow', 'GPS-Enabled Reporting', 'Duplicate Complaint Detection', 'Complaint Traceability']
+                },
+                {
+                    lightboxIdx: 1,
+                    badge: 'Project 2 • Cyber-Physical Precision Agriculture',
+                    title: 'Project 2: Cyber Physical Platform for Precision Farming in South Maharashtra (पश्चिम महाराष्ट्र आणि मराठवाडा)',
+                    poster: 'https://github.com/user-attachments/assets/a140a876-9f2a-427c-9a53-c73e4d6909a6',
+                    contributors: [
+                        { name: 'Purva Shinde', role: 'Lead Researcher & AI Modeler', photo: 'https://github.com/user-attachments/assets/9dcd41c3-e1c8-452c-9994-ef28cdf20dbd' },
+                        { name: 'Aqdas Ansari', role: 'Co-Researcher & System Architect', photo: 'https://github.com/user-attachments/assets/1ff32a83-0b4b-4ca4-a0a0-d2cf602310cf' }
+                    ],
+                    abstract: 'Small-scale farmers often face challenges in crop management, disease detection, land measurement, and financial transparency. To address these issues, Krishi Vision introduces an integrated Cyber-Physical System for precision agriculture. It combines AI-based plant disease detection, crop yield prediction, digital land measurement, and Kisan Rakshak for voice-based loan auditing and group debt tracking. The system achieved 91.4% disease detection accuracy, an R² score of 0.89 for yield prediction, and less than 1.2% variation in land measurement conversions. Krishi Vision aims to make farming more efficient, transparent, and technology-driven while strengthening farmers\' cooperation and decision-making.',
+                    keywords: ['Precision Agriculture', 'Smart Farming', 'Artificial Intelligence', 'Plant Disease Detection', 'Crop Yield Prediction', 'GeoJSON', 'Financial Transparency', 'Cooperative Farming']
+                },
+                {
+                    lightboxIdx: 2,
+                    badge: 'Project 3 • Construction Stakeholder Ecosystem',
+                    title: 'Project 3: CIVYANTRA: An Intelligent Digital Ecosystem for Construction Stakeholder Integration and Workforce Coordination',
+                    poster: 'https://github.com/user-attachments/assets/c702fe56-3a23-42d8-9919-7eae3969070d',
+                    contributors: [
+                        { name: 'Pratik Poojary', role: 'Co-Researcher & System Design', photo: 'https://github.com/user-attachments/assets/0f052b04-9d24-4293-b3e9-ad7893de1845' },
+                        { name: 'Rajesh Rastogi', role: 'Co-Researcher & Module Integration', photo: 'https://github.com/user-attachments/assets/7d23925b-ab23-4819-9e1f-f63eb4afc3b6' },
+                        { name: 'Aakash Gupta', role: 'Co-Researcher & Workflow Analytics', photo: 'https://github.com/user-attachments/assets/074229c4-4641-4972-bc28-4f8353586e5f' }
+                    ],
+                    abstract: 'Construction projects often suffer from fragmented communication, paper records, and manual follow-ups, leading to delayed updates, inaccurate attendance, and poor material tracking. CIVYANTRA is an intelligent, web-based platform that connects owners, engineers, contractors, suppliers, and workers in one centralized ecosystem. Developed using a five-stage methodology, the system integrates seven stakeholder modules with one unified dashboard for real-time project visibility. It digitizes five major manual processes: task assignment, attendance recording, material monitoring, issue reporting, and progress tracking. By reducing repetitive administrative work, CIVYANTRA improves transparency, accountability, and decision-making, offering a scalable foundation for future mobile access and analytics support.',
+                    keywords: ['Construction Workforce Management', 'Stakeholder Integration', 'Web-Based Digital Ecosystem', 'Task and Attendance Tracking', 'Material-Stock Monitoring', 'Real-Time Project Monitoring']
+                }
+            ];
+
+            const worksDone = [
+                {
+                    lightboxIdx: 3,
+                    number: '01',
+                    title: 'Aavishkar Certificate Distribution',
+                    date: '7th December',
+                    image: 'https://github.com/user-attachments/assets/9ab42e7f-926d-4172-a3cf-7f0c0443ff48',
+                    description: 'Felicitation and Aavishkar Certificate Distribution ceremony held on 7th December honoring our student researchers and committee members for their dedication and innovative research presentations.'
+                },
+                {
+                    lightboxIdx: 4,
+                    number: '02',
+                    title: 'Aavishkar 2026 Competition at S.K. College, Nerul',
+                    date: '27th November 2026',
+                    image: 'https://github.com/user-attachments/assets/c36bcd7c-1fb9-4faa-b217-f33ba4587c98',
+                    description: 'Aavishkar 2026 Competition happened in S.K. College, Nerul on 27 Nov 2026, where our contingent proudly represented St. Wilfred\'s College in the University Research Competition.'
+                },
+                {
+                    lightboxIdx: 5,
+                    number: '03',
+                    title: 'Industrial Visit to Vishwa Labs',
+                    date: 'Research & Industry Exposure',
+                    image: 'https://github.com/user-attachments/assets/e66821ba-65b0-4f3e-a5d1-93536bc7c887',
+                    description: 'Hands-on industrial and research lab visit to Vishwa Labs, exposing Aavishkar student innovators to applied instrumentation, real-world testing workflows, and industrial R&D practices.'
+                }
+            ];
+
+            return `
+                <!-- Faculty Coordinators Header Banner with Photos -->
+                <div class="bg-gradient-to-r from-navy-950 via-navy-900 to-navy-800 text-white rounded-2xl p-6 shadow-lg border border-navy-700">
+                    <div class="border-b border-white/15 pb-4">
+                        <span class="text-[11px] font-extrabold uppercase tracking-widest text-gold-400">Innovation & Research Club</span>
+                        <h4 class="text-xl sm:text-2xl font-extrabold font-serif mt-1">Aavishkar Student Committee</h4>
+                        <p class="text-xs sm:text-sm text-slate-200 mt-1">
+                            Led by Faculty Coordinators: <strong class="text-gold-400">Prof. Apoorva Sawant</strong> and <strong class="text-gold-400">Prof. Sahil Sawant</strong>.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 text-xs">
+                        <div class="bg-white/10 rounded-xl p-3.5 border border-white/10 flex items-center gap-3.5">
+                            <img src="https://github.com/user-attachments/assets/ee8c8e8d-7992-474a-ad2c-f9e92867d7d6" alt="Prof. Apoorva Sawant" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=AS'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow shrink-0">
+                            <div>
+                                <span class="text-[10px] uppercase tracking-wider text-gold-400 font-bold block">Faculty Coordinator</span>
+                                <p class="font-extrabold text-white text-sm">Prof. Apoorva Sawant</p>
+                                <p class="text-slate-300 text-[11px]">Aavishkar Research Mentor</p>
+                            </div>
+                        </div>
+                        <div class="bg-white/10 rounded-xl p-3.5 border border-white/10 flex items-center gap-3.5">
+                            <img src="https://github.com/user-attachments/assets/80c870f1-f460-4640-b731-cd9c479b785b" alt="Prof. Sahil Sawant" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=SS'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow shrink-0">
+                            <div>
+                                <span class="text-[10px] uppercase tracking-wider text-gold-400 font-bold block">Faculty Coordinator</span>
+                                <p class="font-extrabold text-white text-sm">Prof. Sahil Sawant</p>
+                                <p class="text-slate-300 text-[11px]">Aavishkar Research Mentor</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aavishkar Committee Members Grid (7 Members) -->
+                <div>
+                    <h5 class="text-base sm:text-lg font-extrabold text-navy-900 font-serif mb-4 flex items-center gap-2 border-b border-slate-200 pb-2">
+                        <i class="fa-solid fa-id-badge text-gold-600"></i> Aavishkar Committee Members (7 Members)
+                    </h5>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        ${aavishkarMembers.map(m => `
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs hover:border-gold-400 hover:shadow-md transition flex items-center gap-3.5">
+                                <img src="${m.photo}" alt="${m.name}" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=AV'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow-xs shrink-0">
+                                <div>
+                                    <h6 class="font-extrabold text-navy-900 text-sm leading-snug">${m.name}</h6>
+                                    <p class="text-xs font-bold text-gold-600 mt-0.5">${m.designation}</p>
+                                    <span class="inline-block mt-1.5 text-[10px] font-semibold bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full">
+                                        Aavishkar Committee
+                                    </span>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <!-- Projects Undertaken (With Student Contributor Photos) -->
+                <div class="space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                        <h5 class="text-base sm:text-lg font-extrabold text-navy-900 font-serif flex items-center gap-2">
+                            <i class="fa-solid fa-flask-vial text-gold-600"></i> Projects Undertaken
+                        </h5>
+                        <span class="text-xs font-bold text-slate-500">Click any project poster to view full size</span>
+                    </div>
+
+                    ${projects.map(proj => `
+                        <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs space-y-5">
+                            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                                <!-- Poster Image -->
+                                <div onclick="openAavishkarClubLightbox(${proj.lightboxIdx})" class="lg:col-span-4 group relative rounded-xl overflow-hidden border border-slate-200 bg-slate-100 cursor-pointer shadow-xs">
+                                    <img src="${proj.poster}" alt="${proj.title}" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500">
+                                    <div class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-navy-950/80 text-white flex items-center justify-center text-xs opacity-0 group-hover:opacity-100 transition">
+                                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Details & Student Team -->
+                                <div class="lg:col-span-8 space-y-3.5">
+                                    <span class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-navy-50 text-navy-900 border border-navy-200 inline-block">
+                                        ${proj.badge}
+                                    </span>
+                                    <h6 class="text-base sm:text-lg font-extrabold text-navy-900 font-serif leading-snug">${proj.title}</h6>
+
+                                    <!-- Students Who Worked On This Project (With Portraits) -->
+                                    <div class="bg-amber-50/70 border border-amber-200/80 rounded-xl p-3.5">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-900 block mb-2">
+                                            <i class="fa-solid fa-users text-gold-600 mr-1"></i> Worked Upon By
+                                        </span>
+                                        <div class="flex flex-wrap gap-3">
+                                            ${proj.contributors.map(st => `
+                                                <div class="bg-white border border-amber-200 rounded-xl px-3 py-2 flex items-center gap-2.5 shadow-2xs">
+                                                    <img src="${st.photo}" alt="${st.name}" class="w-10 h-10 rounded-full object-cover object-top border-2 border-gold-400 shrink-0">
+                                                    <div>
+                                                        <p class="text-xs font-extrabold text-navy-900 leading-tight">${st.name}</p>
+                                                        <p class="text-[10px] font-semibold text-slate-500">${st.role}</p>
+                                                    </div>
+                                                </div>
+                                            `).join('')}
+                                        </div>
+                                    </div>
+
+                                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${proj.abstract}</p>
+
+                                    <div class="pt-1 flex flex-wrap gap-1.5">
+                                        ${proj.keywords.map(kw => `
+                                            <span class="text-[10px] font-bold bg-slate-100 text-navy-900 px-2.5 py-1 rounded-full">${kw}</span>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+
+                <!-- Works Done till Now (3 Milestones with Photos) -->
+                <div class="space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                        <h5 class="text-base sm:text-lg font-extrabold text-navy-900 font-serif flex items-center gap-2">
+                            <i class="fa-solid fa-award text-gold-600"></i> Works Done till Now
+                        </h5>
+                        <span class="text-xs font-bold text-slate-500">Click any event photo to view full size</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                        ${worksDone.map(work => `
+                            <div onclick="openAavishkarClubLightbox(${work.lightboxIdx})" class="bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-xl transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                                <div>
+                                    <div class="h-48 bg-slate-900 relative overflow-hidden">
+                                        <img src="${work.image}" alt="${work.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-transparent to-transparent"></div>
+                                        <span class="absolute top-3 left-3 bg-gold-500 text-navy-950 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
+                                            ${work.date}
+                                        </span>
+                                        <div class="absolute top-3 right-3 w-8 h-8 rounded-full bg-white/95 text-navy-900 flex items-center justify-center text-xs opacity-0 group-hover:opacity-100 transition">
+                                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                        </div>
+                                        <h6 class="absolute bottom-3 left-3.5 right-3.5 text-sm font-extrabold text-white font-serif leading-snug">
+                                            ${work.number}. ${work.title}
+                                        </h6>
+                                    </div>
+                                    <div class="p-4">
+                                        <p class="text-xs text-slate-600 leading-relaxed">${work.description}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+            `;
+        }
 
         function openStudentCornerModal(tabKey = 'council') {
             switchStudentCornerTab(tabKey);
@@ -5704,20 +6132,19 @@
                 return;
             }
 
+            // Render dedicated Aavishkar Student Committee showcase inside Student Corner -> Aavishkar Club
+            if (tabKey === 'aavishkar') {
+                body.innerHTML = renderAavishkarStudentCommitteeHTML();
+                return;
+            }
+
+            // Default renderer for 'council' (Student Committee)
             body.innerHTML = `
-                <!-- Overview Banner -->
-                <div class="bg-navy-50 border border-navy-100 rounded-2xl p-5 sm:p-6">
-                    <span class="text-[11px] font-extrabold uppercase tracking-wider text-gold-600 bg-white px-3 py-1 rounded-full border border-gold-200 inline-block mb-2">
-                        ${data.badge}
-                    </span>
-                    <h4 class="text-xl sm:text-2xl font-extrabold text-navy-900 font-serif">${data.title}</h4>
-                    <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">${data.subtitle}</p>
-                    ${data.facultyCoordinator ? `
-                        <div class="mt-3.5 inline-flex items-center gap-2 bg-navy-900 text-gold-400 text-xs font-bold px-3.5 py-2 rounded-xl shadow-2xs">
-                            <i class="fa-solid fa-chalkboard-user"></i>
-                            <span>${data.facultyCoordinator}</span>
-                        </div>
-                    ` : ''}
+                <!-- Club Overview Banner -->
+                <div class="bg-gradient-to-r from-navy-950 via-navy-900 to-navy-800 text-white rounded-2xl p-6 shadow-lg border border-navy-700">
+                    <span class="text-[11px] font-extrabold uppercase tracking-widest text-gold-400">${data.badge}</span>
+                    <h4 class="text-xl sm:text-2xl font-extrabold font-serif mt-1">${data.title}</h4>
+                    <p class="text-xs sm:text-sm text-slate-200 mt-1.5 leading-relaxed">${data.subtitle}</p>
                 </div>
 
                 <!-- Members Grid -->
@@ -5728,7 +6155,7 @@
                     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                         ${data.members.map(m => `
                             <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-2xs hover:border-gold-400 hover:shadow-md transition flex items-center gap-3.5">
-                                <img src="${m.photo}" alt="${m.name}" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=${encodeURIComponent(m.name.split(' ').map(n => n[0]).slice(0,2).join(''))}'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow-xs shrink-0">
+                                <img src="${m.photo}" alt="${m.name}" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=SC'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow-xs shrink-0">
                                 <div>
                                     <h6 class="font-extrabold text-navy-900 text-sm leading-snug">${m.name}</h6>
                                     <p class="text-xs font-bold text-gold-600 mt-0.5">${m.designation}</p>
@@ -5741,32 +6168,23 @@
                     </div>
                 </div>
 
-                <!-- Festivals / Initiatives / Projects Grid -->
+                <!-- Events Grid -->
                 <div>
                     <h5 class="text-base sm:text-lg font-extrabold text-navy-900 font-serif mb-4 flex items-center gap-2 border-b border-slate-200 pb-2">
-                        <i class="fa-solid fa-star text-gold-600"></i> ${data.activitiesTitle}
+                        <i class="fa-solid fa-calendar-check text-gold-600"></i> ${data.activitiesTitle}
                     </h5>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                         ${data.activities.map(act => `
-                            <div class="bg-slate-50 rounded-xl border border-slate-200 hover:bg-white hover:shadow-lg transition overflow-hidden flex flex-col group">
-                                <div class="h-44 bg-slate-200 relative overflow-hidden">
-                                    <img src="${act.image}" alt="${act.name}" onerror="this.src='https://placehold.co/800x400/062356/fbbf24?text=St.+Wilfreds+Campus'" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent"></div>
-                                    <span class="absolute bottom-3 left-3 text-[10px] font-extrabold uppercase tracking-wider text-navy-950 bg-gold-400 px-2.5 py-1 rounded-full shadow">
+                            <div class="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden flex flex-col">
+                                <div class="h-48 bg-slate-900 relative overflow-hidden">
+                                    <img src="${act.image}" alt="${act.name}" class="w-full h-full object-cover">
+                                    <span class="absolute top-3 left-3 bg-gold-500 text-navy-950 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
                                         ${act.tag}
                                     </span>
                                 </div>
-                                <div class="p-5 flex-1 flex flex-col justify-between">
-                                    <div>
-                                        <h6 class="font-extrabold text-navy-900 text-sm sm:text-base mb-1.5">${act.name}</h6>
-                                        <p class="text-xs text-slate-600 leading-relaxed">${act.description}</p>
-                                    </div>
-                                    ${act.team ? `
-                                        <div class="mt-3 pt-2.5 border-t border-slate-200/80 text-[11px] font-bold text-navy-900 flex items-center gap-1.5">
-                                            <i class="fa-solid fa-users text-gold-600"></i>
-                                            <span>${act.team}</span>
-                                        </div>
-                                    ` : ''}
+                                <div class="p-4 flex-1">
+                                    <h6 class="text-base font-extrabold text-navy-900 font-serif">${act.name}</h6>
+                                    <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">${act.description}</p>
                                 </div>
                             </div>
                         `).join('')}
