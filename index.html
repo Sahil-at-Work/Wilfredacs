@@ -751,17 +751,24 @@
                     </div>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-                        <!-- Event 1: Garba Nights -->
+                        <!-- Event 1: Garba Nights (7-Photo Album) -->
                         <div onclick="openEventModal('garba')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
                             <div>
-                                <div class="h-52 bg-slate-200 relative overflow-hidden">
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
                                     <img src="https://github.com/user-attachments/assets/379f0979-babb-4d87-9dcb-37072b48aab7"
                                          alt="Garba Nights at St. Wilfred's College"
                                          onerror="this.src='https://placehold.co/800x500/062356/fbbf24?text=Garba+Nights'"
-                                         class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
+                                         class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/bae1fabe-0a86-4a70-9ef6-7b1fad93f8b3" alt="Garba Celebration 2" class="w-full h-full object-cover">
+                                        <div class="relative w-full h-full">
+                                            <img src="https://github.com/user-attachments/assets/da84a9d2-3928-4d03-8b5d-7854bbe4c83f" alt="Garba Celebration 6" class="w-full h-full object-cover">
+                                            <div class="absolute inset-0 bg-navy-950/75 flex items-center justify-center text-white font-extrabold text-xs">+4 Photos</div>
+                                        </div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
                                     <span class="absolute top-3 left-3 bg-gold-500 text-navy-950 text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
-                                        Cultural Celebration
+                                        <i class="fa-solid fa-images mr-1"></i> Cultural Album • 7 Photos
                                     </span>
                                     <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
                                         1. Garba Nights
@@ -774,8 +781,8 @@
                                 </div>
                             </div>
                             <div class="px-5 pb-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-900">
-                                <span>Read Complete Note</span>
-                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Event →</span>
+                                <span>Open 7-Photo Album & Note</span>
+                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Album →</span>
                             </div>
                         </div>
 
@@ -918,116 +925,271 @@
                                 <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Event →</span>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </section>
 
-            <!-- 8. CAREER OPPORTUNITIES & PLACEMENT RECORD -->
-            <section class="py-16 bg-navy-900 text-white border-b border-navy-800">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div class="text-center max-w-3xl mx-auto mb-12">
-                        <span class="text-xs font-extrabold uppercase tracking-widest text-gold-400 bg-white/10 px-3 py-1 rounded-full border border-gold-400/30">
-                            Career Opportunities
-                        </span>
-                        <h2 class="text-3xl sm:text-4xl font-extrabold font-serif mt-3">Building Careers, Creating Futures</h2>
-                        <p class="text-slate-300 mt-3 text-sm sm:text-base font-light">
-                            Our strong industry connections ensure excellent placement opportunities with leading organizations across diverse sectors for our commerce, arts, science, and technology graduates. At St. Wilfred's ACS College Mira Road, we take pride in our robust placement record. Our dedicated placement cell works tirelessly to connect students with top recruiters.
-                        </p>
-                    </div>
+                        <!-- Album 7: Skill & Industry Workshops (10 Photos) -->
+                        <div onclick="openEventModal('workshops-album')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                            <div>
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
+                                    <img src="https://github.com/user-attachments/assets/c16c36c1-78db-4776-b4be-58fadaca02f4" alt="Skill & Industry Workshops 1" class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/94029367-8e09-4170-8afa-b3f648e364d1" alt="Workshop 2" class="w-full h-full object-cover">
+                                        <div class="relative w-full h-full">
+                                            <img src="https://github.com/user-attachments/assets/30494114-d8b7-4b10-8cba-18b3f4488b63" alt="Workshop 9" class="w-full h-full object-cover">
+                                            <div class="absolute inset-0 bg-navy-950/75 flex items-center justify-center text-white font-extrabold text-xs">+7 Photos</div>
+                                        </div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                    <span class="absolute top-3 left-3 bg-gold-500 text-navy-950 text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                        <i class="fa-solid fa-images mr-1"></i> Album • 10 Photos
+                                    </span>
+                                    <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
+                                        7. Skill & Industry Workshops
+                                    </h3>
+                                </div>
+                                <div class="p-5">
+                                    <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                        Interactive expert sessions, hands-on technical bootcamps, and career readiness workshops empowering students with practical industry skills beyond the classroom.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="px-5 pb-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Open 10-Photo Album</span>
+                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Album →</span>
+                            </div>
+                        </div>
 
-                    <!-- Placement Stats Cards -->
-                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
-                        <div class="bg-navy-950/80 p-6 rounded-2xl border border-navy-800 shadow-xl">
-                            <div class="text-4xl sm:text-5xl font-extrabold text-gold-400">90%</div>
-                            <div class="text-xs sm:text-sm font-semibold text-slate-300 mt-2 uppercase tracking-wide">Placement Rate</div>
+                        <!-- Album 8: Independence Day Celebrations (6 Photos) -->
+                        <div onclick="openEventModal('independence-album')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                            <div>
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
+                                    <img src="https://github.com/user-attachments/assets/12906306-5f37-4949-8eb1-6d194a1b4044" alt="Independence Day 1" class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/1920d67e-e6af-4c8b-a915-3a45c5afcedf" alt="Independence Day 2" class="w-full h-full object-cover">
+                                        <div class="relative w-full h-full">
+                                            <img src="https://github.com/user-attachments/assets/a694d217-d84b-44f7-828e-ce9f50b710ca" alt="Independence Day 5" class="w-full h-full object-cover">
+                                            <div class="absolute inset-0 bg-navy-950/75 flex items-center justify-center text-white font-extrabold text-xs">+3 Photos</div>
+                                        </div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                    <span class="absolute top-3 left-3 bg-orange-500 text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                        <i class="fa-solid fa-images mr-1"></i> Album • 6 Photos
+                                    </span>
+                                    <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
+                                        8. Independence Day Celebrations
+                                    </h3>
+                                </div>
+                                <div class="p-5">
+                                    <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                        Honouring the spirit of freedom with flag hoisting, patriotic performances, cultural tributes, and student unity across St. Wilfred's campus.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="px-5 pb-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Open 6-Photo Album</span>
+                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Album →</span>
+                            </div>
                         </div>
-                        <div class="bg-navy-950/80 p-6 rounded-2xl border border-navy-800 shadow-xl">
-                            <div class="text-4xl sm:text-5xl font-extrabold text-sky-400">100+</div>
-                            <div class="text-xs sm:text-sm font-semibold text-slate-300 mt-2 uppercase tracking-wide">Recruiting Companies</div>
-                        </div>
-                        <div class="bg-navy-950/80 p-6 rounded-2xl border border-navy-800 shadow-xl">
-                            <div class="text-4xl sm:text-5xl font-extrabold text-emerald-400">6 LPA</div>
-                            <div class="text-xs sm:text-sm font-semibold text-slate-300 mt-2 uppercase tracking-wide">Average Package</div>
-                        </div>
-                        <div class="bg-navy-950/80 p-6 rounded-2xl border border-navy-800 shadow-xl">
-                            <div class="text-4xl sm:text-5xl font-extrabold text-amber-300">12 LPA</div>
-                            <div class="text-xs sm:text-sm font-semibold text-slate-300 mt-2 uppercase tracking-wide">Highest Package</div>
-                        </div>
-                    </div>
 
-                    <!-- Top Recruiting Companies Slider -->
-                    <div class="mt-12 pt-10 border-t border-navy-800">
-                        <p class="text-center text-xs font-extrabold uppercase tracking-widest text-gold-400 mb-6">
-                            Our Prominent Recruiting Partners
-                        </p>
-                        <div class="overflow-hidden relative py-2">
-                            <div class="animate-marquee flex items-center gap-5">
-                                <!-- Set 1 -->
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-building text-gold-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">TCS</span>
+                        <!-- Album 9: Blood Donation Drive (4 Photos) -->
+                        <div onclick="openEventModal('blood-drive-album')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                            <div>
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
+                                    <img src="https://github.com/user-attachments/assets/1d0aab40-2d65-434d-9750-bf0e1c701219" alt="Blood Donation Drive 1" class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/bf90765c-a9ca-4202-a777-8c5f3d9c921b" alt="Blood Donation Drive 2" class="w-full h-full object-cover">
+                                        <div class="relative w-full h-full">
+                                            <img src="https://github.com/user-attachments/assets/2138bd5f-cd1b-4531-afff-edd4843cad4e" alt="Blood Donation Drive 3" class="w-full h-full object-cover">
+                                            <div class="absolute inset-0 bg-navy-950/75 flex items-center justify-center text-white font-extrabold text-xs">+1 Photo</div>
+                                        </div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                    <span class="absolute top-3 left-3 bg-rose-600 text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                        <i class="fa-solid fa-images mr-1"></i> Album • 4 Photos
+                                    </span>
+                                    <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
+                                        9. Blood Donation Drive
+                                    </h3>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-laptop-code text-sky-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Infosys</span>
+                                <div class="p-5">
+                                    <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                        Saving lives through youth compassion — students, faculty, and volunteers came together for our campus Blood Donation Drive in service of humanity.
+                                    </p>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-landmark text-emerald-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">HDFC Bank</span>
+                            </div>
+                            <div class="px-5 pb-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Open 4-Photo Album</span>
+                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Album →</span>
+                            </div>
+                        </div>
+
+                        <!-- Album 10: Student Orientation Day (3 Photos) -->
+                        <div onclick="openEventModal('orientation-album')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                            <div>
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
+                                    <img src="https://github.com/user-attachments/assets/9194a076-3549-42b7-8ca6-f020b16422ef" alt="Orientation Day 1" class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/9ac76201-5b21-49f6-9a38-d984aacd661a" alt="Orientation Day 2" class="w-full h-full object-cover">
+                                        <img src="https://github.com/user-attachments/assets/be611c41-c0a4-461a-a5e2-4e27541605b1" alt="Orientation Day 3" class="w-full h-full object-cover">
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                    <span class="absolute top-3 left-3 bg-sky-500 text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                        <i class="fa-solid fa-images mr-1"></i> Album • 3 Photos
+                                    </span>
+                                    <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
+                                        10. Student Orientation Day
+                                    </h3>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-chart-pie text-amber-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Deloitte</span>
+                                <div class="p-5">
+                                    <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                        Welcoming our newest batch of learners to St. Wilfred's family with academic induction, faculty mentorship, and campus life introductions.
+                                    </p>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-building-columns text-rose-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">ICICI Bank</span>
+                            </div>
+                            <div class="px-5 pb-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Open 3-Photo Album</span>
+                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Album →</span>
+                            </div>
+                        </div>
+
+                        <!-- Album 11: Sports Orientation & Fitness (3 Photos) -->
+                        <div onclick="openEventModal('sports-orientation-album')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                            <div>
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
+                                    <img src="https://github.com/user-attachments/assets/be686f10-f187-4e26-9b2d-cc79ded544db" alt="Sports Orientation 2" class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/169456c9-b3b2-49b8-a8ae-b6a097aff013" alt="Sports Orientation 1" class="w-full h-full object-cover">
+                                        <img src="https://github.com/user-attachments/assets/3bb72b30-1c27-49d3-82f8-747e755be8a9" alt="Sports Orientation 3" class="w-full h-full object-cover">
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                    <span class="absolute top-3 left-3 bg-amber-500 text-navy-950 text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                        <i class="fa-solid fa-images mr-1"></i> Album • 3 Photos
+                                    </span>
+                                    <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
+                                        11. Sports Orientation
+                                    </h3>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-microchip text-indigo-300 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Wipro</span>
+                                <div class="p-5">
+                                    <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                        Igniting athletic spirit, teamwork, and discipline as student-athletes gear up for indoor, outdoor, and intercollegiate sports tournaments.
+                                    </p>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-globe text-cyan-300 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Accenture</span>
+                            </div>
+                            <div class="px-5 pb-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Open 3-Photo Album</span>
+                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Album →</span>
+                            </div>
+                        </div>
+
+                        <!-- Album 12: Green Campus & Cleanliness Drives (3 Photos) -->
+                        <div onclick="openEventModal('eco-drives-album')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                            <div>
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
+                                    <img src="https://github.com/user-attachments/assets/8ecce073-e2a4-4c0f-a046-3a478ffc2ee0" alt="Beach Clean Drive" class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/643c2412-0585-4750-a215-0039b4bcfad3" alt="Beach Clean Drive 2" class="w-full h-full object-cover">
+                                        <img src="https://github.com/user-attachments/assets/baf3cff5-f93a-4616-8dfa-0f54d1082d66" alt="Plantation Drive" class="w-full h-full object-cover">
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                    <span class="absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                        <i class="fa-solid fa-images mr-1"></i> Album • 3 Photos
+                                    </span>
+                                    <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
+                                        12. Beach Clean-Up & Plantation Drive
+                                    </h3>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-industry text-gold-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Parag Milk Foods</span>
+                                <div class="p-5">
+                                    <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                        Environmental stewardship in action — NSS volunteers leading coastal beach clean-up initiatives and green tree-plantation drives for a cleaner tomorrow.
+                                    </p>
                                 </div>
-                                <!-- Set 2 (Seamless Loop) -->
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-building text-gold-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">TCS</span>
+                            </div>
+                            <div class="px-5 pb-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Open 3-Photo Album</span>
+                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Album →</span>
+                            </div>
+                        </div>
+
+                        <!-- Album 13: IBM SkillsBuild & Financial Literacy (3 Photos) -->
+                        <div onclick="openEventModal('ibm-finance-album')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                            <div>
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
+                                    <img src="https://github.com/user-attachments/assets/8f4347a6-3a24-4d88-893f-30d5da9f9ce9" alt="IBM Workshop 1" class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/052ce559-63bc-4947-9f2e-02a4c39e4b80" alt="IBM Workshop 2" class="w-full h-full object-cover">
+                                        <img src="https://github.com/user-attachments/assets/68a483fa-b24f-4ded-8bd9-09695d2f584b" alt="Financial Literacy Workshop" class="w-full h-full object-cover">
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                    <span class="absolute top-3 left-3 bg-blue-600 text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                        <i class="fa-solid fa-images mr-1"></i> Album • 3 Photos
+                                    </span>
+                                    <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
+                                        13. IBM AI & Financial Literacy
+                                    </h3>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-laptop-code text-sky-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Infosys</span>
+                                <div class="p-5">
+                                    <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                        Building future-ready skills through IBM SkillsBuild AI certification workshops and smart financial literacy sessions for undergraduate students.
+                                    </p>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-landmark text-emerald-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">HDFC Bank</span>
+                            </div>
+                        <!-- Album 14: Research Team & Final Year Presentations (5 Photos) -->
+                        <div onclick="openEventModal('research-projects-album')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                            <div>
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
+                                    <img src="https://github.com/user-attachments/assets/915a7da0-bf28-4d42-8205-8d8749e505af" alt="Aavishkar Research Competition" class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/7d6f9fe1-7bbe-4702-97e5-f9394c32f370" alt="Final Year Project Presentation" class="w-full h-full object-cover">
+                                        <div class="relative w-full h-full">
+                                            <img src="https://github.com/user-attachments/assets/d206023b-d6de-4c99-b9b9-af7f056897b2" alt="Research Team" class="w-full h-full object-cover">
+                                            <div class="absolute inset-0 bg-navy-950/75 flex items-center justify-center text-white font-extrabold text-xs">+2 Photos</div>
+                                        </div>
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                    <span class="absolute top-3 left-3 bg-purple-600 text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                        <i class="fa-solid fa-images mr-1"></i> Album • 5 Photos
+                                    </span>
+                                    <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
+                                        14. Aavishkar & Research Projects
+                                    </h3>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-chart-pie text-amber-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Deloitte</span>
+                                <div class="p-5">
+                                    <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                        Showcasing student innovation at the Aavishkar Research Competition alongside our Research Team and final-year scholars presenting live prototypes.
+                                    </p>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-building-columns text-rose-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">ICICI Bank</span>
+                            </div>
+                            <div class="px-5 pb-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Open 5-Photo Album</span>
+                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Album →</span>
+                            </div>
+                        </div>
+
+                        <!-- Album 15: Field Visit, Book Fair & Teachers' Day Moments (3 Photos) -->
+                        <div onclick="openEventModal('field-teachers-album')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden cursor-pointer flex flex-col justify-between group">
+                            <div>
+                                <div class="h-52 bg-slate-900 relative overflow-hidden grid grid-cols-3 gap-0.5">
+                                    <img src="https://github.com/user-attachments/assets/53a06f29-5425-4514-9244-031370b304b1" alt="Book Fair Visit" class="col-span-2 w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <div class="grid grid-rows-2 gap-0.5 h-full">
+                                        <img src="https://github.com/user-attachments/assets/8615ccbe-7b15-410d-bab8-7857f8d466b4" alt="Educational Field Visit" class="w-full h-full object-cover">
+                                        <img src="https://github.com/user-attachments/assets/61d93706-670f-4d7f-bf16-a444885a30eb" alt="Teachers Day Moments" class="w-full h-full object-cover">
+                                    </div>
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent pointer-events-none"></div>
+                                    <span class="absolute top-3 left-3 bg-teal-600 text-white text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                        <i class="fa-solid fa-images mr-1"></i> Album • 3 Photos
+                                    </span>
+                                    <h3 class="absolute bottom-3 left-4 right-4 text-lg font-extrabold text-white font-serif">
+                                        15. Book Fair, Field Visit & Teachers' Day
+                                    </h3>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-microchip text-indigo-300 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Wipro</span>
+                                <div class="p-5">
+                                    <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
+                                        Experiential learning through our Book Fair and educational field visits alongside heartfelt Teachers' Day celebrations honoring our mentors.
+                                    </p>
                                 </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-globe text-cyan-300 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Accenture</span>
-                                </div>
-                                <div class="bg-white/10 border border-white/15 backdrop-blur-xs px-6 py-3.5 rounded-xl flex items-center gap-3 min-w-[200px] justify-center">
-                                    <i class="fa-solid fa-industry text-gold-400 text-lg"></i>
-                                    <span class="font-extrabold text-sm tracking-wide text-white">Parag Milk Foods</span>
-                                </div>
+                            </div>
+                            <div class="px-5 pb-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Open 3-Photo Album</span>
+                                <span class="text-gold-600 group-hover:translate-x-1 transition-transform">View Album →</span>
                             </div>
                         </div>
                     </div>
@@ -5964,12 +6126,28 @@
         }
 
         // Events in Wilfred Data & Modal Controls
-        const wilfredEventKeys = ['garba', 'nss-blood', 'prosphera', 'youth-festival', 'teachers-day', 'international-relations'];
+        const wilfredEventKeys = [
+            'garba',
+            'nss-blood',
+            'prosphera',
+            'youth-festival',
+            'teachers-day',
+            'international-relations',
+            'workshops-album',
+            'independence-album',
+            'blood-drive-album',
+            'orientation-album',
+            'sports-orientation-album',
+            'eco-drives-album',
+            'ibm-finance-album',
+            'research-projects-album',
+            'field-teachers-album'
+        ];
         let currentEventIndex = 0;
 
         const wilfredEventsData = {
             'garba': {
-                badge: 'GARBA • Cultural Celebration',
+                badge: 'GARBA • Cultural Album (7 Photos)',
                 title: 'Garba Nights',
                 image: 'https://github.com/user-attachments/assets/379f0979-babb-4d87-9dcb-37072b48aab7',
                 paragraphs: [
@@ -5980,6 +6158,15 @@
                     'Such celebrations help students stay connected to our culture while encouraging confidence, participation and a sense of belonging.',
                     'At our college, we believe that education is not only about academics but also about experiencing different cultures and celebrating together.',
                     'Because traditions connect us to our roots, while celebrations bring us closer together!'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/379f0979-babb-4d87-9dcb-37072b48aab7', caption: 'Garba Nights – Vibrant Navratri Celebration 1' },
+                    { src: 'https://github.com/user-attachments/assets/bae1fabe-0a86-4a70-9ef6-7b1fad93f8b3', caption: 'Garba Nights – Traditional Dance & Festive Energy 2' },
+                    { src: 'https://github.com/user-attachments/assets/387587df-6874-48ce-bf2b-3838ccb627c0', caption: 'Garba Nights – Students & Faculty Celebrating Together 3' },
+                    { src: 'https://github.com/user-attachments/assets/e24215d9-e5f3-4d01-b2fc-e1734ede185b', caption: 'Garba Nights – Traditional Attire & Joyful Moments 4' },
+                    { src: 'https://github.com/user-attachments/assets/2fe56f74-b12f-48fe-aa43-7c93398f3bc7', caption: 'Garba Nights – Dandiya & Group Rhythm 5' },
+                    { src: 'https://github.com/user-attachments/assets/d3b0d8a7-9a21-4cad-bb49-db7a7263c0d1', caption: 'Garba Nights – Festive Lights & Togetherness 6' },
+                    { src: 'https://github.com/user-attachments/assets/da84a9d2-3928-4d03-8b5d-7854bbe4c83f', caption: 'Garba Nights – Unforgettable Campus Memories 7' }
                 ]
             },
             'nss-blood': {
@@ -6042,8 +6229,152 @@
                     'Through international seminars, cross-cultural dialogues, and global academic interactions, students gain deeper insight into international business, diplomacy, and worldwide career pathways.',
                     'These engagements nurture cross-cultural understanding, global leadership, and confidence to thrive in an interconnected world.'
                 ]
+            },
+            'workshops-album': {
+                badge: 'Photo Album • 10 Photographs',
+                title: 'Skill & Industry Workshops',
+                image: 'https://github.com/user-attachments/assets/c16c36c1-78db-4776-b4be-58fadaca02f4',
+                paragraphs: [
+                    'St. Wilfred’s College regularly conducts interactive skill-development workshops, technical training bootcamps, and expert guest sessions to bridge academic theory with industry expectations.',
+                    'From hands-on practical exercises to career readiness mentoring, these workshops empower students with confidence and real-world problem-solving skills.'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/c16c36c1-78db-4776-b4be-58fadaca02f4', caption: 'Skill & Industry Workshop – Session Highlight 1' },
+                    { src: 'https://github.com/user-attachments/assets/94029367-8e09-4170-8afa-b3f648e364d1', caption: 'Skill & Industry Workshop – Interactive Session 2' },
+                    { src: 'https://github.com/user-attachments/assets/4833ff59-9cde-444b-b964-4fcc1742bab1', caption: 'Skill & Industry Workshop – Student Participation 3' },
+                    { src: 'https://github.com/user-attachments/assets/8cc6c4ee-32ea-4d60-b66b-db416e009ebb', caption: 'Skill & Industry Workshop – Expert Guidance 4' },
+                    { src: 'https://github.com/user-attachments/assets/a3487cff-3c17-4624-a7e5-15d976c87c3d', caption: 'Skill & Industry Workshop – Practical Training 5' },
+                    { src: 'https://github.com/user-attachments/assets/439d1702-62ef-4aea-a03d-168d8e68f2d9', caption: 'Skill & Industry Workshop – Group Activity 6' },
+                    { src: 'https://github.com/user-attachments/assets/4c723eea-5bce-4428-a5d9-ff374c1c8c5a', caption: 'Skill & Industry Workshop – Classroom Learning 7' },
+                    { src: 'https://github.com/user-attachments/assets/6267990c-9f68-4720-95ec-d0611bc8e285', caption: 'Skill & Industry Workshop – Hands-On Demo 8' },
+                    { src: 'https://github.com/user-attachments/assets/30494114-d8b7-4b10-8cba-18b3f4488b63', caption: 'Skill & Industry Workshop – Mentorship Session 9' },
+                    { src: 'https://github.com/user-attachments/assets/346b2ed7-fb7e-4d51-84c2-cdb1c68bf77e', caption: 'Skill & Industry Workshop – Concluding Glimpse 10' }
+                ]
+            },
+            'independence-album': {
+                badge: 'Photo Album • 6 Photographs',
+                title: 'Independence Day Celebrations',
+                image: 'https://github.com/user-attachments/assets/12906306-5f37-4949-8eb1-6d194a1b4044',
+                paragraphs: [
+                    'Filled with patriotic pride and unity, our Independence Day celebrations brought students and faculty together for the ceremonial flag hoisting, national anthem, and inspiring cultural tributes.',
+                    'Celebrating the spirit of freedom, youth responsibility, and dedication toward nation-building.'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/12906306-5f37-4949-8eb1-6d194a1b4044', caption: 'Independence Day Celebration – Campus Gathering 1' },
+                    { src: 'https://github.com/user-attachments/assets/1920d67e-e6af-4c8b-a915-3a45c5afcedf', caption: 'Independence Day Celebration – Patriotic Spirit 2' },
+                    { src: 'https://github.com/user-attachments/assets/cc82e477-1c1d-49d9-b1b2-0e6b5222fd0a', caption: 'Independence Day Celebration – Student Tributes 3' },
+                    { src: 'https://github.com/user-attachments/assets/fd7cd3ec-7699-4db9-bbc7-c27249061b17', caption: 'Independence Day Celebration – Cultural Moment 4' },
+                    { src: 'https://github.com/user-attachments/assets/90ee7d1a-1060-4258-b7b9-9934bd562eba', caption: 'Independence Day Celebration – Faculty & Students 5' },
+                    { src: 'https://github.com/user-attachments/assets/a694d217-d84b-44f7-828e-ce9f50b710ca', caption: 'Independence Day Celebration – Unity & Pride 6' }
+                ]
+            },
+            'blood-drive-album': {
+                badge: 'Photo Album • 4 Photographs',
+                title: 'Blood Donation Drive',
+                image: 'https://github.com/user-attachments/assets/1d0aab40-2d65-434d-9750-bf0e1c701219',
+                paragraphs: [
+                    'True education inspires service to humanity. Our students, NSS volunteers, and faculty members stepped forward enthusiastically during the Blood Donation Drive.',
+                    'Every unit donated reflects our institution’s commitment to community health, empathy, and social responsibility.'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/1d0aab40-2d65-434d-9750-bf0e1c701219', caption: 'Blood Donation Drive – Student & Volunteer Support 1' },
+                    { src: 'https://github.com/user-attachments/assets/bf90765c-a9ca-4202-a777-8c5f3d9c921b', caption: 'Blood Donation Drive – Medical Checkup & Donation 2' },
+                    { src: 'https://github.com/user-attachments/assets/2138bd5f-cd1b-4531-afff-edd4843cad4e', caption: 'Blood Donation Drive – Youth Serving Humanity 3' },
+                    { src: 'https://github.com/user-attachments/assets/e4d9ef68-8abe-4df1-ae6b-0d066d61013b', caption: 'Blood Donation Drive – Donor Appreciation 4' }
+                ]
+            },
+            'orientation-album': {
+                badge: 'Photo Album • 3 Photographs',
+                title: 'Student Orientation Day',
+                image: 'https://github.com/user-attachments/assets/9194a076-3549-42b7-8ca6-f020b16422ef',
+                paragraphs: [
+                    'A warm welcome to our incoming undergraduate batch! Orientation Day introduced new students to academic pathways under NEP 2020, campus facilities, student clubs, and faculty mentors.',
+                    'Beginning an exciting journey of learning, friendship, and holistic growth at St. Wilfred’s College.'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/9194a076-3549-42b7-8ca6-f020b16422ef', caption: 'Orientation Day – Welcoming New Batch 1' },
+                    { src: 'https://github.com/user-attachments/assets/9ac76201-5b21-49f6-9a38-d984aacd661a', caption: 'Orientation Day – Faculty Address & Induction 2' },
+                    { src: 'https://github.com/user-attachments/assets/be611c41-c0a4-461a-a5e2-4e27541605b1', caption: 'Orientation Day – Campus Life Introduction 3' }
+                ]
+            },
+            'sports-orientation-album': {
+                badge: 'Photo Album • 3 Photographs',
+                title: 'Sports Orientation',
+                image: 'https://github.com/user-attachments/assets/be686f10-f187-4e26-9b2d-cc79ded544db',
+                paragraphs: [
+                    'Champions are built through discipline, teamwork, and sportsmanship. During Sports Orientation, students explored athletic opportunities, indoor tournaments, and university-level sports trials.',
+                    'Encouraging physical fitness, resilience, and team spirit across all departments.'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/be686f10-f187-4e26-9b2d-cc79ded544db', caption: 'Sports Orientation – Briefing & Team Spirit 1' },
+                    { src: 'https://github.com/user-attachments/assets/169456c9-b3b2-49b8-a8ae-b6a097aff013', caption: 'Sports Orientation – Student Athletes 2' },
+                    { src: 'https://github.com/user-attachments/assets/3bb72b30-1c27-49d3-82f8-747e755be8a9', caption: 'Sports Orientation – Athletics & Games Overview 3' }
+                ]
+            },
+            'eco-drives-album': {
+                badge: 'Photo Album • 3 Photographs',
+                title: 'Beach Clean-Up & Plantation Drive',
+                image: 'https://github.com/user-attachments/assets/8ecce073-e2a4-4c0f-a046-3a478ffc2ee0',
+                paragraphs: [
+                    'Committed to environmental sustainability, our NSS volunteers organized coastal Beach Clean-Up Drives and green Tree Plantation Drives.',
+                    'Hands-on ecological action teaching students that small collective efforts create a cleaner, greener planet.'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/8ecce073-e2a4-4c0f-a046-3a478ffc2ee0', caption: 'Beach Clean Drive – Coastal Conservation Effort 1' },
+                    { src: 'https://github.com/user-attachments/assets/643c2412-0585-4750-a215-0039b4bcfad3', caption: 'Beach Clean Drive – NSS Volunteers in Action 2' },
+                    { src: 'https://github.com/user-attachments/assets/baf3cff5-f93a-4616-8dfa-0f54d1082d66', caption: 'Plantation Drive – Nurturing a Greener Tomorrow 3' }
+                ]
+            },
+            'ibm-finance-album': {
+                badge: 'Photo Album • 3 Photographs',
+                title: 'IBM AI & Financial Literacy Workshops',
+                image: 'https://github.com/user-attachments/assets/8f4347a6-3a24-4d88-893f-30d5da9f9ce9',
+                paragraphs: [
+                    'Equipping students for the modern digital and financial economy through hands-on IBM SkillsBuild Artificial Intelligence workshops and practical Financial Literacy training.',
+                    'Bridging classroom learning with employability, digital tools, and smart financial planning.'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/8f4347a6-3a24-4d88-893f-30d5da9f9ce9', caption: 'IBM SkillsBuild AI Workshop – Interactive Lab Session 1' },
+                    { src: 'https://github.com/user-attachments/assets/052ce559-63bc-4947-9f2e-02a4c39e4b80', caption: 'IBM SkillsBuild AI Workshop – Student Cohort 2' },
+                    { src: 'https://github.com/user-attachments/assets/68a483fa-b24f-4ded-8bd9-09695d2f584b', caption: 'Financial Literacy Workshop – Smart Money & Banking Awareness 3' }
+                ]
+            },
+            'research-projects-album': {
+                badge: 'Photo Album • 5 Photographs',
+                title: 'Aavishkar Competition & Research Projects',
+                image: 'https://github.com/user-attachments/assets/915a7da0-bf28-4d42-8205-8d8749e505af',
+                paragraphs: [
+                    'Innovation meets execution as our Aavishkar Research Team and final-year undergraduate scholars compete at the Aavishkar Research Competition and present live prototypes and capstone research solutions.',
+                    'Fostering critical inquiry, technical mentorship, and real-world problem-solving.'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/915a7da0-bf28-4d42-8205-8d8749e505af', caption: 'Aavishkar Research Competition – Contingent Showcase 1' },
+                    { src: 'https://github.com/user-attachments/assets/4cc1cfbd-c496-4a23-b49d-51a62bcd4998', caption: 'Aavishkar Research Competition – Project Presentation 2' },
+                    { src: 'https://github.com/user-attachments/assets/7d6f9fe1-7bbe-4702-97e5-f9394c32f370', caption: 'Final Year Project Presentation – Live Prototype Showcase 3' },
+                    { src: 'https://github.com/user-attachments/assets/4a9972ba-d0c9-4148-84c0-c52cae7b3db4', caption: 'Final Year Presentation – Project Evaluation 4' },
+                    { src: 'https://github.com/user-attachments/assets/d206023b-d6de-4c99-b9b9-af7f056897b2', caption: 'St. Wilfred’s Research Team – Student Innovators 5' }
+                ]
+            },
+            'field-teachers-album': {
+                badge: 'Photo Album • 3 Photographs',
+                title: 'Book Fair Visit, Field Visit & Teachers\' Day',
+                image: 'https://github.com/user-attachments/assets/53a06f29-5425-4514-9244-031370b304b1',
+                paragraphs: [
+                    'Memorable campus moments combining experiential learning through our Book Fair Visit and educational field visits with warm Teachers’ Day celebrations honoring the mentors who inspire our students every day.'
+                ],
+                album: [
+                    { src: 'https://github.com/user-attachments/assets/53a06f29-5425-4514-9244-031370b304b1', caption: 'Book Fair Visit – Students & Faculty Exploring Literature 1' },
+                    { src: 'https://github.com/user-attachments/assets/8615ccbe-7b15-410d-bab8-7857f8d466b4', caption: 'Educational Field Visit – Practical Outdoor Exposure 2' },
+                    { src: 'https://github.com/user-attachments/assets/61d93706-670f-4d7f-bf16-a444885a30eb', caption: 'Teachers’ Day Celebration – Gratitude & Bonding 3' }
+                ]
             }
         };
+
+        let activeEventAlbumImages = [];
+
+        function openEventAlbumLightbox(idx) {
+            openScopedLightbox(activeEventAlbumImages, idx);
+        }
 
         function openEventModal(key) {
             const idx = wilfredEventKeys.indexOf(key);
@@ -6073,17 +6404,51 @@
             document.getElementById('ev-title').innerText = ev.title;
 
             const paraContainer = document.getElementById('ev-paragraphs');
-            paraContainer.innerHTML = ev.paragraphs.map((text, index) => {
+            const textHTML = ev.paragraphs.map((text, index) => {
                 const isLast = index === ev.paragraphs.length - 1;
                 if (isLast) {
                     return `<p class="font-bold text-navy-900 bg-amber-50/80 border-l-4 border-gold-500 p-3.5 rounded-r-xl">${text}</p>`;
                 }
                 return `<p>${text}</p>`;
             }).join('');
+
+            if (ev.album && ev.album.length > 0) {
+                activeEventAlbumImages = ev.album.map(item => ({
+                    src: item.src,
+                    caption: item.caption,
+                    month: ev.title
+                }));
+
+                const albumGridHTML = `
+                    <div class="pt-4 border-t border-slate-200 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h4 class="text-sm sm:text-base font-extrabold text-navy-900 font-serif flex items-center gap-2">
+                                <i class="fa-solid fa-images text-gold-600"></i> Event Photo Album (${ev.album.length} Photos)
+                            </h4>
+                            <span class="text-[11px] font-semibold text-slate-500">Click any photo to view full screen</span>
+                        </div>
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                            ${ev.album.map((photo, pIdx) => `
+                                <div onclick="openEventAlbumLightbox(${pIdx})" class="group relative rounded-xl overflow-hidden border border-slate-200 bg-slate-900 shadow-2xs hover:shadow-lg transition-all duration-300 cursor-pointer aspect-[4/3]">
+                                    <img src="${photo.src}" alt="${photo.caption}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-transparent to-transparent opacity-60 group-hover:opacity-90 transition-opacity"></div>
+                                    <div class="absolute top-2 right-2 w-7 h-7 rounded-full bg-white/95 text-navy-900 flex items-center justify-center text-[11px] opacity-0 group-hover:opacity-100 transition">
+                                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                                    </div>
+                                    <p class="absolute bottom-2 left-2.5 right-2.5 text-white text-[10px] font-bold leading-snug line-clamp-2">${photo.caption}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+                paraContainer.innerHTML = textHTML + albumGridHTML;
+            } else {
+                activeEventAlbumImages = [];
+                paraContainer.innerHTML = textHTML;
+            }
         }
 
         // Student Corner Data & Popup Controls (3 Clubs: Student Committee, NSS Committee, Aavishkar Club)
-// Student Corner Data & Popup Controls (3 Clubs: Student Committee, NSS Committee, Aavishkar Club)
         const studentCornerData = {
             'council': {
                 title: 'Student Committee',
