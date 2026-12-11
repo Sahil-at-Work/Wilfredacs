@@ -7,7 +7,8 @@ OjasBadaya: <img width="653" height="503" alt="image" src="https://github.com/us
 
 Wilfred Building: <img width="640" height="318" alt="image" src="https://github.com/user-attachments/assets/182e8da9-1a0e-4661-987d-5f5da6df8628" />
 
-Principal : Dr. Sujata Yadav : <img width="520" height="567" alt="image" src="https://github.com/user-attachments/assets/6245d653-1336-4445-9064-f5f90032fa75" />
+Principal : Dr. Sujata Yadav : <img width="297" height="377" alt="image" src="https://github.com/user-attachments/assets/2e41fb43-0aba-4146-8cfd-2507b063c60f" />
+
 Head of Department: 
 1. Firoza Mirza: <img width="427" height="330" alt="image" src="https://github.com/user-attachments/assets/3541cd19-f846-42af-ad20-91680a46b926" />
 2. Dewang Ashar: <img width="425" height="326" alt="image" src="https://github.com/user-attachments/assets/02d57aae-ea27-4546-8723-37a4517d55cc" />
