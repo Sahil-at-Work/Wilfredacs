@@ -4483,25 +4483,13 @@
             },
             'placement': {
                 label: 'Placement Cell',
-                badge: 'Training & Corporate Relations',
+                badge: 'Training & Corporate Relations • AY 2026-27',
                 icon: 'fa-solid fa-briefcase',
                 title: 'Training & Placement Cell',
-                subtitle: 'Bridging the gap between campus talent and corporate recruiters through pre-placement training, internships, and campus drives.',
+                subtitle: 'Bridging the gap between campus talent and corporate recruiters through pre-placement training, workshops, internships, and campus drives.',
                 coordinator: 'Prof. Vikram Pandey (Training & Placement Officer)',
                 email: 'placements@stwilfredscollege.com',
-                overview: 'Our dedicated Training & Placement Cell works year-round with 100+ corporate partners across IT, Banking, Finance, Consulting, Media, and FMCG sectors to ensure a 90% placement rate with packages reaching up to 12 LPA.',
-                objectives: [
-                    'Organizing on-campus and pool-campus recruitment drives for graduating batches.',
-                    'Conducting aptitude training, resume-building clinics, group discussions, and mock interviews.',
-                    'Facilitating summer internships and live corporate projects across all degree programs.',
-                    'Hosting industry-academia conclaves, corporate guest lectures, and industrial visits.'
-                ],
-                highlights: [
-                    { title: '90% Placement Track Record', desc: 'Strong placement conversions across TCS, Infosys, Deloitte, HDFC Bank, ICICI Bank, and Wipro.' },
-                    { title: 'Up to 12 LPA Highest Package', desc: 'Competitive compensation packages with a 6 LPA average across corporate roles.' },
-                    { title: 'Pre-Placement Bootcamps', desc: 'Intensive soft-skills, Excel, Tally, and technical coding readiness modules.' },
-                    { title: '100+ Recruiting Partners', desc: 'Active MoUs and corporate tie-ups across Mumbai Metropolitan Region.' }
-                ]
+                isCustomPlacement: true
             },
             'examination': {
                 label: 'Examination Cell',
@@ -4635,6 +4623,13 @@
             // Render dedicated full Sports Cell showcase when 'sports' is selected
             if (key === 'sports') {
                 body.innerHTML = renderSportsCellHTML();
+                openModal('cellDetailModal');
+                return;
+            }
+
+            // Render dedicated full Placement Cell showcase when 'placement' is selected
+            if (key === 'placement') {
+                body.innerHTML = renderPlacementCellHTML();
                 openModal('cellDetailModal');
                 return;
             }
@@ -5269,6 +5264,222 @@
 
         function openSportsLightbox(globalIdx) {
             openScopedLightbox(allSportsGalleryImages, globalIdx);
+        }
+
+        // ==================== PLACEMENT CELL DATA & SCOPED LIGHTBOX ====================
+        const placedStudentsList = [
+            {
+                name: 'Hannan Sayyed',
+                company: "Anan's Brize",
+                photo: 'https://github.com/user-attachments/assets/1560c46c-cc39-4df4-a5ec-a9b8551b34fe'
+            },
+            {
+                name: 'Abdul Rehman Sayed',
+                company: 'Neoskillz',
+                photo: 'https://github.com/user-attachments/assets/e3e04f55-c11e-46af-9fa8-38f7a71e1857'
+            },
+            {
+                name: 'Daiyyan Khan',
+                company: 'S3 Global Solutions',
+                photo: 'https://github.com/user-attachments/assets/7b026697-7f34-4a5f-869f-14a4d17dc2f4'
+            },
+            {
+                name: 'Glen Gonsalves',
+                company: 'Iconic Business Solutions',
+                photo: 'https://github.com/user-attachments/assets/19ba09b8-317f-4dcb-b4a4-2dde0e1db044'
+            }
+        ];
+
+        const placementActivitiesConducted = [
+            {
+                number: '01',
+                title: 'AI Training Workshop conducted in collaboration with IBM SkillsBuild',
+                date: '23 to 27 June 2026',
+                badge: '5-Day AI Training Camp • IBM SkillsBuild & Magic Bus',
+                description: "St. Wilfred's College of Arts, Science and Commerce, in association with Magic Bus India Foundation and IBM SkillsBuild, organised a 5-Day AI Training Camp aimed at introducing students to the fundamentals and practical applications of Artificial Intelligence. The camp was designed to build awareness of AI tools and concepts among undergraduate students, strengthen their digital and employability skills, and prepare them for opportunities in the evolving technology landscape. Sessions were conducted through interactive lectures, group activities, live demonstrations of AI tools such as ChatGPT and Gemini, and hands-on discussions covering topics ranging from the basics of AI to concepts of cybersecurity and safe digital practices. The camp concluded with a valedictory function where certificates were distributed to the participants.",
+                objectives: [
+                    'To introduce students to Artificial Intelligence and its real-world applications.',
+                    'To build familiarity with popular AI tools such as ChatGPT and Gemini.',
+                    "To enhance students' digital literacy and problem-solving skills through interactive activities.",
+                    "To bridge the gap between classroom learning and employability skills, in line with the 'Childhood to Livelihood' mission of Magic Bus.",
+                    'To recognise and certify student participation through official IBM SkillsBuild & Magic Bus certification.'
+                ],
+                images: [
+                    { src: 'https://github.com/user-attachments/assets/f31133af-de43-4736-b695-980334803352', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 1' },
+                    { src: 'https://github.com/user-attachments/assets/94bd5cbb-868a-4847-88ce-18195b5207bb', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 2' },
+                    { src: 'https://github.com/user-attachments/assets/0d1becdd-615b-45a3-a9ce-f0954f92f32c', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 3' },
+                    { src: 'https://github.com/user-attachments/assets/1d02e88c-1360-4fd8-bb22-a1f3de3a1b5b', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 4' },
+                    { src: 'https://github.com/user-attachments/assets/c2745fc6-f883-4d5a-98c7-fbffcefbafe3', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 5' },
+                    { src: 'https://github.com/user-attachments/assets/50cbbc45-73eb-4a60-a6c9-5aff265a54bf', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 6' },
+                    { src: 'https://github.com/user-attachments/assets/b9b25d2b-988f-4fda-96bb-f8d134fdd865', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 7' },
+                    { src: 'https://github.com/user-attachments/assets/3dd8c0b9-c484-4ab6-8a56-b506944ef9a2', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 8' },
+                    { src: 'https://github.com/user-attachments/assets/3f0780d2-0353-4935-8e21-a6f4adba615d', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 9' },
+                    { src: 'https://github.com/user-attachments/assets/10e14ba3-ff5f-4ae4-bfcd-64c598fd9da8', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 10' },
+                    { src: 'https://github.com/user-attachments/assets/164f3bf5-9ef1-4ce2-9a95-3e6ee707273b', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 11' },
+                    { src: 'https://github.com/user-attachments/assets/7d9d4b8a-4b0e-4e7a-b535-a60eb3ced2f6', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Highlight 12' },
+                    { src: 'https://github.com/user-attachments/assets/bd63c741-9dde-4fb6-89b9-cb2766d2cc48', caption: 'AI Training Workshop (IBM SkillsBuild & Magic Bus, 23–27 June 2026) – Valedictory & Certificates 13' }
+                ]
+            },
+            {
+                number: '02',
+                title: 'Financial Literacy Workshop',
+                date: '26th June 2026',
+                badge: 'Career & Finance Readiness • 26th June 2026',
+                description: 'Conducted on 26th June 2026 to equip students with essential personal finance, budgeting, smart savings, banking awareness, and investment fundamentals for career and financial independence.',
+                objectives: [],
+                images: [
+                    { src: 'https://github.com/user-attachments/assets/cd9636ce-c2b3-4c66-8310-fa8910181f08', caption: 'Financial Literacy Workshop (26th June 2026) – Session Highlight 1' },
+                    { src: 'https://github.com/user-attachments/assets/d9392a7a-3b5f-43ca-a862-ce34676675f0', caption: 'Financial Literacy Workshop (26th June 2026) – Student Participation 2' },
+                    { src: 'https://github.com/user-attachments/assets/c3a652cf-57e1-4ae4-9d9f-02c6504c9b87', caption: 'Financial Literacy Workshop (26th June 2026) – Interactive Discussion 3' }
+                ]
+            },
+            {
+                number: '03',
+                title: 'Emarticus Internship Drive',
+                date: '21 July 2026',
+                badge: 'Campus Internship & Recruitment Drive • 21 July 2026',
+                description: 'Campus internship and recruitment drive conducted in collaboration with Emarticus on 21st July 2026, providing students with direct corporate screening, aptitude evaluation, and internship placement opportunities.',
+                objectives: [],
+                images: [
+                    { src: 'https://github.com/user-attachments/assets/f2bb3d75-0cd0-4c5b-8d78-92be7b5f1db7', caption: 'Emarticus Internship Drive (21 July 2026) – Drive Highlight 1' },
+                    { src: 'https://github.com/user-attachments/assets/03e3e11d-2049-4cc8-bbdc-e535ee01e9cf', caption: 'Emarticus Internship Drive (21 July 2026) – Orientation & Screening 2' },
+                    { src: 'https://github.com/user-attachments/assets/46b61c8c-2c38-49ed-842e-9818819efdf6', caption: 'Emarticus Internship Drive (21 July 2026) – Student Assessment 3' },
+                    { src: 'https://github.com/user-attachments/assets/5a4eefa4-f31d-419d-a296-92df04e23bbf', caption: 'Emarticus Internship Drive (21 July 2026) – Corporate Interaction 4' },
+                    { src: 'https://github.com/user-attachments/assets/b4b11ffb-c3f5-422d-b62f-f774725d3775', caption: 'Emarticus Internship Drive (21 July 2026) – Drive Glimpse 5' }
+                ]
+            }
+        ];
+
+        const allPlacementGalleryImages = placementActivitiesConducted.flatMap(act =>
+            act.images.map(img => ({
+                src: img.src,
+                caption: img.caption,
+                month: `${act.title} (${act.date})`
+            }))
+        );
+
+        function openPlacementLightbox(globalIdx) {
+            openScopedLightbox(allPlacementGalleryImages, globalIdx);
+        }
+
+        function renderPlacementCellHTML() {
+            let photoCounter = 0;
+
+            const activitiesHTML = placementActivitiesConducted.map(act => {
+                const objectivesBlock = (act.objectives && act.objectives.length)
+                    ? `
+                        <div class="bg-navy-50/70 rounded-xl border border-navy-100 p-4 space-y-2">
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-navy-900 flex items-center gap-1.5">
+                                <i class="fa-solid fa-bullseye text-gold-600"></i> Objectives
+                            </span>
+                            <ul class="space-y-1.5 text-xs text-slate-700">
+                                ${act.objectives.map(obj => `
+                                    <li class="flex items-start gap-2">
+                                        <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5 shrink-0"></i>
+                                        <span>${obj}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    `
+                    : '';
+
+                const galleryCards = act.images.map(img => {
+                    const idx = photoCounter++;
+                    return `
+                        <div onclick="openPlacementLightbox(${idx})" class="group relative rounded-xl overflow-hidden border border-slate-200 bg-slate-900 shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer aspect-[4/3]">
+                            <img src="${img.src}" alt="${img.caption}" loading="lazy" onerror="this.src='https://placehold.co/600x450/062356/fbbf24?text=Placement+Event'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out">
+                            <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/15 to-transparent opacity-65 group-hover:opacity-95 transition-opacity duration-300"></div>
+                            <div class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/95 text-navy-900 flex items-center justify-center text-xs shadow-md opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all duration-300">
+                                <i class="fa-solid fa-magnifying-glass-plus"></i>
+                            </div>
+                            <div class="absolute bottom-2.5 left-3 right-3 text-white">
+                                <p class="text-[11px] font-bold leading-snug line-clamp-2">${img.caption}</p>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+
+                return `
+                    <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-xs space-y-4">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+                            <h5 class="text-base sm:text-lg font-extrabold text-navy-900 font-serif flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-full bg-navy-900 text-gold-400 font-extrabold text-xs flex items-center justify-center shrink-0">${act.number}</span>
+                                <span>${act.title}</span>
+                            </h5>
+                            <span class="text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+                                <i class="fa-regular fa-calendar mr-1"></i> ${act.date}
+                            </span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${act.description}</p>
+                        ${objectivesBlock}
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 pt-1">
+                            ${galleryCards}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            return `
+                <!-- Placement Cell Coordinator Header Banner -->
+                <div class="bg-navy-50 border border-navy-100 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex items-center gap-3.5">
+                        <img src="https://github.com/user-attachments/assets/5e74d758-9ba6-44e1-a0af-d0775f51802d" alt="Prof. Vikram Pandey" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=VP'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow-xs shrink-0">
+                        <div>
+                            <span class="text-[10px] font-extrabold uppercase tracking-wider text-navy-800 block">Training & Placement Officer</span>
+                            <p class="text-sm sm:text-base font-extrabold text-navy-900 mt-0.5">Prof. Vikram Pandey</p>
+                        </div>
+                    </div>
+                    <a href="mailto:placements@stwilfredscollege.com" class="inline-flex items-center gap-2 bg-white border border-navy-200 text-navy-900 hover:bg-navy-900 hover:text-white transition px-3.5 py-2 rounded-lg text-xs font-bold shrink-0">
+                        <i class="fa-solid fa-envelope text-gold-600"></i> placements@stwilfredscollege.com
+                    </a>
+                </div>
+
+                <!-- Placed Students Showcase (4 Students) -->
+                <div class="space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                        <h4 class="text-lg sm:text-xl font-extrabold text-navy-900 font-serif flex items-center gap-2">
+                            <i class="fa-solid fa-user-graduate text-gold-600"></i> Our Placed Students
+                        </h4>
+                        <span class="text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+                            Campus Selection Highlights
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                        ${placedStudentsList.map((st, idx) => `
+                            <div class="bg-white rounded-2xl border border-slate-200 shadow-xs hover:shadow-xl hover:border-gold-400 transition-all duration-300 overflow-hidden flex flex-col justify-between group">
+                                <div class="h-60 bg-slate-100 relative overflow-hidden">
+                                    <img src="${st.photo}" alt="${st.name}" onerror="this.src='https://placehold.co/400x480/062356/fbbf24?text=${encodeURIComponent(st.name)}'" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500">
+                                    <span class="absolute top-3 left-3 bg-navy-900 text-gold-400 text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full shadow">
+                                        0${idx + 1} • Placed
+                                    </span>
+                                </div>
+                                <div class="p-4 text-center bg-white border-t border-slate-100">
+                                    <h5 class="font-extrabold text-navy-900 text-sm sm:text-base">${st.name}</h5>
+                                    <div class="mt-1.5 inline-flex items-center gap-1.5 bg-amber-50 border border-amber-200 text-amber-900 px-3 py-1 rounded-full text-xs font-extrabold">
+                                        <i class="fa-solid fa-building text-gold-600 text-[11px]"></i>
+                                        <span>${st.company}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+
+                <!-- Workshops & Internship Drives Conducted -->
+                <div class="space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2">
+                        <h4 class="text-lg sm:text-xl font-extrabold text-navy-900 font-serif flex items-center gap-2">
+                            <i class="fa-solid fa-chalkboard-user text-gold-600"></i> Workshops & Internship Drives Conducted
+                        </h4>
+                        <span class="text-xs font-bold text-slate-500">Click any photograph to view in full-screen slider</span>
+                    </div>
+                    <div class="space-y-5">
+                        ${activitiesHTML}
+                    </div>
+                </div>
+            `;
         }
 
         function renderSportsCellHTML() {
