@@ -42,6 +42,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Preconnect to Image Host & Fast WebP CDN -->
+    <link rel="preconnect" href="https://github.com" crossorigin>
+    <link rel="preconnect" href="https://wsrv.nl" crossorigin>
     
     <style>
         .hero-pattern {
@@ -97,6 +100,22 @@
 
         .animate-marquee:hover {
             animation-play-state: paused;
+        }
+
+        /* Progressive Image Loading Shimmer & Smooth Fade-In */
+        @keyframes imgShimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+
+        img.img-loading {
+            background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+            background-size: 200% 100%;
+            animation: imgShimmer 1.4s infinite linear;
+        }
+
+        img.img-loaded {
+            animation: none;
         }
     </style>
 </head>
@@ -7062,7 +7081,108 @@
             startTestimonialRotation();
             renderHeroSlide(0);
             startHeroCarousel();
+            initImageOptimizer();
         });
+
+        // ==================== SMART IMAGE CDN OPTIMIZER & LAZY LOADER ====================
+        function getOptimizedImageUrl(originalUrl, maxWidth = 720, quality = 78) {
+            if (!originalUrl || typeof originalUrl !== 'string') return originalUrl;
+            // Already optimized or data/placeholder URL
+            if (originalUrl.includes('wsrv.nl') || originalUrl.startsWith('data:') || originalUrl.includes('placehold.co')) {
+                return originalUrl;
+            }
+            // Optimize heavy GitHub user-attachment photos (often 4000px+ / 3-6MB) into fast WebP
+            if (originalUrl.includes('github.com/user-attachments/assets/')) {
+                return `https://wsrv.nl/?url=${encodeURIComponent(originalUrl)}&w=${maxWidth}&q=${quality}&output=webp&we`;
+            }
+            return originalUrl;
+        }
+
+        function optimizeImgElement(img) {
+            if (!img || img.dataset.optimized === '1') return;
+            const rawSrc = img.getAttribute('src');
+            if (!rawSrc) return;
+
+            img.dataset.optimized = '1';
+            img.decoding = 'async';
+
+            // Keep above-the-fold header logo & first hero slide eager + high priority
+            const isAboveFold = img.closest('header') || img.closest('#heroSlide0');
+            if (isAboveFold) {
+                img.fetchPriority = 'high';
+            } else if (!img.getAttribute('loading')) {
+                img.loading = 'lazy';
+            }
+
+            // Use higher resolution for lightbox / main modal previews, compact WebP for cards & avatars
+            const isLargePreview = img.id === 'cl-lightbox-img' || img.id === 'ev-image' || img.id === 'cg-image';
+            const targetWidth = isLargePreview ? 1400 : 700;
+            const targetQuality = isLargePreview ? 84 : 78;
+
+            if (rawSrc.includes('github.com/user-attachments/assets/')) {
+                img.dataset.rawSrc = rawSrc;
+                const optimizedSrc = getOptimizedImageUrl(rawSrc, targetWidth, targetQuality);
+
+                // Automatic fallback to original GitHub URL if CDN proxy ever fails
+                const prevOnError = img.onerror;
+                img.onerror = function () {
+                    if (this.dataset.rawSrc && this.src !== this.dataset.rawSrc) {
+                        this.src = this.dataset.rawSrc;
+                        return;
+                    }
+                    if (typeof prevOnError === 'function') {
+                        prevOnError.call(this);
+                    }
+                };
+
+                img.src = optimizedSrc;
+            }
+
+            // Add subtle shimmer skeleton until image finishes decoding
+            if (!img.complete) {
+                img.classList.add('img-loading');
+                img.addEventListener('load', () => {
+                    img.classList.remove('img-loading');
+                    img.classList.add('img-loaded');
+                }, { once: true });
+            }
+        }
+
+        function initImageOptimizer() {
+            // Optimize all initial images in DOM
+            document.querySelectorAll('img').forEach(optimizeImgElement);
+
+            // Watch for dynamically injected modal/tab/album images & src updates
+            const observer = new MutationObserver((mutations) => {
+                mutations.forEach((mutation) => {
+                    if (mutation.type === 'childList') {
+                        mutation.addedNodes.forEach((node) => {
+                            if (node.nodeType === 1) {
+                                if (node.tagName === 'IMG') {
+                                    optimizeImgElement(node);
+                                } else if (node.querySelectorAll) {
+                                    node.querySelectorAll('img').forEach(optimizeImgElement);
+                                }
+                            }
+                        });
+                    } else if (mutation.type === 'attributes' && mutation.attributeName === 'src' && mutation.target.tagName === 'IMG') {
+                        const img = mutation.target;
+                        const currentSrc = img.getAttribute('src') || '';
+                        if (currentSrc.includes('github.com/user-attachments/assets/') && !currentSrc.includes('wsrv.nl') && img.dataset.rawSrc !== currentSrc) {
+                            delete img.dataset.optimized;
+                            optimizeImgElement(img);
+                        }
+                    }
+                });
+            });
+
+            observer.observe(document.body, {
+                childList: true,
+                subtree: true,
+                attributes: true,
+                attributeFilter: ['src']
+            });
+        }
     </script>
 </body>
 </html>
