@@ -12,15 +12,19 @@
                 extend: {
                     colors: {
                         navy: {
-                            800: '#0A3170',
-                            900: '#062356',
-                            950: '#031433',
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            200: '#a7f3d0',
+                            700: '#166534',
+                            800: '#145a3d',
+                            900: '#0f4c36',
+                            950: '#093626',
                         },
                         royal: {
-                            500: '#1d4ed8',
-                            600: '#0A3170',
-                            700: '#062356',
-                            800: '#041738',
+                            500: '#10b981',
+                            600: '#145a3d',
+                            700: '#0f4c36',
+                            800: '#093626',
                         },
                         gold: {
                             400: '#fbbf24',
@@ -35,6 +39,13 @@
                 }
             }
         }
+        // Early safe globals so mouse hover over hero carousel never throws ReferenceError before footer script loads
+        window._heroPaused = false;
+        window.pauseHeroCarousel = function () { window._heroPaused = true; };
+        window.resumeHeroCarousel = function () { window._heroPaused = false; };
+        window.nextHeroSlide = window.nextHeroSlide || function () {};
+        window.prevHeroSlide = window.prevHeroSlide || function () {};
+        window.goToHeroSlide = window.goToHeroSlide || function () {};
     </script>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,17 +59,22 @@
     
     <style>
         .hero-pattern {
-            background-color: #062356;
+            background-color: #11533b;
             background-image: 
-                radial-gradient(circle at 20% 50%, rgba(30, 88, 200, 0.35) 0%, transparent 50%),
-                radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 40%),
-                radial-gradient(circle at 90% 80%, rgba(14, 165, 233, 0.18) 0%, transparent 40%),
-                radial-gradient(rgba(255, 255, 255, 0.15) 1.5px, transparent 1.5px);
-            background-size: 100% 100%, 100% 100%, 100% 100%, 28px 28px;
+                linear-gradient(125deg, rgba(16, 185, 129, 0.24) 0%, rgba(17, 83, 59, 0) 42%, rgba(251, 191, 36, 0.08) 72%, rgba(6, 78, 59, 0.45) 100%),
+                radial-gradient(ellipse at 18% 35%, rgba(52, 211, 153, 0.28) 0%, transparent 55%),
+                radial-gradient(ellipse at 82% 72%, rgba(167, 243, 208, 0.18) 0%, transparent 50%),
+                repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.03) 0px, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 36px),
+                radial-gradient(rgba(255, 255, 255, 0.14) 1.5px, transparent 1.5px);
+            background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px;
         }
 
         .circular-frame-glow {
-            box-shadow: 0 0 0 12px rgba(255, 255, 255, 0.15), 0 0 0 24px rgba(255, 255, 255, 0.05), 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            box-shadow: 0 0 0 12px rgba(251, 191, 36, 0.2), 0 0 0 24px rgba(167, 243, 208, 0.09), 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+        }
+
+        .circular-frame-glow {
+            box-shadow: 0 0 0 12px rgba(251, 191, 36, 0.18), 0 0 0 24px rgba(167, 243, 208, 0.08), 0 25px 50px -12px rgba(0, 0, 0, 0.45);
         }
 
         .skip-link {
@@ -80,10 +96,10 @@
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #f1f5f9;
+            background: #ecfdf5;
         }
         ::-webkit-scrollbar-thumb {
-            background: #062356;
+            background: #0f4c36;
             border-radius: 4px;
         }
 
@@ -119,7 +135,7 @@
         }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-navy-900 selection:text-white">
+<body class="bg-emerald-50/40 text-slate-800 font-sans antialiased selection:bg-navy-900 selection:text-white">
 
     <!-- Accessibility Skip Link -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -156,8 +172,8 @@
 
     <!-- HEADER BRANDING -->
     <header class="bg-white border-b border-slate-200 py-3 shadow-xs">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-            <div class="flex items-center space-x-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
+            <div class="flex items-center space-x-3.5 sm:space-x-4 w-full">
                 <!-- Crest Logo -->
                 <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white flex items-center justify-center border-2 border-gold-400 shadow-md shrink-0 cursor-pointer overflow-hidden p-1" onclick="switchView('home')">
                     <img src="https://github.com/user-attachments/assets/0e9b3715-628e-43ab-9189-657c019f2e47" 
@@ -165,24 +181,26 @@
                          onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=SWC'"
                          class="w-full h-full object-contain rounded-full">
                 </div>
-                <div>
-                    <h1 class="text-lg sm:text-2xl lg:text-3xl font-extrabold text-navy-900 tracking-tight leading-tight font-serif cursor-pointer" onclick="switchView('home')">
+                <div class="min-w-0 flex-1">
+                    <h1 class="text-sm sm:text-xl lg:text-2xl xl:text-[26px] font-extrabold text-navy-900 tracking-tight leading-tight font-serif cursor-pointer lg:whitespace-nowrap" onclick="switchView('home')">
                         ST. WILFRED'S COLLEGE OF ARTS, COMMERCE & SCIENCE
                     </h1>
-                    <p class="text-xs sm:text-sm font-semibold text-slate-600 flex items-center gap-2">
+                    <div class="mt-1.5 flex flex-wrap items-center gap-2 sm:gap-2.5 text-xs sm:text-sm font-semibold text-slate-600">
                         <span>MIRA ROAD (EAST), MUMBAI</span>
-                        <span class="hidden sm:inline text-slate-300">•</span>
-                        <span class="hidden sm:inline text-navy-800 font-medium">Affiliated to University of Mumbai</span>
-                    </p>
-                </div>
-            </div>
-            <div class="hidden lg:flex items-center gap-4 border-l border-slate-200 pl-6">
-                <div class="text-right">
-                    <span class="block text-xs font-semibold text-slate-500 uppercase tracking-wider">Approved Institution</span>
-                    <span class="text-xs font-extrabold text-navy-900">Approved by AICTE & Affiliated to Mumbai University</span>
-                </div>
-                <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-navy-900">
-                    <i class="fa-solid fa-award text-xl"></i>
+                        <span class="text-slate-300">•</span>
+                        <a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white border border-navy-200 px-2.5 py-0.5 rounded-full text-[11px] font-bold transition shadow-2xs group">
+                            <i class="fa-solid fa-shield-halved text-gold-600 group-hover:text-gold-400"></i>
+                            <span>Approved by AICTE</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                        </a>
+                        <a href="https://mu.ac.in/" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex items-center gap-1.5 bg-amber-50 hover:bg-gold-500 text-navy-950 border border-amber-300 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold transition shadow-2xs group">
+                            <i class="fa-solid fa-building-columns text-navy-900"></i>
+                            <span>University of Mumbai</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -323,30 +341,45 @@
         <div id="view-home" class="view-content">
 
             <!-- 3. HERO CAROUSEL SECTION -->
-            <section id="heroCarousel" onmouseenter="pauseHeroCarousel()" onmouseleave="resumeHeroCarousel()" class="relative hero-pattern text-white overflow-hidden min-h-[520px] lg:min-h-[580px] flex items-center">
-                <div class="absolute inset-0 pointer-events-none overflow-hidden opacity-30">
-                    <svg class="absolute -top-24 -left-24 w-[600px] h-[600px]" viewBox="0 0 100 100">
-                        <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="0.5" fill="none" class="text-white"/>
-                        <circle cx="50" cy="50" r="35" stroke="currentColor" stroke-width="0.3" fill="none" class="text-white"/>
+            <section id="heroCarousel" onmouseenter="pauseHeroCarousel()" onmouseleave="resumeHeroCarousel()" class="relative hero-pattern text-white overflow-hidden min-h-[640px] lg:min-h-[730px] flex items-center">
+                <!-- Rich Emerald Ambient Light Beams & Subtle Architectural Waves (No Geometric Circles) -->
+                <div class="absolute inset-0 pointer-events-none overflow-hidden">
+                    <div class="absolute -top-32 left-1/4 w-[520px] h-[520px] bg-emerald-400/15 blur-3xl rotate-12"></div>
+                    <div class="absolute -bottom-32 right-1/4 w-[480px] h-[480px] bg-amber-300/10 blur-3xl -rotate-12"></div>
+                    <svg class="absolute inset-0 w-full h-full opacity-20" preserveAspectRatio="none" viewBox="0 0 1440 640" fill="none">
+                        <path d="M-80 510 C 320 390, 680 610, 1520 420" stroke="url(#heroWaveGold)" stroke-width="1.5"/>
+                        <path d="M-80 555 C 360 435, 720 645, 1520 465" stroke="url(#heroWaveMint)" stroke-width="1"/>
+                        <path d="M-60 120 C 420 220, 920 40, 1500 170" stroke="url(#heroWaveMint)" stroke-width="1.2"/>
+                        <defs>
+                            <linearGradient id="heroWaveGold" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#fbbf24" stop-opacity="0"/>
+                                <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.7"/>
+                                <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+                            </linearGradient>
+                            <linearGradient id="heroWaveMint" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#a7f3d0" stop-opacity="0"/>
+                                <stop offset="50%" stop-color="#a7f3d0" stop-opacity="0.6"/>
+                                <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0"/>
+                            </linearGradient>
+                        </defs>
                     </svg>
-                    <svg class="absolute -bottom-24 -right-24 w-[520px] h-[520px]" viewBox="0 0 100 100">
-                        <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="0.5" fill="none" class="text-sky-300"/>
-                        <circle cx="50" cy="50" r="32" stroke="currentColor" stroke-width="0.4" fill="none" class="text-gold-400"/>
-                    </svg>
+                    <span class="hidden sm:block absolute top-14 left-12 text-gold-300/40 text-xs">✦</span>
+                    <span class="hidden sm:block absolute bottom-20 left-1/3 text-emerald-200/35 text-sm">✦</span>
+                    <span class="hidden sm:block absolute top-20 right-16 text-gold-300/40 text-base">✦</span>
                 </div>
 
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 relative z-10 w-full">
+                <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-12 relative z-10 w-full">
                     <!-- SLIDE 1: Practical Industry Insights (Updated with Aavishkar Image) -->
-                    <div id="heroSlide0" class="hero-slide grid grid-cols-1 lg:grid-cols-12 gap-8 items-center transition-all duration-700">
-                        <!-- Left: Circular Framed Hero Image -->
-                        <div class="lg:col-span-5 flex justify-center items-center relative">
-                            <div class="w-[280px] h-[280px] sm:w-[350px] sm:h-[350px] rounded-full p-2 bg-gradient-to-tr from-sky-400 via-white to-navy-800 circular-frame-glow relative overflow-hidden group">
+                    <div id="heroSlide0" class="hero-slide grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center transition-all duration-700">
+                        <!-- Left: Enlarged Circular Framed Hero Image -->
+                        <div class="lg:col-span-7 flex justify-center items-center relative">
+                            <div class="w-[370px] h-[370px] sm:w-[490px] sm:h-[490px] lg:w-[560px] lg:h-[560px] xl:w-[600px] xl:h-[600px] rounded-full p-3 bg-gradient-to-tr from-gold-400 via-emerald-100 to-navy-800 circular-frame-glow relative overflow-hidden group">
                                 <div class="w-full h-full rounded-full overflow-hidden relative">
                                     <img src="https://github.com/user-attachments/assets/c36bcd7c-1fb9-4faa-b217-f33ba4587c98" 
                                          alt="Aavishkar Research & Practical Industry Insights at St. Wilfred's College" 
-                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end justify-center pb-6">
-                                        <span class="bg-navy-900/90 text-gold-400 text-xs font-bold px-3 py-1 rounded-full border border-gold-400/30 backdrop-blur-md">
+                                         class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end justify-center pb-8">
+                                        <span class="bg-navy-900/90 text-gold-400 text-xs font-bold px-4 py-1.5 rounded-full border border-gold-400/30 backdrop-blur-md">
                                             <i class="fa-solid fa-flask-vial mr-1"></i> Aavishkar Research & Industry Exposure
                                         </span>
                                     </div>
@@ -355,16 +388,16 @@
                         </div>
 
                         <!-- Right: Exact Headline Copy -->
-                        <div class="lg:col-span-7 text-center lg:text-left space-y-5">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-sky-300 text-xs font-bold uppercase tracking-wider">
+                        <div class="lg:col-span-5 text-center lg:text-left space-y-5">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-emerald-200/25 text-emerald-200 text-xs font-bold uppercase tracking-wider">
                                 <span class="w-2 h-2 rounded-full bg-gold-400"></span>
                                 Practical Industry Exposure
                             </div>
                             <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
                                 Practical Industry <br>
-                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-200 via-white to-gold-300">Insights</span>
+                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-200 via-white to-gold-300">Insights</span>
                             </h2>
-                            <p class="text-base sm:text-lg text-slate-200 max-w-2xl font-light leading-relaxed">
+                            <p class="text-base sm:text-lg text-emerald-50 max-w-2xl font-light leading-relaxed">
                                 Connecting classroom learning with real-world industry exposure through visits to leading organizations and professional environments.
                             </p>
                             <div class="pt-2 flex flex-wrap gap-4 justify-center lg:justify-start">
@@ -380,24 +413,24 @@
                     </div>
 
                     <!-- SLIDE 2: Celebrating Diversity & Talent -->
-                    <div id="heroSlide1" class="hero-slide hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center transition-all duration-700">
+                    <div id="heroSlide1" class="hero-slide hidden grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center transition-all duration-700">
                         <!-- Left: Headline & Description -->
-                        <div class="lg:col-span-7 text-center lg:text-left space-y-5 order-2 lg:order-1">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-gold-300 text-xs font-bold uppercase tracking-wider">
+                        <div class="lg:col-span-5 text-center lg:text-left space-y-5 order-2 lg:order-1">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-emerald-200/25 text-gold-300 text-xs font-bold uppercase tracking-wider">
                                 <span class="w-2 h-2 rounded-full bg-gold-400"></span>
                                 Vibrant Campus Culture
                             </div>
-                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-                                Celebrating Diversity <br>
-                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-white to-sky-200">&amp; Talent</span>
+                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight font-serif">
+                                Celebrating <span class="text-gold-400">Diversity</span> <br>
+                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-white to-emerald-200">&amp; Talent</span>
                             </h2>
-                            <p class="text-base sm:text-lg text-slate-200 max-w-2xl font-light leading-relaxed">
+                            <p class="text-base sm:text-lg text-emerald-50 max-w-2xl font-light leading-relaxed">
                                 A vibrant campus culture that encourages creativity, tradition, talent, and student expression through engaging activities and events.
                             </p>
                             <div class="pt-2 flex flex-wrap gap-4 justify-center lg:justify-start">
                                 <button onclick="openCellView('cultural')" class="bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-6 py-3 rounded-full shadow-lg transition flex items-center gap-2 text-xs sm:text-sm">
                                     <span>Explore Cultural Committee</span>
-                                    <i class="fa-solid fa-masks-theater"></i>
+                                    <i class="fa-solid fa-arrow-right"></i>
                                 </button>
                                 <a href="#events-section" class="border border-white/40 hover:bg-white/10 text-white font-semibold px-6 py-3 rounded-full transition text-xs sm:text-sm flex items-center gap-2">
                                     <span>View Campus Events</span>
@@ -405,61 +438,81 @@
                             </div>
                         </div>
 
-                        <!-- Right: Circular Framed Cultural / Felicitation Image -->
-                        <div class="lg:col-span-5 flex justify-center items-center relative order-1 lg:order-2">
-                            <div class="w-[280px] h-[280px] sm:w-[350px] sm:h-[350px] rounded-full p-2 bg-gradient-to-tr from-gold-400 via-white to-sky-400 circular-frame-glow relative overflow-hidden group">
-                                <div class="w-full h-full rounded-full overflow-hidden relative">
-                                    <img src="https://github.com/user-attachments/assets/5ca6592c-01e5-48f2-af84-3bcd83325ab3" 
-                                         alt="Celebrating Diversity and Talent at St. Wilfred's College" 
-                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end justify-center pb-6">
-                                        <span class="bg-navy-900/90 text-gold-400 text-xs font-bold px-3 py-1 rounded-full border border-gold-400/30 backdrop-blur-md">
-                                            <i class="fa-solid fa-star mr-1"></i> Youth Festival &amp; Cultural Expressions
-                                        </span>
+                        <!-- Right: Enlarged Circular Framed Cultural Image -->
+                        <div class="lg:col-span-7 flex justify-center items-center relative order-1 lg:order-2">
+                            <div class="relative flex items-center justify-center">
+                                <!-- Main Circular Frame -->
+                                <div class="w-[370px] h-[370px] sm:w-[490px] sm:h-[490px] lg:w-[560px] lg:h-[560px] xl:w-[600px] xl:h-[600px] rounded-full p-3 bg-gradient-to-tr from-gold-400 via-emerald-100 to-gold-500 circular-frame-glow relative overflow-hidden group">
+                                    <div class="w-full h-full rounded-full overflow-hidden relative bg-navy-900">
+                                        <img src="https://github.com/user-attachments/assets/bbac8af1-a329-4766-b8aa-f394ab4ccf2f" 
+                                             alt="Celebrating Diversity and Talent – Prize Distribution & Felicitation at St. Wilfred's College" 
+                                             class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
+                                        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-transparent to-transparent flex items-end justify-center pb-8">
+                                            <span class="bg-navy-900/90 text-gold-400 text-xs font-bold px-4 py-1.5 rounded-full border border-gold-400/30 backdrop-blur-md">
+                                                <i class="fa-solid fa-star mr-1"></i> Youth Festival &amp; Cultural Expression
+                                            </span>
+                                        </div>
                                     </div>
+                                </div>
+                                <!-- Top-Right Secondary Cultural Circle -->
+                                <div class="hidden sm:block absolute -top-3 -right-4 w-36 h-36 lg:w-44 lg:h-44 rounded-full p-2 bg-gradient-to-tr from-gold-400 to-white shadow-2xl overflow-hidden">
+                                    <img src="https://github.com/user-attachments/assets/379f0979-babb-4d87-9dcb-37072b48aab7" 
+                                         alt="Garba Nights Celebration" 
+                                         class="w-full h-full rounded-full object-cover">
+                                </div>
+                                <!-- Bottom-Left Secondary Cultural Circle -->
+                                <div class="hidden sm:block absolute -bottom-2 -left-4 w-32 h-32 lg:w-40 lg:h-40 rounded-full p-2 bg-gradient-to-tr from-white to-gold-400 shadow-2xl overflow-hidden">
+                                    <img src="https://github.com/user-attachments/assets/ba21170f-311c-4a50-affa-04f6f1b622c7" 
+                                         alt="Prosphera Cultural Triumph" 
+                                         class="w-full h-full rounded-full object-cover">
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- SLIDE 3: Elite Sports & Recreation -->
+                    <!-- SLIDE 3: Elite Sports & Recreation (Enlarged Multi-Circle Frames) -->
                     <div id="heroSlide2" class="hero-slide hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center transition-all duration-700">
-                        <!-- Left: Multi-Circle Sports Collage (Matches Screenshot Layout) -->
-                        <div class="lg:col-span-6 flex items-center justify-center gap-4 sm:gap-5 relative">
-                            <!-- Large Primary Sports Turf Circle -->
-                            <div class="w-[210px] h-[210px] sm:w-[275px] sm:h-[275px] rounded-full p-2 bg-gradient-to-tr from-sky-400 via-white to-navy-800 circular-frame-glow relative overflow-hidden shrink-0 group">
+                        <!-- Left: Multi-Circle Sports & Campus Collage -->
+                        <div class="lg:col-span-7 flex items-center justify-center gap-4 sm:gap-6 relative">
+                            <!-- Large Primary Circle: St. Wilfred's College Campus Building Image -->
+                            <div class="w-[300px] h-[300px] sm:w-[420px] sm:h-[420px] lg:w-[475px] lg:h-[475px] xl:w-[510px] xl:h-[510px] rounded-full p-3 bg-gradient-to-tr from-gold-400 via-emerald-100 to-navy-800 circular-frame-glow relative overflow-hidden shrink-0 group">
                                 <div class="w-full h-full rounded-full overflow-hidden relative">
-                                    <img src="https://github.com/user-attachments/assets/be686f10-f187-4e26-9b2d-cc79ded544db" 
-                                         alt="Sports Turf & Student Athletes at St. Wilfred's College" 
-                                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                                    <img src="https://github.com/user-attachments/assets/182e8da9-1a0e-4661-987d-5f5da6df8628" 
+                                         alt="St. Wilfred's College Campus Building & Sports Ground" 
+                                         class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end justify-center pb-6">
+                                        <span class="bg-navy-900/90 text-gold-400 text-xs font-bold px-4 py-1.5 rounded-full border border-gold-400/30 backdrop-blur-md">
+                                            <i class="fa-solid fa-building-columns mr-1"></i> St. Wilfred's Campus
+                                        </span>
+                                    </div>
                                 </div>
                             </div>
-                            <!-- Two Stacked Secondary Circular Frames -->
-                            <div class="flex flex-col gap-4 shrink-0">
-                                <div class="w-[115px] h-[115px] sm:w-[145px] sm:h-[145px] rounded-full p-1.5 bg-gradient-to-tr from-white via-sky-300 to-navy-800 shadow-2xl overflow-hidden group">
+                            <!-- Two Stacked Secondary Circular Frames (Sports & Champions) -->
+                            <div class="flex flex-col gap-4 sm:gap-5 shrink-0">
+                                <div class="w-[165px] h-[165px] sm:w-[225px] sm:h-[225px] lg:w-[250px] lg:h-[250px] xl:w-[265px] xl:h-[265px] rounded-full p-2.5 bg-gradient-to-tr from-white via-emerald-200 to-navy-800 shadow-2xl overflow-hidden group">
+                                    <img src="https://github.com/user-attachments/assets/be686f10-f187-4e26-9b2d-cc79ded544db" 
+                                         alt="Sports Turf & Student Athletes" 
+                                         class="w-full h-full rounded-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                                </div>
+                                <div class="w-[165px] h-[165px] sm:w-[225px] sm:h-[225px] lg:w-[250px] lg:h-[250px] xl:w-[265px] xl:h-[265px] rounded-full p-2.5 bg-gradient-to-tr from-gold-400 via-white to-emerald-300 shadow-2xl overflow-hidden group">
                                     <img src="https://github.com/user-attachments/assets/eaccebf9-f3a8-43cf-8f0d-e46433661d8b" 
                                          alt="AIKYAM Intercollegiate Sports Champions" 
-                                         class="w-full h-full rounded-full object-cover group-hover:scale-105 transition-transform duration-700">
-                                </div>
-                                <div class="w-[115px] h-[115px] sm:w-[145px] sm:h-[145px] rounded-full p-1.5 bg-gradient-to-tr from-gold-400 via-white to-sky-400 shadow-2xl overflow-hidden group">
-                                    <img src="https://github.com/user-attachments/assets/182e8da9-1a0e-4661-987d-5f5da6df8628" 
-                                         alt="St. Wilfred's Campus & Sports Ground" 
-                                         class="w-full h-full rounded-full object-cover group-hover:scale-105 transition-transform duration-700">
+                                         class="w-full h-full rounded-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
                                 </div>
                             </div>
                         </div>
 
                         <!-- Right: Elite Sports & Recreation Headline -->
-                        <div class="lg:col-span-6 text-center lg:text-right space-y-5">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-sky-300 text-xs font-bold uppercase tracking-wider">
+                        <div class="lg:col-span-5 text-center lg:text-right space-y-5">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-emerald-200/25 text-emerald-200 text-xs font-bold uppercase tracking-wider">
                                 <span class="w-2 h-2 rounded-full bg-gold-400"></span>
                                 Athletics &amp; Campus Wellness
                             </div>
-                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight font-serif">
                                 Elite Sports &amp; <br>
-                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-200 via-white to-gold-300">Recreation</span>
+                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-200 via-white to-gold-300">Recreation</span>
                             </h2>
-                            <p class="text-base sm:text-lg text-slate-200 max-w-xl lg:ml-auto font-light leading-relaxed">
+                            <p class="text-base sm:text-lg text-emerald-50 max-w-xl lg:ml-auto font-light leading-relaxed">
                                 Modern sports facilities that inspire fitness, teamwork, performance, and a healthy campus lifestyle.
                             </p>
                             <div class="pt-2 flex flex-wrap gap-4 justify-center lg:justify-end">
@@ -508,11 +561,11 @@
                                 Institution Overview
                             </div>
                             <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 font-serif leading-tight">
-                                Welcome to St. Wilfred's ACS College Mira Road
+                                Welcome to St. Wilfred's Arts, Commerce and Science College, Mira Road
                             </h2>
                             <div class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
                                 <p>
-                                    St. Wilfred's ACS College Mira Road is a premier institution dedicated to providing quality commerce education in Mumbai. Located in the heart of Mira Road, we offer comprehensive programs that prepare students for successful careers in commerce and business.
+                                    St. Wilfred's Arts, Commerce and Science College, Mira Road is a premier institution dedicated to providing quality commerce education in Mumbai. Located in the heart of Mira Road, we offer comprehensive programs that prepare students for successful careers in commerce and business.
                                 </p>
                                 <p>
                                     Our college combines academic excellence with practical learning, ensuring students gain both theoretical knowledge and real-world skills. With experienced faculty and modern infrastructure, we create an environment conducive to learning and growth.
@@ -546,7 +599,7 @@
                                 <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent"></div>
                                 <div class="absolute bottom-4 left-4 right-4 text-white">
                                     <span class="text-[10px] uppercase font-bold text-gold-400 tracking-wider">Mira Road Campus</span>
-                                    <h3 class="text-base font-bold">St. Wilfred's ACS College, Mumbai</h3>
+                                    <h3 class="text-base font-bold">St. Wilfred's Arts, Commerce and Science College,  Mumbai</h3>
                                     <p class="text-xs text-slate-300">Near MBMC garden, Sanghavi Nagar, Mira Bhayandar Road</p>
                                 </div>
                             </div>
@@ -942,7 +995,7 @@
                         <span class="text-xs font-extrabold uppercase tracking-widest text-navy-900 bg-navy-50 px-3 py-1 rounded-full">Vibrant Student Experience</span>
                         <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 font-serif mt-3">Campus Life at ACS Mira Road</h2>
                         <p class="text-slate-600 mt-2 text-sm sm:text-base">
-                            Experience vibrant campus life at St. Wilfred's ACS College Mira Road, where academic excellence meets holistic development. Our campus offers modern infrastructure, cultural activities, sports facilities, and a nurturing environment that fosters creativity, leadership, and personal growth.
+                            Experience vibrant campus life at St. Wilfred's Arts, Commerce and Science College, Mira Road, where academic excellence meets holistic development. Our campus offers modern infrastructure, cultural activities, sports facilities, and a nurturing environment that fosters creativity, leadership, and personal growth.
                         </p>
                     </div>
 
@@ -1341,7 +1394,7 @@
                         <div class="lg:col-span-6 space-y-5">
                             <span class="text-xs font-extrabold uppercase tracking-widest text-navy-900 bg-navy-50 px-3 py-1 rounded-full">Key Differentiators</span>
                             <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 font-serif leading-tight">
-                                Why Choose St. Wilfred's ACS?
+                                Why Choose St. Wilfred's Arts, Commerce and Science College, Mira Road ?
                             </h2>
                             <h3 class="text-base sm:text-lg font-bold text-gold-600">
                                 Your Gateway to Success in Arts, Commerce & Science
@@ -1403,7 +1456,7 @@
                             </span>
                             <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 font-serif mt-3">What Our Students Say</h2>
                             <p class="text-slate-600 mt-1.5 text-xs sm:text-sm max-w-2xl">
-                                Hear directly from our students across Arts, Commerce, Science, Management, and IT about their learning journey at St. Wilfred's ACS College.
+                                Hear directly from our students across Arts, Commerce, Science, Management, and IT about their learning journey at St. Wilfred's Arts, Commerce and Science College.
                             </p>
                         </div>
 
@@ -1472,7 +1525,7 @@
                                 <div>
                                     <h4 class="font-bold text-navy-900 text-sm uppercase tracking-wider">Visit Us</h4>
                                     <p class="text-xs font-bold text-slate-800">
-                                        St. Wilfred's ACS College, Mira Road, Mumbai, Maharashtra, India
+                                        St. Wilfred's Arts, Commerce and Science College, Mira Road, Mumbai, Maharashtra, India
                                     </p>
                                     <p class="text-xs text-slate-500 mt-1">
                                         📍 Near MBMC garden, Sanghavi Nagar, Mira Bhayandar Road, Mira Road (E), Thane – 401107
@@ -1722,7 +1775,7 @@
                         <img src="https://github.com/user-attachments/assets/0e9b3715-628e-43ab-9189-657c019f2e47" 
                              alt="St. Wilfred's College Logo" 
                              class="w-11 h-11 rounded-full bg-white p-0.5 object-contain border border-gold-400 shrink-0">
-                        <h3 class="text-lg font-bold font-serif text-white leading-snug">St. Wilfred's ACS College, Mira Road</h3>
+                        <h3 class="text-lg font-bold font-serif text-white leading-snug">St. Wilfred's Arts, Commerce and Science College, Mira Road</h3>
                     </div>
                     <p class="text-slate-400 text-xs leading-relaxed">
                         Premier institution in Mumbai dedicated to excellence in Arts, Commerce, Science, and Information Technology education.
@@ -3989,7 +4042,7 @@
             <button onclick="closeModal('admissionModal')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-xl font-bold">&times;</button>
             <div class="text-center mb-4">
                 <h3 class="text-xl font-bold text-navy-900">Admission Registration 2025-26</h3>
-                <p class="text-xs text-slate-500">St. Wilfred's ACS College, Mira Road</p>
+                <p class="text-xs text-slate-500">St. Wilfred's Arts, Commerce and Science College, Mira Road</p>
             </div>
             
             <form onsubmit="handleModalApply(event)" class="space-y-3 text-xs">
@@ -4784,7 +4837,7 @@
                 title: 'Training & Placement Cell',
                 subtitle: 'Handled by Prof. Firoza Mirza — Bridging the gap between campus talent and corporate recruiters through pre-placement training, workshops, internships, and campus drives.',
                 coordinator: 'Prof. Firoza Mirza (Placement Cell Head & Training Officer)',
-                email: 'placements@stwilfredscollege.com',
+                email: 'stwcacs.miraroad@gmail.com',
                 isCustomPlacement: true
             },
             'examination': {
@@ -4794,7 +4847,7 @@
                 title: 'Examination & Evaluation Cell',
                 subtitle: 'Ensuring fair, transparent, and timely conduct of internal assessments, semester examinations, and University of Mumbai results.',
                 coordinator: 'Prof. Dewang Haresh Ashar (Chief Exam Coordinator)',
-                email: 'exams@stwilfredscollege.com',
+                email: 'stwcacs.miraroad@gmail.com',
                 overview: 'The Examination Cell manages the entire lifecycle of continuous internal evaluation (CIE) and semester-end examinations strictly in compliance with University of Mumbai ordinances and NEP 2020 credit evaluation guidelines.',
                 notices2026: [
                     {
@@ -4836,7 +4889,7 @@
                 title: 'National Service Scheme (NSS) Cell',
                 subtitle: 'National Service Scheme (NSS) led by Prof. Vikram Pandey and Prof. Suprit Narvankar — Guided by the motto "Not Me But You".',
                 coordinator: 'Prof. Vikram Pandey & Prof. Suprit Narvankar (NSS Programme Officers)',
-                email: 'nss@stwilfredscollege.com',
+                email: 'stwcacs.miraroad@gmail.com',
                 isCustomNss: true
             },
             'cultural': {
@@ -4847,7 +4900,7 @@
                 subtitle: 'Headed by Prof. Alka Jain — Celebrating cultural diversity, artistic expression, leadership, and teamwork at St. Wilfred’s College of Arts, Commerce and Science, Mira Road.',
                 coordinator: 'Prof. Alka Jain (Head of Cultural Cell) & Asst. Professor Sonali Jha (Co-Convener)',
                 principal: 'Prof. Dr. Sujata Yadav (I/c Principal)',
-                email: 'cultural@stwilfredscollege.com',
+                email: 'stwcacs.miraroad@gmail.com',
                 isCustomReport: true
             },
             'sports': {
@@ -4857,7 +4910,7 @@
                 title: 'Sports & Athletics Cell',
                 subtitle: 'Led by Prof. Shivam Shukla & Sports Head Daksh Ramani — Fostering sportsmanship, athletic excellence, and competitive spirit.',
                 coordinator: 'Prof. Shivam Shukla (Faculty Coordinator) & Daksh Ramani (Sports Head)',
-                email: 'sports@stwilfredscollege.com',
+                email: 'stwcacs.miraroad@gmail.com',
                 isCustomSports: true
             },
             'research': {
@@ -4867,7 +4920,7 @@
                 title: 'Research & Innovation Cell',
                 subtitle: 'Founded under the leadership of Incharge Principal Prof. Dr. Sujata Yadav (I/c), and led by Faculty Coordinators Prof. Apoorva Sawant and Prof. Sahil Sawant.',
                 coordinator: 'Prof. Apoorva Sawant & Prof. Sahil Sawant (Faculty Coordinators) • Under I/c Principal Prof. Dr. Sujata Yadav',
-                email: 'research@stwilfredscollege.com',
+                email: 'stwcacs.miraroad@gmail.com',
                 isCustomResearch: true
             }
         };
@@ -5306,8 +5359,8 @@
                             <h4 class="text-xl sm:text-2xl font-extrabold font-serif mt-1">Cultural Committee Report • Academic Year 2025–2026</h4>
                             <p class="text-xs text-slate-300 mt-0.5">Headed by <strong class="text-gold-400">Prof. Alka Jain</strong> • Comprehensive Cultural Report (2024–25 & 2025–26 Highlights)</p>
                         </div>
-                        <a href="mailto:cultural@stwilfredscollege.com" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition shrink-0">
-                            <i class="fa-solid fa-envelope"></i> cultural@stwilfredscollege.com
+                        <a href="mailto:stwcacs.miraroad@gmail.com" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition shrink-0">
+                            <i class="fa-solid fa-envelope"></i> stwcacs.miraroad@gmail.com
                         </a>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-4 text-xs">
@@ -5785,8 +5838,8 @@
                                 <p class="text-xs font-bold text-gold-600">Head of Department (Science) & Placement Cell In-Charge</p>
                             </div>
                         </div>
-                        <a href="mailto:placements@stwilfredscollege.com" class="inline-flex items-center gap-2 bg-white border border-navy-200 text-navy-900 hover:bg-navy-900 hover:text-white transition px-3.5 py-2 rounded-lg text-xs font-bold shrink-0">
-                            <i class="fa-solid fa-envelope text-gold-600"></i> placements@stwilfredscollege.com
+                        <a href="mailto:stwcacs.miraroad@gmail.com" class="inline-flex items-center gap-2 bg-white border border-navy-200 text-navy-900 hover:bg-navy-900 hover:text-white transition px-3.5 py-2 rounded-lg text-xs font-bold shrink-0">
+                            <i class="fa-solid fa-envelope text-gold-600"></i> stwcacs.miraroad@gmail.com
                         </a>
                     </div>
                     ${renderCoordinatorCredentialsHTML(
@@ -5898,8 +5951,8 @@
                                 Led by <strong class="text-gold-400">Prof. Shivam Shukla</strong> & Sports Head <strong class="text-gold-400">Daksh Ramani</strong>.
                             </p>
                         </div>
-                        <a href="mailto:sports@stwilfredscollege.com" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition shrink-0">
-                            <i class="fa-solid fa-envelope"></i> sports@stwilfredscollege.com
+                        <a href="mailto:stwcacs.miraroad@gmail.com" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition shrink-0">
+                            <i class="fa-solid fa-envelope"></i> stwcacs.miraroad@gmail.com
                         </a>
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 text-xs">
@@ -6018,8 +6071,8 @@
                                 Founded under the leadership of Incharge Principal <strong class="text-gold-400">Prof. Dr. Sujata Yadav (I/c)</strong>, and led by Faculty Coordinators <strong class="text-gold-400">Prof. Apoorva Sawant</strong> and <strong class="text-gold-400">Prof. Sahil Sawant</strong>.
                             </p>
                         </div>
-                        <a href="mailto:research@stwilfredscollege.com" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition shrink-0">
-                            <i class="fa-solid fa-envelope"></i> research@stwilfredscollege.com
+                        <a href="mailto:stwcacs.miraroad@gmail.com" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition shrink-0">
+                            <i class="fa-solid fa-envelope"></i> stwcacs.miraroad@gmail.com
                         </a>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 pt-4 text-xs">
@@ -6473,8 +6526,8 @@
             }).join('');
 
             const emailBarHTML = showEmailBar
-                ? `<a href="mailto:nss@stwilfredscollege.com" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition shrink-0">
-                        <i class="fa-solid fa-envelope"></i> nss@stwilfredscollege.com
+                ? `<a href="mailto:stwcacs.miraroad@gmail.com" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-4 py-2 rounded-xl text-xs transition shrink-0">
+                        <i class="fa-solid fa-envelope"></i> stwcacs.miraroad@gmail.com
                    </a>`
                 : '';
 
@@ -7565,16 +7618,25 @@
 
         function startHeroCarousel() {
             if (heroSlideTimer) clearInterval(heroSlideTimer);
-            heroSlideTimer = setInterval(nextHeroSlide, 6000);
+            heroSlideTimer = setInterval(() => {
+                if (!window._heroPaused) nextHeroSlide();
+            }, 6000);
         }
 
         function pauseHeroCarousel() {
+            window._heroPaused = true;
             if (heroSlideTimer) clearInterval(heroSlideTimer);
         }
 
         function resumeHeroCarousel() {
+            window._heroPaused = false;
             startHeroCarousel();
         }
+        window.pauseHeroCarousel = pauseHeroCarousel;
+        window.resumeHeroCarousel = resumeHeroCarousel;
+        window.nextHeroSlide = nextHeroSlide;
+        window.prevHeroSlide = prevHeroSlide;
+        window.goToHeroSlide = goToHeroSlide;
 
         // ==================== CAMPUS NOTICES & ACHIEVEMENTS COLUMN DATA ====================
         const campusNoticesData = [
