@@ -555,6 +555,153 @@
                 </div>
             </section>
 
+            <!-- 4B. CAMPUS NOTICES & ACHIEVEMENT HIGHLIGHTS COLUMN -->
+            <section id="notices-section" class="py-16 bg-slate-50 border-b border-slate-200">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                        <div>
+                            <span class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-widest text-navy-900 bg-white px-3.5 py-1 rounded-full shadow-2xs border border-slate-200">
+                                <span class="w-2 h-2 rounded-full bg-rose-500 animate-pulse"></span>
+                                Official Notice Board &amp; Milestones
+                            </span>
+                            <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 font-serif mt-3">Campus Notices &amp; Highlights</h2>
+                            <p class="text-slate-600 mt-1.5 text-xs sm:text-sm max-w-2xl">
+                                Stay updated with recent academic results, intercollegiate event victories, and campus milestones at St. Wilfred's ACS College.
+                            </p>
+                        </div>
+                        <span class="text-xs font-bold text-navy-900 bg-amber-50 border border-amber-200 px-3.5 py-2 rounded-xl self-start md:self-end">
+                            <i class="fa-solid fa-bullhorn text-gold-600 mr-1.5"></i> Click any notice to preview or zoom
+                        </span>
+                    </div>
+
+                    <!-- Two-Column Layout: Left Notices Column + Right Featured Visual Spotlight & Grid -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                        <!-- Left Column: Vertical Notices Feed Column -->
+                        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 shadow-md overflow-hidden">
+                            <div class="bg-navy-900 text-white px-5 py-4 flex items-center justify-between border-b-2 border-gold-500">
+                                <div class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-clipboard-list text-gold-400 text-base"></i>
+                                    <h3 class="font-extrabold text-sm uppercase tracking-wider">Latest Notices (6)</h3>
+                                </div>
+                                <span class="text-[10px] font-extrabold uppercase tracking-wider bg-gold-500 text-navy-950 px-2.5 py-0.5 rounded-full">
+                                    AY 2026-27
+                                </span>
+                            </div>
+
+                            <div id="notices-list-column" class="divide-y divide-slate-100 max-h-[540px] overflow-y-auto">
+                                <!-- Notice 1 -->
+                                <div onclick="selectCampusNotice(0)" id="notice-row-0" class="notice-row-item p-4 cursor-pointer transition bg-amber-50/70 border-l-4 border-l-gold-500 hover:bg-amber-50 flex items-center gap-3.5">
+                                    <img src="https://github.com/user-attachments/assets/368d8281-466c-4f38-96f2-c715ca8509f5" alt="Blood Donation Event Successful" class="w-16 h-14 rounded-lg object-cover border border-slate-200 shrink-0">
+                                    <div class="min-w-0 flex-1">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-rose-700 bg-rose-50 px-2 py-0.5 rounded-full">NSS &amp; Social Service</span>
+                                        <h4 class="font-extrabold text-navy-900 text-xs sm:text-sm mt-1 leading-snug">Blood Donation Event Successful</h4>
+                                    </div>
+                                    <i class="fa-solid fa-chevron-right text-gold-600 text-xs shrink-0"></i>
+                                </div>
+
+                                <!-- Notice 2 -->
+                                <div onclick="selectCampusNotice(1)" id="notice-row-1" class="notice-row-item p-4 cursor-pointer transition border-l-4 border-l-transparent hover:bg-slate-50 flex items-center gap-3.5">
+                                    <img src="https://github.com/user-attachments/assets/b9546659-fa47-4eda-9eeb-df3c25edc4ce" alt="First Batch of CS Dept Sem 5 Result" class="w-16 h-14 rounded-lg object-cover border border-slate-200 shrink-0">
+                                    <div class="min-w-0 flex-1">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">Academic Result</span>
+                                        <h4 class="font-extrabold text-navy-900 text-xs sm:text-sm mt-1 leading-snug">St. Wilfred's College of ACS First Batch of CS Dept Sem 5 passes with good grades.</h4>
+                                    </div>
+                                    <i class="fa-solid fa-chevron-right text-slate-400 text-xs shrink-0"></i>
+                                </div>
+
+                                <!-- Notice 3 -->
+                                <div onclick="selectCampusNotice(2)" id="notice-row-2" class="notice-row-item p-4 cursor-pointer transition border-l-4 border-l-transparent hover:bg-slate-50 flex items-center gap-3.5">
+                                    <img src="https://github.com/user-attachments/assets/99a7b782-20f8-4b21-87e4-eca1ebc03a3e" alt="Royal College Runtime Riot Event" class="w-16 h-14 rounded-lg object-cover border border-slate-200 shrink-0">
+                                    <div class="min-w-0 flex-1">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-full">Tech Fest Victory</span>
+                                        <h4 class="font-extrabold text-navy-900 text-xs sm:text-sm mt-1 leading-snug">Royal College Runtime Riot Event Students bag exciting prizes.</h4>
+                                    </div>
+                                    <i class="fa-solid fa-chevron-right text-slate-400 text-xs shrink-0"></i>
+                                </div>
+
+                                <!-- Notice 4 -->
+                                <div onclick="selectCampusNotice(3)" id="notice-row-3" class="notice-row-item p-4 cursor-pointer transition border-l-4 border-l-transparent hover:bg-slate-50 flex items-center gap-3.5">
+                                    <img src="https://github.com/user-attachments/assets/15305ecd-3b2e-4d70-ba58-8d9dc182cd6c" alt="Prospera Event Best College" class="w-16 h-14 rounded-lg object-cover border border-slate-200 shrink-0">
+                                    <div class="min-w-0 flex-1">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-800 bg-amber-100 px-2 py-0.5 rounded-full">🏆 Best College Trophy</span>
+                                        <h4 class="font-extrabold text-navy-900 text-xs sm:text-sm mt-1 leading-snug">Prospera Event Best College</h4>
+                                    </div>
+                                    <i class="fa-solid fa-chevron-right text-slate-400 text-xs shrink-0"></i>
+                                </div>
+
+                                <!-- Notice 5 -->
+                                <div onclick="selectCampusNotice(4)" id="notice-row-4" class="notice-row-item p-4 cursor-pointer transition border-l-4 border-l-transparent hover:bg-slate-50 flex items-center gap-3.5">
+                                    <img src="https://github.com/user-attachments/assets/853bb5af-3870-4b4a-92cd-513c7bc3684d" alt="Book Fest of Mumbai University attended" class="w-16 h-14 rounded-lg object-cover border border-slate-200 shrink-0">
+                                    <div class="min-w-0 flex-1">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-sky-700 bg-sky-50 px-2 py-0.5 rounded-full">University Outreach</span>
+                                        <h4 class="font-extrabold text-navy-900 text-xs sm:text-sm mt-1 leading-snug">Book Fest of Mumbai University attended</h4>
+                                    </div>
+                                    <i class="fa-solid fa-chevron-right text-slate-400 text-xs shrink-0"></i>
+                                </div>
+
+                                <!-- Notice 6 -->
+                                <div onclick="selectCampusNotice(5)" id="notice-row-5" class="notice-row-item p-4 cursor-pointer transition border-l-4 border-l-transparent hover:bg-slate-50 flex items-center gap-3.5">
+                                    <img src="https://github.com/user-attachments/assets/733f5c1e-f665-4464-bea5-8c758ee9e05b" alt="AIKYAM Fest winners" class="w-16 h-14 rounded-lg object-cover border border-slate-200 shrink-0">
+                                    <div class="min-w-0 flex-1">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-purple-700 bg-purple-50 px-2 py-0.5 rounded-full">🥈🥈 Intercollegiate Sports</span>
+                                        <h4 class="font-extrabold text-navy-900 text-xs sm:text-sm mt-1 leading-snug">AIKYAM Fest winners</h4>
+                                    </div>
+                                    <i class="fa-solid fa-chevron-right text-slate-400 text-xs shrink-0"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Featured Notice Spotlight Card + Thumbnail Strip -->
+                        <div class="lg:col-span-7 space-y-4">
+                            <div onclick="openNoticeLightbox(activeNoticeIndex)" class="bg-white rounded-2xl border border-slate-200 shadow-lg overflow-hidden cursor-pointer group">
+                                <div class="relative bg-slate-900 h-72 sm:h-96 overflow-hidden">
+                                    <img id="featured-notice-img" src="https://github.com/user-attachments/assets/368d8281-466c-4f38-96f2-c715ca8509f5" alt="Blood Donation Event Successful" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/30 to-transparent"></div>
+                                    <div class="absolute top-4 left-4 flex items-center gap-2">
+                                        <span id="featured-notice-badge" class="bg-gold-500 text-navy-950 text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                            NSS &amp; Social Service
+                                        </span>
+                                    </div>
+                                    <button type="button" class="absolute top-4 right-4 bg-white/95 text-navy-900 text-xs font-extrabold px-3 py-1.5 rounded-full shadow-md flex items-center gap-1.5 group-hover:bg-gold-400 transition">
+                                        <i class="fa-solid fa-magnifying-glass-plus"></i> Full Screen
+                                    </button>
+                                    <div class="absolute bottom-4 left-5 right-5 text-white">
+                                        <h3 id="featured-notice-title" class="text-xl sm:text-2xl font-extrabold font-serif leading-snug">
+                                            Blood Donation Event Successful
+                                        </h3>
+                                        <p id="featured-notice-desc" class="text-xs sm:text-sm text-slate-200 mt-1.5 leading-relaxed">
+                                            St. Wilfred's College students, NSS volunteers, and faculty successfully organized and participated in the Blood Donation Drive in service of humanity.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 6-Thumbnail Quick Visual Strip -->
+                            <div class="grid grid-cols-3 sm:grid-cols-6 gap-2.5">
+                                <button type="button" onclick="selectCampusNotice(0)" id="notice-thumb-0" class="notice-thumb-btn rounded-xl overflow-hidden border-2 border-gold-500 ring-2 ring-gold-400/40 aspect-[4/3] bg-slate-900 transition">
+                                    <img src="https://github.com/user-attachments/assets/368d8281-466c-4f38-96f2-c715ca8509f5" alt="Blood Donation Event Successful" class="w-full h-full object-cover">
+                                </button>
+                                <button type="button" onclick="selectCampusNotice(1)" id="notice-thumb-1" class="notice-thumb-btn rounded-xl overflow-hidden border-2 border-slate-200 opacity-75 hover:opacity-100 aspect-[4/3] bg-slate-900 transition">
+                                    <img src="https://github.com/user-attachments/assets/b9546659-fa47-4eda-9eeb-df3c25edc4ce" alt="CS Dept Sem 5 Result" class="w-full h-full object-cover">
+                                </button>
+                                <button type="button" onclick="selectCampusNotice(2)" id="notice-thumb-2" class="notice-thumb-btn rounded-xl overflow-hidden border-2 border-slate-200 opacity-75 hover:opacity-100 aspect-[4/3] bg-slate-900 transition">
+                                    <img src="https://github.com/user-attachments/assets/99a7b782-20f8-4b21-87e4-eca1ebc03a3e" alt="Royal College Runtime Riot Event" class="w-full h-full object-cover">
+                                </button>
+                                <button type="button" onclick="selectCampusNotice(3)" id="notice-thumb-3" class="notice-thumb-btn rounded-xl overflow-hidden border-2 border-slate-200 opacity-75 hover:opacity-100 aspect-[4/3] bg-slate-900 transition">
+                                    <img src="https://github.com/user-attachments/assets/15305ecd-3b2e-4d70-ba58-8d9dc182cd6c" alt="Prospera Event Best College" class="w-full h-full object-cover">
+                                </button>
+                                <button type="button" onclick="selectCampusNotice(4)" id="notice-thumb-4" class="notice-thumb-btn rounded-xl overflow-hidden border-2 border-slate-200 opacity-75 hover:opacity-100 aspect-[4/3] bg-slate-900 transition">
+                                    <img src="https://github.com/user-attachments/assets/853bb5af-3870-4b4a-92cd-513c7bc3684d" alt="Book Fest of Mumbai University attended" class="w-full h-full object-cover">
+                                </button>
+                                <button type="button" onclick="selectCampusNotice(5)" id="notice-thumb-5" class="notice-thumb-btn rounded-xl overflow-hidden border-2 border-slate-200 opacity-75 hover:opacity-100 aspect-[4/3] bg-slate-900 transition">
+                                    <img src="https://github.com/user-attachments/assets/733f5c1e-f665-4464-bea5-8c758ee9e05b" alt="AIKYAM Fest winners" class="w-full h-full object-cover">
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             <!-- 5. OUR LEADERSHIP CARDS SHOWCASE -->
             <section class="py-16 bg-slate-100 border-b border-slate-200">
                 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -7427,6 +7574,104 @@
 
         function resumeHeroCarousel() {
             startHeroCarousel();
+        }
+
+        // ==================== CAMPUS NOTICES & ACHIEVEMENTS COLUMN DATA ====================
+        const campusNoticesData = [
+            {
+                badge: 'NSS & Social Service',
+                title: 'Blood Donation Event Successful',
+                description: "St. Wilfred's College students, NSS volunteers, and faculty successfully organized and participated in the Blood Donation Drive in service of humanity.",
+                src: 'https://github.com/user-attachments/assets/368d8281-466c-4f38-96f2-c715ca8509f5',
+                caption: 'Blood Donation Event Successful – St. Wilfred\'s College of ACS',
+                month: 'Campus Notice • NSS & Social Service'
+            },
+            {
+                badge: 'Academic Result Milestone',
+                title: "St. Wilfred's College of ACS First Batch of CS Dept Sem 5 passes with good grades.",
+                description: 'Congratulations to the pioneering first batch of the Department of Computer Science for achieving outstanding Semester 5 university examination results.',
+                src: 'https://github.com/user-attachments/assets/b9546659-fa47-4eda-9eeb-df3c25edc4ce',
+                caption: "St. Wilfred's College of ACS First Batch of CS Dept Sem 5 passes with good grades.",
+                month: 'Campus Notice • Department of Computer Science'
+            },
+            {
+                badge: 'Intercollegiate Tech Victory',
+                title: 'Royal College Runtime Riot Event Students bag exciting prizes.',
+                description: 'Our talented tech contingent excelled at the Runtime Riot event hosted by Royal College, bringing home exciting prizes and accolades.',
+                src: 'https://github.com/user-attachments/assets/99a7b782-20f8-4b21-87e4-eca1ebc03a3e',
+                caption: 'Royal College Runtime Riot Event Students bag exciting prizes.',
+                month: 'Campus Notice • Tech Competition Achievement'
+            },
+            {
+                badge: '🏆 Best College Trophy',
+                title: 'Prospera Event Best College',
+                description: "St. Wilfred's College proudly secured the prestigious title of BEST COLLEGE at the Prospera intercollegiate fest through teamwork and excellence.",
+                src: 'https://github.com/user-attachments/assets/15305ecd-3b2e-4d70-ba58-8d9dc182cd6c',
+                caption: 'Prospera Event – Best College Trophy Winner',
+                month: 'Campus Notice • Cultural & Management Triumph'
+            },
+            {
+                badge: 'University Literary Outreach',
+                title: 'Book Fest of Mumbai University attended',
+                description: 'Students and faculty actively attended and participated in the Book Fest of Mumbai University, engaging with authors, publishers, and literary sessions.',
+                src: 'https://github.com/user-attachments/assets/853bb5af-3870-4b4a-92cd-513c7bc3684d',
+                caption: 'Book Fest of Mumbai University attended by St. Wilfred\'s Contingent',
+                month: 'Campus Notice • University of Mumbai Event'
+            },
+            {
+                badge: '🥈🥈 Intercollegiate Sports',
+                title: 'AIKYAM Fest winners',
+                description: "St. Wilfred's College sports contingent represented the institution at AIKYAM Fest and proudly clinched winner trophies in intercollegiate sports events.",
+                src: 'https://github.com/user-attachments/assets/733f5c1e-f665-4464-bea5-8c758ee9e05b',
+                caption: 'AIKYAM Fest Winners – St. Wilfred\'s Sports Contingent',
+                month: 'Campus Notice • Sports Achievement'
+            }
+        ];
+
+        let activeNoticeIndex = 0;
+
+        function selectCampusNotice(idx) {
+            const item = campusNoticesData[idx];
+            if (!item) return;
+            activeNoticeIndex = idx;
+
+            const imgEl = document.getElementById('featured-notice-img');
+            const badgeEl = document.getElementById('featured-notice-badge');
+            const titleEl = document.getElementById('featured-notice-title');
+            const descEl = document.getElementById('featured-notice-desc');
+
+            if (imgEl) {
+                imgEl.src = item.src;
+                imgEl.alt = item.title;
+            }
+            if (badgeEl) badgeEl.innerText = item.badge;
+            if (titleEl) titleEl.innerText = item.title;
+            if (descEl) descEl.innerText = item.description;
+
+            // Highlight active row in left Notices column
+            document.querySelectorAll('.notice-row-item').forEach((row, rIdx) => {
+                const chevron = row.querySelector('.fa-chevron-right');
+                if (rIdx === idx) {
+                    row.className = 'notice-row-item p-4 cursor-pointer transition bg-amber-50/70 border-l-4 border-l-gold-500 hover:bg-amber-50 flex items-center gap-3.5';
+                    if (chevron) chevron.className = 'fa-solid fa-chevron-right text-gold-600 text-xs shrink-0';
+                } else {
+                    row.className = 'notice-row-item p-4 cursor-pointer transition border-l-4 border-l-transparent hover:bg-slate-50 flex items-center gap-3.5';
+                    if (chevron) chevron.className = 'fa-solid fa-chevron-right text-slate-400 text-xs shrink-0';
+                }
+            });
+
+            // Highlight active thumbnail
+            document.querySelectorAll('.notice-thumb-btn').forEach((thumb, tIdx) => {
+                if (tIdx === idx) {
+                    thumb.className = 'notice-thumb-btn rounded-xl overflow-hidden border-2 border-gold-500 ring-2 ring-gold-400/40 aspect-[4/3] bg-slate-900 transition';
+                } else {
+                    thumb.className = 'notice-thumb-btn rounded-xl overflow-hidden border-2 border-slate-200 opacity-75 hover:opacity-100 aspect-[4/3] bg-slate-900 transition';
+                }
+            });
+        }
+
+        function openNoticeLightbox(idx) {
+            openScopedLightbox(campusNoticesData, idx);
         }
 
         window.addEventListener('DOMContentLoaded', () => {
