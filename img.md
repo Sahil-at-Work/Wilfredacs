@@ -18,7 +18,8 @@ Teavhers:
 2. Suprit Narvankar: <img width="275" height="292" alt="image" src="https://github.com/user-attachments/assets/903324a8-ad48-41c1-97f3-add8afb06491" />
 3. Shivam Shukla: <img width="255" height="292" alt="image" src="https://github.com/user-attachments/assets/3bc69014-5317-4a8a-98b1-e0d72ceb2a68" />
 4. Simran Hussain: <img width="251" height="292" alt="image" src="https://github.com/user-attachments/assets/9d474017-e3c3-41c5-b5df-efce3252259b" />
-5. Vikram Pandey: <img width="576" height="711" alt="image" src="https://github.com/user-attachments/assets/5e74d758-9ba6-44e1-a0af-d0775f51802d" />
+5. Vikram Pandey: <img width="1824" height="2251" alt="image" src="https://github.com/user-attachments/assets/3b46c4a7-fea0-477e-a032-448f49fb0edf" />
+
 6. vishwa Parmar: <img width="266" height="297" alt="image" src="https://github.com/user-attachments/assets/9e476538-3234-4875-8563-bf687c3cb497" />
 7. Neha Takwani: <img width="283" height="300" alt="image" src="https://github.com/user-attachments/assets/75ed652f-a3a0-49a5-8f5c-06c4a305f3f7" />
 8. Apoorva Sawant: <img width="265" height="298" alt="image" src="https://github.com/user-attachments/assets/ee8c8e8d-7992-474a-ad2c-f9e92867d7d6" />
@@ -30,8 +31,14 @@ Teavhers:
 13: Dr. nitin Sharma: <img width="267" height="300" alt="image" src="https://github.com/user-attachments/assets/5e868cc9-2270-4b44-8d11-3c42cd79a3fe" />
 14: Akshata Ambedkar: <img width="987" height="1080" alt="11" src="https://github.com/user-attachments/assets/02c222b3-1636-46fc-9b10-393049438b8b" />
 
+15. prof. janhavi masekar <img width="565" height="538" alt="IMG-20261215-WA0010" src="https://github.com/user-attachments/assets/7c780b36-90d6-41d6-acf8-5891a7e1819f" />
+16. prof.jayesh sawant<img width="1080" height="1067" alt="IMG-20261215-WA0009" src="https://github.com/user-attachments/assets/1d5a41e5-66a3-458b-af07-a727b51bb59c" />
+17. prof. Manoj thakur<img width="1005" height="1280" alt="IMG-20261217-WA0014" src="https://github.com/user-attachments/assets/8ab2159a-3461-422b-bee2-4aef62049a78" />
+18. prof. Swapnali Patil<img width="413" height="531" alt="IMG-20261215-WA0015" src="https://github.com/user-attachments/assets/32546e10-4e45-4e3b-91ee-d91a3857e9e2" />
+
+
 Non teaching Staff:
-1. Gaurav Maru: Lab In Charge:  <img width="377" height="425" alt="image" src="https://github.com/user-attachments/assets/d7e3a994-aba1-4ec8-a7c3-510f2a6d6e57" />
+1. Gaurav Maru: Lab In Charge:  <img width="2048" height="2048" alt="image" src="https://github.com/user-attachments/assets/2d955118-a511-4e5a-b2f1-5b07bb88c775" />
 2. Pranali Waghmare: Librarian: <img width="1029" height="1326" alt="16" src="https://github.com/user-attachments/assets/1b7d1ed0-8d9f-4c7d-b130-3ecfbd1538dc" />
 3. Sneha Gill: Admin Office Staff :<img width="1080" height="1920" alt="17" src="https://github.com/user-attachments/assets/481a07d3-aaf4-4342-b961-0020582e20a3" />
 
