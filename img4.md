@@ -5,4 +5,4 @@ Prospera Event best College: <img width="697" height="500" alt="image" src="http
 Book Fest of Mumbai University attended: <img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/853bb5af-3870-4b4a-92cd-513c7bc3684d" />
 AIKYAM Fest winners: <img width="700" height="525" alt="image" src="https://github.com/user-attachments/assets/733f5c1e-f665-4464-bea5-8c758ee9e05b" />
 
-<img width="327" height="388" alt="prize distribution Chairman" src="https://github.com/user-attachments/assets/bbac8af1-a329-4766-b8aa-f394ab4ccf2f" />
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/5a7f4f34-4a85-46a4-9140-08dc0dc6df1b" />
