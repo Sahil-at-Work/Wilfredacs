@@ -12,19 +12,19 @@
                 extend: {
                     colors: {
                         navy: {
-                            50: '#ecfdf5',
-                            100: '#d1fae5',
-                            200: '#a7f3d0',
-                            700: '#166534',
-                            800: '#145a3d',
-                            900: '#0f4c36',
-                            950: '#093626',
+                            50: '#f4f3f9',
+                            100: '#e7e5f2',
+                            200: '#d1cde3',
+                            700: '#4d466d',
+                            800: '#40395c',
+                            900: '#332e4a',
+                            950: '#211d30',
                         },
                         royal: {
-                            500: '#10b981',
-                            600: '#145a3d',
-                            700: '#0f4c36',
-                            800: '#093626',
+                            500: '#8e88b5',
+                            600: '#40395c',
+                            700: '#332e4a',
+                            800: '#211d30',
                         },
                         gold: {
                             400: '#fbbf24',
@@ -59,22 +59,18 @@
     
     <style>
         .hero-pattern {
-            background-color: #11533b;
+            background-color: #b2aecd;
             background-image: 
-                linear-gradient(125deg, rgba(16, 185, 129, 0.24) 0%, rgba(17, 83, 59, 0) 42%, rgba(251, 191, 36, 0.08) 72%, rgba(6, 78, 59, 0.45) 100%),
-                radial-gradient(ellipse at 18% 35%, rgba(52, 211, 153, 0.28) 0%, transparent 55%),
-                radial-gradient(ellipse at 82% 72%, rgba(167, 243, 208, 0.18) 0%, transparent 50%),
-                repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.03) 0px, rgba(255, 255, 255, 0.03) 1px, transparent 1px, transparent 36px),
-                radial-gradient(rgba(255, 255, 255, 0.14) 1.5px, transparent 1.5px);
+                linear-gradient(125deg, rgba(255, 255, 255, 0.28) 0%, rgba(178, 174, 205, 0) 42%, rgba(251, 191, 36, 0.1) 72%, rgba(77, 70, 109, 0.28) 100%),
+                radial-gradient(ellipse at 18% 35%, rgba(255, 255, 255, 0.34) 0%, transparent 55%),
+                radial-gradient(ellipse at 82% 72%, rgba(142, 136, 181, 0.35) 0%, transparent 50%),
+                repeating-linear-gradient(45deg, rgba(51, 46, 74, 0.04) 0px, rgba(51, 46, 74, 0.04) 1px, transparent 1px, transparent 36px),
+                radial-gradient(rgba(51, 46, 74, 0.14) 1.5px, transparent 1.5px);
             background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 28px 28px;
         }
 
         .circular-frame-glow {
-            box-shadow: 0 0 0 12px rgba(251, 191, 36, 0.2), 0 0 0 24px rgba(167, 243, 208, 0.09), 0 25px 50px -12px rgba(0, 0, 0, 0.45);
-        }
-
-        .circular-frame-glow {
-            box-shadow: 0 0 0 12px rgba(251, 191, 36, 0.18), 0 0 0 24px rgba(167, 243, 208, 0.08), 0 25px 50px -12px rgba(0, 0, 0, 0.45);
+            box-shadow: 0 0 0 12px rgba(251, 191, 36, 0.28), 0 0 0 24px rgba(255, 255, 255, 0.22), 0 25px 50px -12px rgba(33, 29, 48, 0.38);
         }
 
         .skip-link {
@@ -96,10 +92,10 @@
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #ecfdf5;
+            background: #f4f3f9;
         }
         ::-webkit-scrollbar-thumb {
-            background: #0f4c36;
+            background: #4d466d;
             border-radius: 4px;
         }
 
@@ -135,7 +131,7 @@
         }
     </style>
 </head>
-<body class="bg-emerald-50/40 text-slate-800 font-sans antialiased selection:bg-navy-900 selection:text-white">
+<body class="bg-[#f4f3f9] text-slate-800 font-sans antialiased selection:bg-navy-900 selection:text-white">
 
     <!-- Accessibility Skip Link -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -172,8 +168,9 @@
 
     <!-- HEADER BRANDING -->
     <header class="bg-white border-b border-slate-200 py-3 shadow-xs">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
-            <div class="flex items-center space-x-3.5 sm:space-x-4 w-full">
+        <div class="w-full px-3 sm:px-5 lg:px-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+            <!-- Left: Crest Logo & Official Letterhead -->
+            <div class="flex items-center space-x-3 sm:space-x-4 min-w-0">
                 <!-- Crest Logo -->
                 <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white flex items-center justify-center border-2 border-gold-400 shadow-md shrink-0 cursor-pointer overflow-hidden p-1" onclick="switchView('home')">
                     <img src="https://github.com/user-attachments/assets/0e9b3715-628e-43ab-9189-657c019f2e47" 
@@ -181,46 +178,52 @@
                          onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=SWC'"
                          class="w-full h-full object-contain rounded-full">
                 </div>
-                <div class="min-w-0 flex-1">
-                    <h1 class="text-sm sm:text-xl lg:text-2xl xl:text-[25px] font-extrabold text-navy-900 tracking-tight leading-tight font-serif cursor-pointer lg:whitespace-nowrap" onclick="switchView('home')">
-                        ST. WILFRED'S COLLEGE OF ARTS, COMMERCE AND SCIENCE
+                <div class="min-w-0">
+                    <h1 class="text-sm sm:text-xl lg:text-2xl font-extrabold text-navy-900 tracking-tight leading-tight font-serif cursor-pointer" onclick="switchView('home')">
+                        ST. WILFRED'S COLLEGE OF ARTS, COMMERCE &amp; SCIENCE
                     </h1>
-                    <div class="mt-1.5 flex flex-wrap items-center gap-2 sm:gap-2.5 text-xs sm:text-sm font-semibold text-slate-600">
-                        <span>MIRA ROAD (EAST), MUMBAI</span>
-                        <span class="text-slate-300">•</span>
-                        <a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer"
-                           class="inline-flex items-center gap-1.5 bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white border border-navy-200 px-2.5 py-0.5 rounded-full text-[11px] font-bold transition shadow-2xs group">
-                            <i class="fa-solid fa-shield-halved text-gold-600 group-hover:text-gold-400"></i>
-                            <span>Approved by AICTE</span>
-                            <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
-                        </a>
-                        <a href="https://mu.ac.in/" target="_blank" rel="noopener noreferrer"
-                           class="inline-flex items-center gap-1.5 bg-amber-50 hover:bg-gold-500 text-navy-950 border border-amber-300 px-2.5 py-0.5 rounded-full text-[11px] font-extrabold transition shadow-2xs group">
-                            <i class="fa-solid fa-building-columns text-navy-900"></i>
-                            <span>University of Mumbai</span>
-                            <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
-                        </a>
-                    </div>
+                    <p class="mt-0.5 text-[11px] sm:text-xs font-bold text-navy-800 leading-snug">
+                        Affiliated to University of Mumbai, Approved by AICTE- New Delhi <span class="text-gold-600">(College Code-1252)</span>
+                    </p>
+                    <p class="text-[11px] sm:text-xs font-medium text-slate-600 leading-snug">
+                        Near MBMC Garden, Sanghvi Nagar, Mira Road (East), Thane- 401107, Maharashtra
+                    </p>
                 </div>
+            </div>
+
+            <!-- Right: Official AICTE & University of Mumbai Buttons -->
+            <div class="flex flex-wrap lg:flex-nowrap items-center gap-2 shrink-0 lg:justify-end pl-[68px] sm:pl-[80px] lg:pl-0">
+                <a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white border border-navy-200 px-3 py-1.5 rounded-full text-[11px] font-bold transition shadow-2xs group whitespace-nowrap">
+                    <i class="fa-solid fa-shield-halved text-gold-600 group-hover:text-gold-400"></i>
+                    <span>Approved by AICTE</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                </a>
+                <a href="https://mu.ac.in/" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 bg-amber-50 hover:bg-gold-500 text-navy-950 border border-amber-300 px-3 py-1.5 rounded-full text-[11px] font-extrabold transition shadow-2xs group whitespace-nowrap">
+                    <i class="fa-solid fa-building-columns text-navy-900"></i>
+                    <span>Affiliated to University of Mumbai</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[9px] opacity-70"></i>
+                </a>
             </div>
         </div>
     </header>
 
     <!-- ==================== 2. ROYAL NAVY NAVIGATION BAR ==================== -->
     <nav class="bg-navy-900 text-white shadow-md sticky top-[33px] z-40">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-12 gap-2">
-                <!-- Desktop Navigation Menu -->
-                <div class="hidden lg:flex items-center space-x-0.5 xl:space-x-1 text-[11px] xl:text-xs font-semibold uppercase tracking-wide whitespace-nowrap">
-                    <button onclick="switchView('home')" class="px-2 xl:px-2.5 py-3 text-gold-400 font-bold hover:text-gold-300 transition whitespace-nowrap">Home</button>
+        <div class="w-full px-3 sm:px-5 lg:px-6">
+            <div class="flex items-center justify-between h-12 gap-3">
+                <!-- Desktop Navigation Menu (Populated, Individual Cell Links) -->
+                <div class="hidden lg:flex flex-1 items-center justify-between text-[11px] xl:text-xs font-semibold uppercase tracking-wide whitespace-nowrap">
+                    <button onclick="switchView('home')" class="px-2.5 xl:px-3 py-2 rounded-lg text-gold-400 font-bold hover:bg-white/10 hover:text-gold-300 transition whitespace-nowrap">Home</button>
                     
                     <!-- Dropdown: About Us -->
                     <div class="relative group">
-                        <button class="px-2 xl:px-2.5 py-3 flex items-center gap-1 hover:text-gold-400 transition whitespace-nowrap">
+                        <button class="px-2.5 xl:px-3 py-2 rounded-lg flex items-center gap-1 hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">
                             About Us <i class="fa-solid fa-chevron-down text-[10px]"></i>
                         </button>
                         <div class="absolute left-0 top-full w-60 bg-white text-slate-800 rounded-b-lg shadow-xl py-2 hidden group-hover:flex flex-col border-t-2 border-gold-400 z-50 whitespace-normal">
-                            <button onclick="showAboutSection('vision')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900">Vision & Mission</button>
+                            <button onclick="showAboutSection('vision')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900">Vision &amp; Mission</button>
                             <button onclick="showAboutSection('chairman')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900">Chairman's Message</button>
                             <button onclick="showAboutSection('secretary')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900">Secretary's Message</button>
                             <button onclick="showAboutSection('director')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900">Director's Message</button>
@@ -229,7 +232,7 @@
 
                     <!-- Dropdown: Courses (All 8 Programs) -->
                     <div class="relative group">
-                        <button class="px-2 xl:px-2.5 py-3 flex items-center gap-1 hover:text-gold-400 transition whitespace-nowrap">
+                        <button class="px-2.5 xl:px-3 py-2 rounded-lg flex items-center gap-1 hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">
                             Courses <i class="fa-solid fa-chevron-down text-[10px]"></i>
                         </button>
                         <div class="absolute left-0 top-full w-72 bg-white text-slate-800 rounded-b-lg shadow-xl py-2 hidden group-hover:flex flex-col border-t-2 border-gold-400 z-50 text-xs whitespace-normal">
@@ -240,33 +243,26 @@
                             <button onclick="openCourseView('bscit')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900 font-medium">5. B.Sc. Information Technology (B.Sc. IT)</button>
                             <button onclick="openCourseView('bsccs')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900 font-medium">6. B.Sc. Computer Science (B.Sc. CS)</button>
                             <button onclick="openCourseView('bscds')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900 font-medium">7. B.Sc. Data Science</button>
-                            <button onclick="openCourseView('bammc')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900 font-medium">8. B.A. Multimedia & Mass Comm (BAMMC)</button>
+                            <button onclick="openCourseView('bammc')" class="block w-full text-left px-4 py-2 hover:bg-slate-100 hover:text-navy-900 font-medium">8. B.A. Multimedia &amp; Mass Comm (BAMMC)</button>
                         </div>
                     </div>
 
-                    <button onclick="openStudentCornerModal('council')" class="px-2 xl:px-2.5 py-3 hover:text-gold-400 transition whitespace-nowrap">Student Corner</button>
-                    <button onclick="showSection('events-section')" class="px-2 xl:px-2.5 py-3 hover:text-gold-400 transition whitespace-nowrap">Events</button>
-                    <button onclick="showLeadershipOverview()" class="px-2 xl:px-2.5 py-3 hover:text-gold-400 transition whitespace-nowrap">Faculty Experts</button>
-                    
-                    <!-- Dropdown: Cell -->
-                    <div class="relative group">
-                        <button class="px-2 xl:px-2.5 py-3 flex items-center gap-1 hover:text-gold-400 transition whitespace-nowrap">
-                            Cell <i class="fa-solid fa-chevron-down text-[10px]"></i>
-                        </button>
-                        <div class="absolute left-0 top-full w-56 bg-white text-slate-800 rounded-b-lg shadow-xl py-2 hidden group-hover:flex flex-col border-t-2 border-gold-400 z-50 whitespace-normal">
-                            <button onclick="openCellView('placement')" class="block w-full text-left px-4 py-2.5 hover:bg-slate-100 hover:text-navy-900 font-semibold">Placement Cell</button>
-                            <button onclick="openCellView('examination')" class="block w-full text-left px-4 py-2.5 hover:bg-slate-100 hover:text-navy-900 font-semibold border-b border-slate-100">Examination Cell</button>
-                            <button onclick="openCellView('nss')" class="block w-full text-left px-4 py-2.5 hover:bg-slate-100 hover:text-navy-900">NSS Cell</button>
-                            <button onclick="openCellView('cultural')" class="block w-full text-left px-4 py-2.5 hover:bg-slate-100 hover:text-navy-900">Cultural Committee</button>
-                            <button onclick="openCellView('sports')" class="block w-full text-left px-4 py-2.5 hover:bg-slate-100 hover:text-navy-900">Sports Cell</button>
-                            <button onclick="openCellView('research')" class="block w-full text-left px-4 py-2.5 hover:bg-slate-100 hover:text-navy-900">Research & Innovation</button>
-                        </div>
-                    </div>
+                    <button onclick="openStudentCornerModal('council')" class="px-2.5 xl:px-3 py-2 rounded-lg hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">Student Corner</button>
+                    <button onclick="showSection('events-section')" class="px-2.5 xl:px-3 py-2 rounded-lg hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">Events</button>
+                    <button onclick="showLeadershipOverview()" class="px-2.5 xl:px-3 py-2 rounded-lg hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">Faculty Experts</button>
+
+                    <!-- Individual Cell Links Directly in Navbar -->
+                    <button onclick="openCellView('placement')" class="px-2.5 xl:px-3 py-2 rounded-lg hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">Placement</button>
+                    <button onclick="openCellView('examination')" class="px-2.5 xl:px-3 py-2 rounded-lg hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">Exam</button>
+                    <button onclick="openCellView('nss')" class="px-2.5 xl:px-3 py-2 rounded-lg hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">NSS</button>
+                    <button onclick="openCellView('cultural')" class="px-2.5 xl:px-3 py-2 rounded-lg hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">Cultural</button>
+                    <button onclick="openCellView('sports')" class="px-2.5 xl:px-3 py-2 rounded-lg hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">Sports</button>
+                    <button onclick="openCellView('research')" class="px-2.5 xl:px-3 py-2 rounded-lg hover:bg-white/10 hover:text-gold-400 transition whitespace-nowrap">R&amp;D</button>
                 </div>
 
                 <!-- CTA Button -->
-                <div class="hidden sm:flex items-center shrink-0">
-                    <button onclick="openModal('admissionModal')" class="bg-gradient-to-r from-gold-500 to-amber-500 hover:from-gold-400 hover:to-amber-400 text-navy-950 font-extrabold px-3.5 py-1.5 rounded shadow transition flex items-center gap-1.5 text-xs whitespace-nowrap">
+                <div class="hidden sm:flex items-center shrink-0 pl-2 border-l border-white/15">
+                    <button onclick="openModal('admissionModal')" class="bg-gradient-to-r from-gold-500 to-amber-500 hover:from-gold-400 hover:to-amber-400 text-navy-950 font-extrabold px-4 py-1.5 rounded-lg shadow transition flex items-center gap-1.5 text-xs whitespace-nowrap">
                         <i class="fa-solid fa-paper-plane"></i>
                         <span>Apply Now</span>
                     </button>
@@ -289,7 +285,7 @@
             <div class="py-2 border-b border-navy-800">
                 <span class="text-gold-300 font-bold block mb-1">About Us</span>
                 <div class="pl-3 space-y-1 text-slate-300">
-                    <button onclick="toggleMobileMenu(); showAboutSection('vision')" class="block py-1">Vision & Mission</button>
+                    <button onclick="toggleMobileMenu(); showAboutSection('vision')" class="block py-1">Vision &amp; Mission</button>
                     <button onclick="toggleMobileMenu(); showAboutSection('chairman')" class="block py-1">Chairman's Message</button>
                     <button onclick="toggleMobileMenu(); showAboutSection('secretary')" class="block py-1">Secretary's Message</button>
                     <button onclick="toggleMobileMenu(); showAboutSection('director')" class="block py-1">Director's Message</button>
@@ -311,24 +307,19 @@
             </div>
 
             <button onclick="toggleMobileMenu(); openStudentCornerModal('council')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Student Corner</button>
-            <button onclick="toggleMobileMenu(); showSection('events-section')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Events in Wilfred</button>
-            <div class="py-2 border-b border-navy-800">
-                <span class="text-gold-300 font-bold block mb-1">College Cells</span>
-                <div class="pl-3 space-y-1 text-slate-300">
-                    <button onclick="toggleMobileMenu(); openCellView('placement')" class="block py-1">Placement Cell</button>
-                    <button onclick="toggleMobileMenu(); openCellView('examination')" class="block py-1">Examination Cell</button>
-                    <button onclick="toggleMobileMenu(); openCellView('nss')" class="block py-1">NSS Cell</button>
-                    <button onclick="toggleMobileMenu(); openCellView('cultural')" class="block py-1">Cultural Committee</button>
-                    <button onclick="toggleMobileMenu(); openCellView('sports')" class="block py-1">Sports Cell</button>
-                    <button onclick="toggleMobileMenu(); openCellView('research')" class="block py-1">Research & Innovation</button>
-                </div>
-            </div>
-            <button onclick="toggleMobileMenu(); showLeadershipOverview()" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Faculty & Leadership</button>
+            <button onclick="toggleMobileMenu(); showSection('events-section')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Events</button>
+            <button onclick="toggleMobileMenu(); showLeadershipOverview()" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Faculty Experts</button>
+            <button onclick="toggleMobileMenu(); openCellView('placement')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Placement</button>
+            <button onclick="toggleMobileMenu(); openCellView('examination')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Exam</button>
+            <button onclick="toggleMobileMenu(); openCellView('nss')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">NSS</button>
+            <button onclick="toggleMobileMenu(); openCellView('cultural')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Cultural</button>
+            <button onclick="toggleMobileMenu(); openCellView('sports')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Sports</button>
+            <button onclick="toggleMobileMenu(); openCellView('research')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">R&amp;D</button>
             <button onclick="toggleMobileMenu(); showSection('contact')" class="block w-full text-left py-2 text-slate-200 border-b border-navy-800">Contact Us</button>
             
             <div class="pt-3">
                 <button onclick="toggleMobileMenu(); openModal('admissionModal')" class="w-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold py-2 rounded text-center">
-                    Apply Online 2025-26
+                    Apply Now
                 </button>
             </div>
         </div>
@@ -341,98 +332,56 @@
         <div id="view-home" class="view-content">
 
             <!-- 3. HERO CAROUSEL SECTION -->
-            <section id="heroCarousel" onmouseenter="pauseHeroCarousel()" onmouseleave="resumeHeroCarousel()" class="relative hero-pattern text-white overflow-hidden min-h-[640px] lg:min-h-[730px] flex items-center">
-                <!-- Rich Emerald Ambient Light Beams & Subtle Architectural Waves (No Geometric Circles) -->
+            <section id="heroCarousel" onmouseenter="pauseHeroCarousel()" onmouseleave="resumeHeroCarousel()" class="relative hero-pattern text-navy-950 overflow-hidden min-h-[640px] lg:min-h-[730px] flex items-center">
+                <!-- Soft Lavender Ambient Light Beams & Subtle Architectural Waves (No Geometric Circles) -->
                 <div class="absolute inset-0 pointer-events-none overflow-hidden">
-                    <div class="absolute -top-32 left-1/4 w-[520px] h-[520px] bg-emerald-400/15 blur-3xl rotate-12"></div>
-                    <div class="absolute -bottom-32 right-1/4 w-[480px] h-[480px] bg-amber-300/10 blur-3xl -rotate-12"></div>
-                    <svg class="absolute inset-0 w-full h-full opacity-20" preserveAspectRatio="none" viewBox="0 0 1440 640" fill="none">
+                    <div class="absolute -top-32 left-1/4 w-[520px] h-[520px] bg-white/25 blur-3xl rotate-12"></div>
+                    <div class="absolute -bottom-32 right-1/4 w-[480px] h-[480px] bg-amber-300/15 blur-3xl -rotate-12"></div>
+                    <svg class="absolute inset-0 w-full h-full opacity-35" preserveAspectRatio="none" viewBox="0 0 1440 640" fill="none">
                         <path d="M-80 510 C 320 390, 680 610, 1520 420" stroke="url(#heroWaveGold)" stroke-width="1.5"/>
-                        <path d="M-80 555 C 360 435, 720 645, 1520 465" stroke="url(#heroWaveMint)" stroke-width="1"/>
-                        <path d="M-60 120 C 420 220, 920 40, 1500 170" stroke="url(#heroWaveMint)" stroke-width="1.2"/>
+                        <path d="M-80 555 C 360 435, 720 645, 1520 465" stroke="url(#heroWaveLavender)" stroke-width="1"/>
+                        <path d="M-60 120 C 420 220, 920 40, 1500 170" stroke="url(#heroWaveLavender)" stroke-width="1.2"/>
                         <defs>
                             <linearGradient id="heroWaveGold" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#fbbf24" stop-opacity="0"/>
-                                <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.7"/>
-                                <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+                                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0"/>
+                                <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.7"/>
+                                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
                             </linearGradient>
-                            <linearGradient id="heroWaveMint" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
-                                <stop offset="0%" stop-color="#a7f3d0" stop-opacity="0"/>
-                                <stop offset="50%" stop-color="#a7f3d0" stop-opacity="0.6"/>
-                                <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0"/>
+                            <linearGradient id="heroWaveLavender" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+                                <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+                                <stop offset="50%" stop-color="#ffffff" stop-opacity="0.8"/>
+                                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
                             </linearGradient>
                         </defs>
                     </svg>
-                    <span class="hidden sm:block absolute top-14 left-12 text-gold-300/40 text-xs">✦</span>
-                    <span class="hidden sm:block absolute bottom-20 left-1/3 text-emerald-200/35 text-sm">✦</span>
-                    <span class="hidden sm:block absolute top-20 right-16 text-gold-300/40 text-base">✦</span>
+                    <span class="hidden sm:block absolute top-14 left-12 text-white/70 text-xs">✦</span>
+                    <span class="hidden sm:block absolute bottom-20 left-1/3 text-navy-900/35 text-sm">✦</span>
+                    <span class="hidden sm:block absolute top-20 right-16 text-white/70 text-base">✦</span>
                 </div>
 
                 <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-12 relative z-10 w-full">
-                    <!-- SLIDE 1: Practical Industry Insights (Updated with Aavishkar Image) -->
-                    <div id="heroSlide0" class="hero-slide grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center transition-all duration-700">
-                        <!-- Left: Enlarged Circular Framed Hero Image -->
-                        <div class="lg:col-span-7 flex justify-center items-center relative">
-                            <div class="w-[370px] h-[370px] sm:w-[490px] sm:h-[490px] lg:w-[560px] lg:h-[560px] xl:w-[600px] xl:h-[600px] rounded-full p-3 bg-gradient-to-tr from-gold-400 via-emerald-100 to-navy-800 circular-frame-glow relative overflow-hidden group">
-                                <div class="w-full h-full rounded-full overflow-hidden relative">
-                                    <img src="https://github.com/user-attachments/assets/c36bcd7c-1fb9-4faa-b217-f33ba4587c98" 
-                                         alt="Aavishkar Research & Practical Industry Insights at St. Wilfred's College" 
-                                         class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
-                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end justify-center pb-8">
-                                        <span class="bg-navy-900/90 text-gold-400 text-xs font-bold px-4 py-1.5 rounded-full border border-gold-400/30 backdrop-blur-md">
-                                            <i class="fa-solid fa-flask-vial mr-1"></i> Aavishkar Research & Industry Exposure
-                                        </span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
 
-                        <!-- Right: Exact Headline Copy -->
-                        <div class="lg:col-span-5 text-center lg:text-left space-y-5">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-emerald-200/25 text-emerald-200 text-xs font-bold uppercase tracking-wider">
-                                <span class="w-2 h-2 rounded-full bg-gold-400"></span>
-                                Practical Industry Exposure
-                            </div>
-                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-                                Practical Industry <br>
-                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-200 via-white to-gold-300">Insights</span>
-                            </h2>
-                            <p class="text-base sm:text-lg text-emerald-50 max-w-2xl font-light leading-relaxed">
-                                Connecting classroom learning with real-world industry exposure through visits to leading organizations and professional environments.
-                            </p>
-                            <div class="pt-2 flex flex-wrap gap-4 justify-center lg:justify-start">
-                                <button onclick="openModal('admissionModal')" class="bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-6 py-3 rounded-full shadow-lg transition flex items-center gap-2 text-xs sm:text-sm">
-                                    <span>Apply for Admissions 2025-26</span>
-                                    <i class="fa-solid fa-arrow-right"></i>
-                                </button>
-                                <a href="#programs-section" class="border border-white/40 hover:bg-white/10 text-white font-semibold px-6 py-3 rounded-full transition text-xs sm:text-sm flex items-center gap-2">
-                                    <span>Browse 8 Degree Programs</span>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- SLIDE 2: Celebrating Diversity & Talent -->
+                    <!-- SLIDE 1: Celebrating Diversity & Talent -->
                     <div id="heroSlide1" class="hero-slide hidden grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center transition-all duration-700">
                         <!-- Left: Headline & Description -->
                         <div class="lg:col-span-5 text-center lg:text-left space-y-5 order-2 lg:order-1">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-emerald-200/25 text-gold-300 text-xs font-bold uppercase tracking-wider">
-                                <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-950/15 border border-navy-900/20 text-navy-950 text-xs font-bold uppercase tracking-wider">
+                                <span class="w-2 h-2 rounded-full bg-gold-500"></span>
                                 Vibrant Campus Culture
                             </div>
-                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight font-serif">
+                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-navy-950 leading-tight font-serif">
                                 Celebrating Diversity<br>
-                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold-300 via-white to-emerald-200">and Talent</span>
+                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-navy-900 via-navy-700 to-amber-700">and Talent</span>
                             </h2>
-                            <p class="text-base sm:text-lg text-emerald-50 max-w-2xl font-light leading-relaxed">
+                            <p class="text-base sm:text-lg text-navy-900 max-w-2xl font-medium leading-relaxed">
                                 A vibrant campus culture that encourages creativity, tradition, talent, and student expression through engaging activities and events.
                             </p>
                             <div class="pt-2 flex flex-wrap gap-4 justify-center lg:justify-start">
-                                <button onclick="openCellView('cultural')" class="bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-6 py-3 rounded-full shadow-lg transition flex items-center gap-2 text-xs sm:text-sm">
+                                <button onclick="openCellView('cultural')" class="bg-navy-900 hover:bg-navy-800 text-white font-extrabold px-6 py-3 rounded-full shadow-lg transition flex items-center gap-2 text-xs sm:text-sm">
                                     <span>Explore Cultural Committee</span>
-                                    <i class="fa-solid fa-arrow-right"></i>
+                                    <i class="fa-solid fa-arrow-right text-gold-400"></i>
                                 </button>
-                                <a href="#events-section" class="border border-white/40 hover:bg-white/10 text-white font-semibold px-6 py-3 rounded-full transition text-xs sm:text-sm flex items-center gap-2">
+                                <a href="#events-section" class="border border-navy-900/35 hover:bg-navy-950/10 text-navy-950 font-semibold px-6 py-3 rounded-full transition text-xs sm:text-sm flex items-center gap-2">
                                     <span>View Campus Events</span>
                                 </a>
                             </div>
@@ -442,9 +391,9 @@
                         <div class="lg:col-span-7 flex justify-center items-center relative order-1 lg:order-2">
                             <div class="relative flex items-center justify-center">
                                 <!-- Main Circular Frame -->
-                                <div class="w-[370px] h-[370px] sm:w-[490px] sm:h-[490px] lg:w-[560px] lg:h-[560px] xl:w-[600px] xl:h-[600px] rounded-full p-3 bg-gradient-to-tr from-gold-400 via-emerald-100 to-gold-500 circular-frame-glow relative overflow-hidden group">
+                                <div class="w-[370px] h-[370px] sm:w-[490px] sm:h-[490px] lg:w-[560px] lg:h-[560px] xl:w-[600px] xl:h-[600px] rounded-full p-3 bg-gradient-to-tr from-gold-400 via-white to-gold-500 circular-frame-glow relative overflow-hidden group">
                                     <div class="w-full h-full rounded-full overflow-hidden relative bg-navy-900">
-                                        <img src="https://github.com/user-attachments/assets/bbac8af1-a329-4766-b8aa-f394ab4ccf2f" 
+                                        <img src="https://github.com/user-attachments/assets/5a7f4f34-4a85-46a4-9140-08dc0dc6df1b" 
                                              alt="Celebrating Diversity and Talent – Prize Distribution & Felicitation at St. Wilfred's College" 
                                              class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
                                         <div class="absolute inset-0 bg-gradient-to-t from-navy-950/85 via-transparent to-transparent flex items-end justify-center pb-8">
@@ -470,12 +419,57 @@
                         </div>
                     </div>
 
+
+                    <!-- SLIDE 2: Practical Industry Insights (Updated with Aavishkar Image) -->
+                    <div id="heroSlide0" class="hero-slide grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center transition-all duration-700">
+                        <!-- Left: Enlarged Circular Framed Hero Image -->
+                        <div class="lg:col-span-7 flex justify-center items-center relative">
+                            <div class="w-[370px] h-[370px] sm:w-[490px] sm:h-[490px] lg:w-[560px] lg:h-[560px] xl:w-[600px] xl:h-[600px] rounded-full p-3 bg-gradient-to-tr from-gold-400 via-white to-navy-800 circular-frame-glow relative overflow-hidden group">
+                                <div class="w-full h-full rounded-full overflow-hidden relative">
+                                    <img src="https://github.com/user-attachments/assets/c36bcd7c-1fb9-4faa-b217-f33ba4587c98" 
+                                         alt="Aavishkar Research & Practical Industry Insights at St. Wilfred's College" 
+                                         class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-navy-950/80 via-transparent to-transparent flex items-end justify-center pb-8">
+                                        <span class="bg-navy-900/90 text-gold-400 text-xs font-bold px-4 py-1.5 rounded-full border border-gold-400/30 backdrop-blur-md">
+                                            <i class="fa-solid fa-flask-vial mr-1"></i> Aavishkar Research & Industry Exposure
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right: Exact Headline Copy -->
+                        <div class="lg:col-span-5 text-center lg:text-left space-y-5">
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-950/15 border border-navy-900/20 text-navy-950 text-xs font-bold uppercase tracking-wider">
+                                <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+                                Practical Industry Exposure
+                            </div>
+                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-navy-950 leading-tight">
+                                Practical Industry <br>
+                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-navy-900 via-navy-700 to-amber-700">Insights</span>
+                            </h2>
+                            <p class="text-base sm:text-lg text-navy-900 max-w-2xl font-medium leading-relaxed">
+                                Connecting classroom learning with real-world industry exposure through visits to leading organizations and professional environments.
+                            </p>
+                            <div class="pt-2 flex flex-wrap gap-4 justify-center lg:justify-start">
+                                <button onclick="openModal('admissionModal')" class="bg-navy-900 hover:bg-navy-800 text-white font-extrabold px-6 py-3 rounded-full shadow-lg transition flex items-center gap-2 text-xs sm:text-sm">
+                                    <span>Apply for Admissions 2025-26</span>
+                                    <i class="fa-solid fa-arrow-right text-gold-400"></i>
+                                </button>
+                                <a href="#programs-section" class="border border-navy-900/35 hover:bg-navy-950/10 text-navy-950 font-semibold px-6 py-3 rounded-full transition text-xs sm:text-sm flex items-center gap-2">
+                                    <span>Browse 8 Degree Programs</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+
                     <!-- SLIDE 3: Elite Sports & Recreation (Enlarged Multi-Circle Frames) -->
                     <div id="heroSlide2" class="hero-slide hidden grid-cols-1 lg:grid-cols-12 gap-8 items-center transition-all duration-700">
                         <!-- Left: Multi-Circle Sports & Campus Collage -->
                         <div class="lg:col-span-7 flex items-center justify-center gap-4 sm:gap-6 relative">
                             <!-- Large Primary Circle: St. Wilfred's College Campus Building Image -->
-                            <div class="w-[300px] h-[300px] sm:w-[420px] sm:h-[420px] lg:w-[475px] lg:h-[475px] xl:w-[510px] xl:h-[510px] rounded-full p-3 bg-gradient-to-tr from-gold-400 via-emerald-100 to-navy-800 circular-frame-glow relative overflow-hidden shrink-0 group">
+                            <div class="w-[300px] h-[300px] sm:w-[420px] sm:h-[420px] lg:w-[475px] lg:h-[475px] xl:w-[510px] xl:h-[510px] rounded-full p-3 bg-gradient-to-tr from-gold-400 via-white to-navy-800 circular-frame-glow relative overflow-hidden shrink-0 group">
                                 <div class="w-full h-full rounded-full overflow-hidden relative">
                                     <img src="https://github.com/user-attachments/assets/182e8da9-1a0e-4661-987d-5f5da6df8628" 
                                          alt="St. Wilfred's College Campus Building & Sports Ground" 
@@ -489,12 +483,12 @@
                             </div>
                             <!-- Two Stacked Secondary Circular Frames (Sports & Champions) -->
                             <div class="flex flex-col gap-4 sm:gap-5 shrink-0">
-                                <div class="w-[165px] h-[165px] sm:w-[225px] sm:h-[225px] lg:w-[250px] lg:h-[250px] xl:w-[265px] xl:h-[265px] rounded-full p-2.5 bg-gradient-to-tr from-white via-emerald-200 to-navy-800 shadow-2xl overflow-hidden group">
-                                    <img src="https://github.com/user-attachments/assets/be686f10-f187-4e26-9b2d-cc79ded544db" 
+                                <div class="w-[165px] h-[165px] sm:w-[225px] sm:h-[225px] lg:w-[250px] lg:h-[250px] xl:w-[265px] xl:h-[265px] rounded-full p-2.5 bg-gradient-to-tr from-white via-navy-200 to-navy-800 shadow-2xl overflow-hidden group">
+                                    <img src="https://github.com/user-attachments/assets/1d0aab40-2d65-434d-9750-bf0e1c701219" 
                                          alt="Sports Turf & Student Athletes" 
                                          class="w-full h-full rounded-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
                                 </div>
-                                <div class="w-[165px] h-[165px] sm:w-[225px] sm:h-[225px] lg:w-[250px] lg:h-[250px] xl:w-[265px] xl:h-[265px] rounded-full p-2.5 bg-gradient-to-tr from-gold-400 via-white to-emerald-300 shadow-2xl overflow-hidden group">
+                                <div class="w-[165px] h-[165px] sm:w-[225px] sm:h-[225px] lg:w-[250px] lg:h-[250px] xl:w-[265px] xl:h-[265px] rounded-full p-2.5 bg-gradient-to-tr from-gold-400 via-white to-navy-200 shadow-2xl overflow-hidden group">
                                     <img src="https://github.com/user-attachments/assets/eaccebf9-f3a8-43cf-8f0d-e46433661d8b" 
                                          alt="AIKYAM Intercollegiate Sports Champions" 
                                          class="w-full h-full rounded-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
@@ -504,23 +498,23 @@
 
                         <!-- Right: Elite Sports & Recreation Headline -->
                         <div class="lg:col-span-5 text-center lg:text-right space-y-5">
-                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-emerald-200/25 text-emerald-200 text-xs font-bold uppercase tracking-wider">
-                                <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+                            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy-950/15 border border-navy-900/20 text-navy-950 text-xs font-bold uppercase tracking-wider">
+                                <span class="w-2 h-2 rounded-full bg-gold-500"></span>
                                 Athletics and Campus Wellness
                             </div>
-                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight font-serif">
+                            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-navy-950 leading-tight font-serif">
                                 Elite Sports and <br>
-                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-200 via-white to-gold-300">Recreation</span>
+                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-navy-900 via-navy-700 to-amber-700">Recreation</span>
                             </h2>
-                            <p class="text-base sm:text-lg text-emerald-50 max-w-xl lg:ml-auto font-light leading-relaxed">
+                            <p class="text-base sm:text-lg text-navy-900 max-w-xl lg:ml-auto font-medium leading-relaxed">
                                 Modern sports facilities that inspire fitness, teamwork, performance, and a healthy campus lifestyle.
                             </p>
                             <div class="pt-2 flex flex-wrap gap-4 justify-center lg:justify-end">
-                                <button onclick="openCellView('sports')" class="bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-6 py-3 rounded-full shadow-lg transition flex items-center gap-2 text-xs sm:text-sm">
+                                <button onclick="openCellView('sports')" class="bg-navy-900 hover:bg-navy-800 text-white font-extrabold px-6 py-3 rounded-full shadow-lg transition flex items-center gap-2 text-xs sm:text-sm">
                                     <span>Explore Sports Cell</span>
-                                    <i class="fa-solid fa-trophy"></i>
+                                    <i class="fa-solid fa-trophy text-gold-400"></i>
                                 </button>
-                                <button onclick="openModal('admissionModal')" class="border border-white/40 hover:bg-white/10 text-white font-semibold px-6 py-3 rounded-full transition text-xs sm:text-sm flex items-center gap-2">
+                                <button onclick="openModal('admissionModal')" class="border border-navy-900/35 hover:bg-navy-950/10 text-navy-950 font-semibold px-6 py-3 rounded-full transition text-xs sm:text-sm flex items-center gap-2">
                                     <span>Join St. Wilfred's</span>
                                 </button>
                             </div>
@@ -528,25 +522,25 @@
                     </div>
 
                     <!-- Slide Controls & 3 Concentric Indicator Dots -->
-                    <div class="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/15 pt-4">
-                        <span class="text-xs text-slate-300 font-semibold">Affiliated to University of Mumbai | Approved by AICTE</span>
+                    <div class="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-navy-900/15 pt-4">
+                        <span class="text-xs text-navy-950 font-semibold">Affiliated to University of Mumbai | Approved by AICTE</span>
 
                         <!-- 3 Carousel Indicator Dots -->
                         <div class="flex items-center space-x-2.5" aria-label="Hero Carousel Slide Indicators">
-                            <button onclick="goToHeroSlide(0)" id="heroDot0" aria-label="Slide 1: Practical Industry Insights" class="w-4 h-4 rounded-full border-2 border-gold-400 bg-white flex items-center justify-center transition-all scale-110">
+                            <button onclick="goToHeroSlide(0)" id="heroDot0" aria-label="Slide 1: Practical Industry Insights" class="w-4 h-4 rounded-full border-2 border-navy-900 bg-white flex items-center justify-center transition-all scale-110">
                                 <span class="w-1.5 h-1.5 rounded-full bg-navy-900"></span>
                             </button>
-                            <button onclick="goToHeroSlide(1)" id="heroDot1" aria-label="Slide 2: Celebrating Diversity & Talent" class="w-4 h-4 rounded-full border-2 border-white/50 bg-transparent hover:border-white flex items-center justify-center transition-all">
-                                <span class="w-1.5 h-1.5 rounded-full bg-white/60"></span>
+                            <button onclick="goToHeroSlide(1)" id="heroDot1" aria-label="Slide 2: Celebrating Diversity & Talent" class="w-4 h-4 rounded-full border-2 border-navy-900/50 bg-transparent hover:border-navy-900 flex items-center justify-center transition-all">
+                                <span class="w-1.5 h-1.5 rounded-full bg-navy-900/60"></span>
                             </button>
-                            <button onclick="goToHeroSlide(2)" id="heroDot2" aria-label="Slide 3: Elite Sports & Recreation" class="w-4 h-4 rounded-full border-2 border-white/50 bg-transparent hover:border-white flex items-center justify-center transition-all">
-                                <span class="w-1.5 h-1.5 rounded-full bg-white/60"></span>
+                            <button onclick="goToHeroSlide(2)" id="heroDot2" aria-label="Slide 3: Elite Sports & Recreation" class="w-4 h-4 rounded-full border-2 border-navy-900/50 bg-transparent hover:border-navy-900 flex items-center justify-center transition-all">
+                                <span class="w-1.5 h-1.5 rounded-full bg-navy-900/60"></span>
                             </button>
                         </div>
 
                         <div class="flex items-center space-x-3">
-                            <button onclick="prevHeroSlide()" aria-label="Previous Hero Slide" class="w-9 h-9 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/20 text-white transition">‹</button>
-                            <button onclick="nextHeroSlide()" aria-label="Next Hero Slide" class="w-9 h-9 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/20 text-white transition">›</button>
+                            <button onclick="prevHeroSlide()" aria-label="Previous Hero Slide" class="w-9 h-9 rounded-full border border-navy-900/35 flex items-center justify-center hover:bg-navy-900/15 text-navy-950 transition">‹</button>
+                            <button onclick="nextHeroSlide()" aria-label="Next Hero Slide" class="w-9 h-9 rounded-full border border-navy-900/35 flex items-center justify-center hover:bg-navy-900/15 text-navy-950 transition">›</button>
                         </div>
                     </div>
                 </div>
@@ -849,7 +843,7 @@
                         </div>
                         <button onclick="showLeadershipOverview()" class="shrink-0 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold px-6 py-3 rounded-xl text-xs uppercase tracking-wider shadow transition flex items-center gap-2">
                             <i class="fa-solid fa-users"></i>
-                            <span>View All 21 Faculty and Staff</span>
+                            <span>View All 24 Faculty and Staff</span>
                         </button>
                     </div>
                 </div>
@@ -1550,97 +1544,39 @@
                                     </div>
                                     <div>
                                         <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Mobile Number *</label>
-                                        <input type="tel" required placeholder="10-digit phone number" class="w-full bg-navy-950 border border-navy-800 rounded-lg px-3.5 py-2 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-gold-400">
+                                        <input type="tel" required placeholder="Enter 10-digit number" class="w-full bg-navy-950 border border-navy-800 rounded-lg px-3.5 py-2 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-gold-400">
                                     </div>
                                 </div>
-
-                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                    <div>
-                                        <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Email Address</label>
-                                        <input type="email" placeholder="name@example.com" class="w-full bg-navy-950 border border-navy-800 rounded-lg px-3.5 py-2 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-gold-400">
-                                    </div>
-                                    <div>
-                                        <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Select Program *</label>
-                                        <select required class="w-full bg-navy-950 border border-navy-800 rounded-lg px-3.5 py-2 text-white text-xs focus:outline-none focus:border-gold-400">
-                                            <option value="" disabled selected>-- Select Degree Program --</option>
-                                            <option>Bachelor of Arts (B.A.)</option>
-                                            <option>Bachelor of Commerce (B.Com)</option>
-                                            <option>B.Sc. (Microbiology - Zoology - Chemistry)</option>
-                                            <option>Bachelor of Management Studies (BMS)</option>
-                                            <option>B.Sc. Information Technology (B.Sc. IT)</option>
-                                            <option>B.Sc. Computer Science (B.Sc. CS)</option>
-                                            <option>B.Sc. Data Science</option>
-                                            <option>B.A. Multimedia & Mass Communication (BAMMC)</option>
-                                        </select>
-                                    </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Email Address</label>
+                                    <input type="email" placeholder="student@example.com" class="w-full bg-navy-950 border border-navy-800 rounded-lg px-3.5 py-2 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-gold-400">
                                 </div>
-
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Select Course of Interest *</label>
+                                    <select required class="w-full bg-navy-950 border border-navy-800 rounded-lg px-3.5 py-2 text-white text-xs focus:outline-none focus:border-gold-400">
+                                        <option value="">-- Choose a Program --</option>
+                                        <option>Bachelor of Arts (B.A.)</option>
+                                        <option>Bachelor of Commerce (B.Com)</option>
+                                        <option>B.Sc. (Microbiology - Zoology - Chemistry)</option>
+                                        <option>Bachelor of Management Studies (BMS)</option>
+                                        <option>B.Sc. Information Technology (B.Sc. IT)</option>
+                                        <option>B.Sc. Computer Science (B.Sc. CS)</option>
+                                        <option>B.Sc. Data Science</option>
+                                        <option>B.A. Multimedia &amp; Mass Comm (BAMMC)</option>
+                                    </select>
+                                </div>
                                 <div>
                                     <label class="block text-xs font-semibold text-slate-300 uppercase mb-1">Your Query / Message</label>
-                                    <textarea rows="3" placeholder="Type your inquiry details here..." class="w-full bg-navy-950 border border-navy-800 rounded-lg px-3.5 py-2 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-gold-400"></textarea>
+                                    <textarea rows="3" placeholder="Write your question here..." class="w-full bg-navy-950 border border-navy-800 rounded-lg px-3.5 py-2 text-white placeholder-slate-500 text-xs focus:outline-none focus:border-gold-400"></textarea>
                                 </div>
-
-                                <button type="submit" class="w-full bg-gradient-to-r from-gold-500 to-amber-500 hover:from-gold-400 hover:to-amber-400 text-navy-950 font-extrabold py-3 rounded-lg shadow-lg transition text-xs uppercase tracking-wider">
+                                <button type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold py-2.5 rounded-lg text-xs uppercase tracking-wider shadow transition">
                                     Submit Inquiry
                                 </button>
                             </form>
                         </div>
-
                     </div>
                 </div>
             </section>
-
-        </div> <!-- END VIEW: HOME PAGE -->
-
-        <!-- ==================== VIEW 2: DEDICATED COURSE PAGE VIEW ==================== -->
-        <div id="view-course-detail" class="view-content hidden bg-slate-50 py-12">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <button onclick="switchView('home')" class="mb-6 inline-flex items-center gap-2 text-navy-900 font-bold text-xs bg-white px-4 py-2 rounded-lg border border-slate-200 hover:bg-slate-100 transition shadow-xs">
-                    <i class="fa-solid fa-arrow-left"></i> Back to Main Website
-                </button>
-
-                <div class="bg-white rounded-2xl border border-slate-200 shadow-xl overflow-hidden">
-                    <div class="bg-navy-900 text-white p-8 relative">
-                        <span id="cd-badge" class="bg-gold-500 text-navy-950 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Degree Program</span>
-                        <h2 id="cd-title" class="text-3xl sm:text-4xl font-extrabold font-serif mt-3 text-white">Course Title</h2>
-                        <p id="cd-subtitle" class="text-slate-300 text-sm mt-2 max-w-3xl">Course description line</p>
-                    </div>
-
-                    <div class="p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
-                        <div class="lg:col-span-8 space-y-6">
-                            <div>
-                                <h3 class="text-lg font-bold text-navy-900 border-b border-slate-200 pb-2">Course Overview</h3>
-                                <p id="cd-overview" class="text-slate-600 text-xs sm:text-sm mt-3 leading-relaxed"></p>
-                            </div>
-
-                            <div>
-                                <h3 class="text-lg font-bold text-navy-900 border-b border-slate-200 pb-2">Key Subjects & Syllabus Highlights</h3>
-                                <ul id="cd-subjects" class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-700 font-medium"></ul>
-                            </div>
-
-                            <div>
-                                <h3 class="text-lg font-bold text-navy-900 border-b border-slate-200 pb-2">Career Opportunities</h3>
-                                <p id="cd-careers" class="text-slate-600 text-xs sm:text-sm mt-3 leading-relaxed"></p>
-                            </div>
-                        </div>
-
-                        <!-- Sidebar Summary Box -->
-                        <div class="lg:col-span-4 bg-slate-50 p-6 rounded-xl border border-slate-200 h-fit space-y-4">
-                            <h4 class="font-bold text-navy-900 text-sm uppercase tracking-wider border-b border-slate-200 pb-2">Program Quick Info</h4>
-                            
-                            <div class="space-y-2 text-xs">
-                                <div><span class="text-slate-500 block">Duration:</span> <strong id="cd-duration" class="text-navy-900">3 Years (6 Semesters)</strong></div>
-                                <div><span class="text-slate-500 block">Affiliation:</span> <strong class="text-navy-900">University of Mumbai</strong></div>
-                                <div><span class="text-slate-500 block">Eligibility:</span> <strong id="cd-eligibility" class="text-navy-900">10+2 HSC Examination</strong></div>
-                            </div>
-
-                            <button onclick="openModal('admissionModal')" class="w-full bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold py-3 rounded-lg text-xs transition uppercase tracking-wider shadow">
-                                Apply For Admission
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
         </div>
 
         <!-- ==================== VIEW 3: ABOUT US LEADERSHIP VIEWS (VERBATIM COPIES) ==================== -->
@@ -1695,60 +1631,86 @@
                     </p>
                 </div>
 
-                <!-- Leadership Quick Bar -->
+                <!-- Leadership Quick Bar (Bigger Portraits) -->
                 <div class="mb-10">
                     <h3 class="text-lg font-extrabold text-navy-900 font-serif mb-4 flex items-center gap-2">
                         <i class="fa-solid fa-crown text-gold-600"></i> College Leadership
                     </h3>
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                        <div onclick="showAboutSection('chairman')" class="bg-white p-4 rounded-xl border border-slate-200 shadow-xs hover:shadow-md transition cursor-pointer flex items-center gap-4">
-                            <img src="https://github.com/user-attachments/assets/bfd2410a-0c67-43ae-951e-3287349a37f4" alt="Suresh Gupta" class="w-16 h-16 rounded-full object-cover object-top border-2 border-gold-400 shrink-0">
-                            <div>
-                                <h4 class="font-extrabold text-navy-900 text-base">Suresh Gupta</h4>
-                                <p class="text-xs font-bold text-gold-600 uppercase">Chairman</p>
-                                <span class="text-[11px] text-slate-500 mt-1 inline-block">Read Message →</span>
+                        <div onclick="showAboutSection('chairman')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden cursor-pointer group">
+                            <div class="h-64 bg-slate-200 relative overflow-hidden">
+                                <img src="https://github.com/user-attachments/assets/bfd2410a-0c67-43ae-951e-3287349a37f4" alt="Suresh Gupta" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-transparent"></div>
+                                <div class="absolute bottom-3 left-4 right-4 text-white">
+                                    <h4 class="font-extrabold text-lg">Suresh Gupta</h4>
+                                    <p class="text-xs font-bold text-gold-400 uppercase tracking-wider">Chairman</p>
+                                </div>
+                            </div>
+                            <div class="px-5 py-3 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Read Chairman's Message</span>
+                                <span class="text-gold-600">→</span>
                             </div>
                         </div>
-                        <div onclick="showAboutSection('secretary')" class="bg-white p-4 rounded-xl border border-slate-200 shadow-xs hover:shadow-md transition cursor-pointer flex items-center gap-4">
-                            <img src="https://github.com/user-attachments/assets/58612c3b-6bab-488d-97e7-468042fc9735" alt="Dr. Keshav Badaya" class="w-16 h-16 rounded-full object-cover object-top border-2 border-gold-400 shrink-0">
-                            <div>
-                                <h4 class="font-extrabold text-navy-900 text-base">Dr. Keshav Badaya</h4>
-                                <p class="text-xs font-bold text-gold-600 uppercase">Honorable Secretary</p>
-                                <span class="text-[11px] text-slate-500 mt-1 inline-block">Read Message →</span>
+                        <div onclick="showAboutSection('secretary')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden cursor-pointer group">
+                            <div class="h-64 bg-slate-200 relative overflow-hidden">
+                                <img src="https://github.com/user-attachments/assets/58612c3b-6bab-488d-97e7-468042fc9735" alt="Dr. Keshav Badaya" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-transparent"></div>
+                                <div class="absolute bottom-3 left-4 right-4 text-white">
+                                    <h4 class="font-extrabold text-lg">Dr. Keshav Badaya</h4>
+                                    <p class="text-xs font-bold text-gold-400 uppercase tracking-wider">Honorable Secretary</p>
+                                </div>
+                            </div>
+                            <div class="px-5 py-3 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Read Secretary's Message</span>
+                                <span class="text-gold-600">→</span>
                             </div>
                         </div>
-                        <div onclick="showAboutSection('director')" class="bg-white p-4 rounded-xl border border-slate-200 shadow-xs hover:shadow-md transition cursor-pointer flex items-center gap-4">
-                            <img src="https://github.com/user-attachments/assets/e9c2623f-67d1-42de-abd0-6ca1fe10f183" alt="Mr. Ojas Badaya" class="w-16 h-16 rounded-full object-cover object-top border-2 border-gold-400 shrink-0">
-                            <div>
-                                <h4 class="font-extrabold text-navy-900 text-base">Mr. Ojas Badaya</h4>
-                                <p class="text-xs font-bold text-gold-600 uppercase">Director</p>
-                                <span class="text-[11px] text-slate-500 mt-1 inline-block">Read Message →</span>
+                        <div onclick="showAboutSection('director')" class="bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition overflow-hidden cursor-pointer group">
+                            <div class="h-64 bg-slate-200 relative overflow-hidden">
+                                <img src="https://github.com/user-attachments/assets/e9c2623f-67d1-42de-abd0-6ca1fe10f183" alt="Mr. Ojas Badaya" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-transparent to-transparent"></div>
+                                <div class="absolute bottom-3 left-4 right-4 text-white">
+                                    <h4 class="font-extrabold text-lg">Mr. Ojas Badaya</h4>
+                                    <p class="text-xs font-bold text-gold-400 uppercase tracking-wider">Director</p>
+                                </div>
+                            </div>
+                            <div class="px-5 py-3 flex items-center justify-between text-xs font-bold text-navy-900">
+                                <span>Read Director's Message</span>
+                                <span class="text-gold-600">→</span>
                             </div>
                         </div>
                     </div>
+                </div>
+
+                <!-- Separate Principal Section (Below Leadership Messages) -->
+                <div class="mb-10">
+                    <h3 class="text-lg font-extrabold text-navy-900 font-serif mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-award text-gold-600"></i> Incharge Principal (I/c)
+                    </h3>
+                    <div id="principal-feature-card" class="bg-white rounded-2xl border-2 border-gold-400/70 shadow-md overflow-hidden max-w-4xl"></div>
                 </div>
 
                 <!-- Filter Tabs -->
                 <div class="flex flex-wrap items-center justify-between gap-4 mb-6 border-b border-slate-200 pb-4">
                     <div class="flex flex-wrap gap-2">
                         <button onclick="filterFacultyCards('all')" id="tab-faculty-all" class="faculty-filter-btn bg-navy-900 text-white px-4 py-2 rounded-lg text-xs font-bold transition shadow-xs">
-                            All Members (21)
+                            All Staff (23)
                         </button>
                         <button onclick="filterFacultyCards('teaching')" id="tab-faculty-teaching" class="faculty-filter-btn bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 px-4 py-2 rounded-lg text-xs font-bold transition">
-                            Principal, HODs & Teachers (18)
+                            HODs &amp; Teaching Faculty (19)
                         </button>
                         <button onclick="filterFacultyCards('non-teaching')" id="tab-faculty-non-teaching" class="faculty-filter-btn bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 px-4 py-2 rounded-lg text-xs font-bold transition">
-                            Non-Teaching Staff (3)
+                            Non-Teaching Staff (4)
                         </button>
                     </div>
-                    <span class="text-xs font-semibold text-slate-500">Showing <strong id="faculty-visible-count" class="text-navy-900">21</strong> Profiles</span>
+                    <span class="text-xs font-semibold text-slate-500">Showing <strong id="faculty-visible-count" class="text-navy-900">23</strong> Profiles</span>
                 </div>
 
                 <!-- Teaching Faculty Section -->
                 <div id="section-teaching-faculty" class="mb-12">
                     <h3 class="text-xl font-extrabold text-navy-900 font-serif mb-5 flex items-center gap-2">
                         <span class="w-8 h-8 rounded-lg bg-navy-900 text-gold-400 flex items-center justify-center text-sm"><i class="fa-solid fa-chalkboard-user"></i></span>
-                        Principal, Heads of Department and Teaching Faculty (18 Members)
+                        Heads of Department and Teaching Faculty (19 Members)
                     </h3>
                     <div id="teaching-faculty-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
                 </div>
@@ -1757,9 +1719,9 @@
                 <div id="section-non-teaching-staff">
                     <h3 class="text-xl font-extrabold text-navy-900 font-serif mb-5 flex items-center gap-2">
                         <span class="w-8 h-8 rounded-lg bg-gold-500 text-navy-950 flex items-center justify-center text-sm"><i class="fa-solid fa-user-tie"></i></span>
-                        Non-Teaching and Administrative Staff (3 Members)
+                        Non-Teaching and Administrative Staff (4 Members)
                     </h3>
-                    <div id="non-teaching-staff-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+                    <div id="non-teaching-staff-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
                 </div>
             </div>
         </div>
@@ -4512,19 +4474,20 @@
         }
 
         // Principal, HODs, Teaching Faculty & Non-Teaching Staff Directory Data
+        const principalData = {
+            category: 'principal',
+            roleBadge: 'I/c Principal',
+            name: 'Prof. Dr. Sujata Yadav',
+            designation: 'Incharge Principal (I/c) • Dept. of Commerce',
+            specialization: 'Marketing',
+            qualification: 'M.Com., B.Ed., MBA (Marketing), Ph.D. (Commerce)',
+            experience: '23 Years Teaching',
+            photo: 'https://github.com/user-attachments/assets/2e41fb43-0aba-4146-8cfd-2507b063c60f',
+            imgFit: 'object-cover object-top'
+        };
+
         const facultyStaffData = [
-            // Incharge Principal & Heads of Department
-            {
-                category: 'teaching',
-                roleBadge: 'I/c Principal',
-                name: 'Prof. Dr. Sujata Yadav',
-                designation: 'Incharge Principal (I/c) • Dept. of Commerce',
-                specialization: 'Marketing',
-                qualification: 'M.Com., B.Ed., MBA (Marketing), Ph.D. (Commerce)',
-                experience: '23 Years Teaching',
-                photo: 'https://github.com/user-attachments/assets/2e41fb43-0aba-4146-8cfd-2507b063c60f',
-                imgFit: 'object-cover object-top'
-            },
+            // Heads of Department
             {
                 category: 'teaching',
                 roleBadge: 'Head of Department',
@@ -4577,7 +4540,7 @@
                 specialization: 'AI, ML, DL',
                 qualification: 'M.Sc. CS, B.Sc. CS',
                 experience: '1 Year Teaching | 1.6 Years Industry',
-                photo: 'https://github.com/user-attachments/assets/5e74d758-9ba6-44e1-a0af-d0775f51802d',
+                photo: 'https://github.com/user-attachments/assets/3b46c4a7-fea0-477e-a032-448f49fb0edf',
                 imgFit: 'object-cover object-top'
             },
             {
@@ -4684,10 +4647,10 @@
                 roleBadge: 'Teacher',
                 name: 'Prof. Manoj Thakur',
                 designation: 'Assistant Professor • Management',
-                specialization: 'Marketing Management',
+                specialization: 'Marketing, HRM',
                 qualification: 'B.Com., MBA',
-                experience: '10 Years Teaching | 20 Years Industry',
-                photo: 'https://github.com/user-attachments/assets/c64de0b7-47b7-44bc-9f48-91d779ff0f18',
+                experience: '20 Years Experience',
+                photo: 'https://github.com/user-attachments/assets/8ab2159a-3461-422b-bee2-4aef62049a78',
                 imgFit: 'object-cover object-top'
             },
             {
@@ -4712,18 +4675,40 @@
                 photo: 'https://github.com/user-attachments/assets/02c222b3-1636-46fc-9b10-393049438b8b',
                 imgFit: 'object-cover object-top'
             },
+            {
+                category: 'teaching',
+                roleBadge: 'Teacher',
+                name: 'Prof. Janhavi Masekar',
+                designation: 'Assistant Professor • Economics',
+                specialization: 'Business Economics, International Economics',
+                qualification: 'M.A. (Economics)',
+                experience: 'Teaching Faculty',
+                photo: 'https://github.com/user-attachments/assets/7c780b36-90d6-41d6-acf8-5891a7e1819f',
+                imgFit: 'object-cover object-top'
+            },
+            {
+                category: 'teaching',
+                roleBadge: 'Teacher',
+                name: 'Prof. Jayesh Sawant',
+                designation: 'Assistant Professor • Management',
+                specialization: 'Marketing',
+                qualification: 'MMS, UGC NET',
+                experience: '2 Years Teaching',
+                photo: 'https://github.com/user-attachments/assets/1d5a41e5-66a3-458b-af07-a727b51bb59c',
+                imgFit: 'object-cover object-top'
+            },
 
             // Non-Teaching Staff
             {
                 category: 'non-teaching',
-                roleBadge: 'Lab In Charge',
-                name: 'Gaurav Maru',
-                designation: 'Lab In Charge • ACS',
-                specialization: 'Web Development and IT Lab Operations',
-                qualification: 'B.Com.',
-                experience: 'Technical Lab Management',
-                photo: 'https://github.com/user-attachments/assets/d7e3a994-aba1-4ec8-a7c3-510f2a6d6e57',
-                imgFit: 'object-cover object-top'
+                roleBadge: 'Admin Office Staff',
+                name: 'Sneha Gill',
+                designation: 'Admin Office Staff • Administration',
+                specialization: 'Student Records and Office Coordination',
+                qualification: 'Graduate in Administration',
+                experience: 'College Office Administration',
+                photo: 'https://github.com/user-attachments/assets/481a07d3-aaf4-4342-b961-0020582e20a3',
+                imgFit: 'object-cover object-[center_15%]'
             },
             {
                 category: 'non-teaching',
@@ -4738,23 +4723,29 @@
             },
             {
                 category: 'non-teaching',
-                roleBadge: 'Admin Office Staff',
-                name: 'Sneha Gill',
-                designation: 'Admin Office Staff • Administration',
-                specialization: 'Student Records and Office Coordination',
-                qualification: 'Graduate in Administration',
-                experience: 'College Office Administration',
-                photo: 'https://github.com/user-attachments/assets/481a07d3-aaf4-4342-b961-0020582e20a3',
-                imgFit: 'object-cover object-[center_15%]'
+                roleBadge: 'Lab In Charge',
+                name: 'Gaurav Maru',
+                designation: 'Lab In Charge • ACS',
+                specialization: 'Web Development and IT Lab Operations',
+                qualification: 'B.Com.',
+                experience: 'Technical Lab Management',
+                photo: 'https://github.com/user-attachments/assets/2d955118-a511-4e5a-b2f1-5b07bb88c775',
+                imgFit: 'object-cover object-top'
+            },
+            {
+                category: 'non-teaching',
+                roleBadge: 'Lab / Non-Teaching Staff',
+                name: 'Prof. Swapnali Patil',
+                designation: 'Non-Teaching Staff • Science Laboratory',
+                specialization: 'Analytical Chemistry',
+                qualification: 'M.Sc.',
+                experience: '4.2 Years',
+                photo: 'https://github.com/user-attachments/assets/32546e10-4e45-4e3b-91ee-d91a3857e9e2',
+                imgFit: 'object-cover object-top'
             }
         ];
 
         function createFacultyCardHTML(member) {
-            const isTeaching = member.category === 'teaching';
-            const badgeClass = isTeaching
-                ? 'bg-navy-50 text-navy-900 border-navy-200'
-                : 'bg-amber-50 text-amber-800 border-amber-200';
-            const badgeLabel = member.roleBadge || (isTeaching ? 'Teaching Faculty' : 'Non-Teaching Staff');
             const imgFitClass = member.imgFit || 'object-cover object-top';
 
             return `
@@ -4762,11 +4753,6 @@
                     <div>
                         <div class="h-72 bg-gradient-to-b from-slate-100 to-slate-200 relative overflow-hidden">
                             <img src="${member.photo}" alt="${member.name}" onerror="this.src='https://placehold.co/400x480/062356/fbbf24?text=${encodeURIComponent(member.name)}'" class="w-full h-full ${imgFitClass} group-hover:scale-105 transition duration-500">
-                            <div class="absolute top-3 left-3">
-                                <span class="text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full border ${badgeClass} shadow-2xs">
-                                    ${badgeLabel}
-                                </span>
-                            </div>
                         </div>
                         <div class="p-5">
                             <h4 class="font-extrabold text-navy-900 text-base leading-snug">${member.name}</h4>
@@ -4802,6 +4788,40 @@
         }
 
         function renderFacultyDirectory() {
+            const principalCard = document.getElementById('principal-feature-card');
+            if (principalCard) {
+                principalCard.innerHTML = `
+                    <div class="grid grid-cols-1 md:grid-cols-12 items-center">
+                        <div class="md:col-span-4 h-72 md:h-80 bg-slate-100 relative overflow-hidden">
+                            <img src="${principalData.photo}" alt="${principalData.name}" onerror="this.src='https://placehold.co/400x480/062356/fbbf24?text=SY'" class="w-full h-full ${principalData.imgFit}">
+                            <span class="absolute top-3 left-3 bg-gold-500 text-navy-950 text-[10px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full shadow">
+                                ${principalData.roleBadge}
+                            </span>
+                        </div>
+                        <div class="md:col-span-8 p-6 sm:p-8 space-y-4">
+                            <div>
+                                <h4 class="text-2xl font-extrabold text-navy-900 font-serif">${principalData.name}</h4>
+                                <p class="text-sm font-bold text-gold-600 mt-1">${principalData.designation}</p>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs pt-2 border-t border-slate-100">
+                                <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                                    <span class="text-slate-400 font-bold uppercase text-[10px] block">Qualification</span>
+                                    <span class="text-navy-900 font-bold mt-0.5 block">${principalData.qualification}</span>
+                                </div>
+                                <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                                    <span class="text-slate-400 font-bold uppercase text-[10px] block">Experience</span>
+                                    <span class="text-navy-900 font-bold mt-0.5 block">${principalData.experience}</span>
+                                </div>
+                                <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                                    <span class="text-slate-400 font-bold uppercase text-[10px] block">Specialization</span>
+                                    <span class="text-navy-900 font-bold mt-0.5 block">${principalData.specialization}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
             const teachingGrid = document.getElementById('teaching-faculty-grid');
             const nonTeachingGrid = document.getElementById('non-teaching-staff-grid');
             if (!teachingGrid || !nonTeachingGrid) return;
@@ -4829,15 +4849,15 @@
             if (filterType === 'all') {
                 teachingSec.classList.remove('hidden');
                 nonTeachingSec.classList.remove('hidden');
-                countEl.innerText = '21';
+                countEl.innerText = '23';
             } else if (filterType === 'teaching') {
                 teachingSec.classList.remove('hidden');
                 nonTeachingSec.classList.add('hidden');
-                countEl.innerText = '18';
+                countEl.innerText = '19';
             } else if (filterType === 'non-teaching') {
                 teachingSec.classList.add('hidden');
                 nonTeachingSec.classList.remove('hidden');
-                countEl.innerText = '3';
+                countEl.innerText = '4';
             }
         }
 
@@ -5978,7 +5998,7 @@
                     </div>
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 text-xs">
                         <div class="bg-white/10 rounded-xl p-3.5 border border-white/10 flex items-start gap-3.5">
-                            <img src="https://github.com/user-attachments/assets/3bc69014-5317-4a8a-98b1-e0d72ceb2a68" alt="Prof. Shivam Shukla" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=SS'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow shrink-0">
+                            <img src="https://github.com/user-attachments/assets/3b46c4a7-fea0-477e-a032-448f49fb0edf" alt="Prof. Vikram Pandey" onerror="this.src='https://placehold.co/120x120/062356/fbbf24?text=VP'" class="w-14 h-14 rounded-full object-cover object-top border-2 border-gold-400 shadow shrink-0">
                             <div class="min-w-0 flex-1">
                                 <span class="text-[10px] uppercase tracking-wider text-gold-400 font-bold block">Faculty Coordinator</span>
                                 <p class="font-extrabold text-white text-sm">Prof. Shivam Shukla</p>
@@ -7615,11 +7635,11 @@
                 }
                 if (dotEl) {
                     if (i === currentHeroSlideIndex) {
-                        dotEl.className = 'w-4 h-4 rounded-full border-2 border-gold-400 bg-white flex items-center justify-center transition-all scale-110';
+                        dotEl.className = 'w-4 h-4 rounded-full border-2 border-navy-900 bg-white flex items-center justify-center transition-all scale-110';
                         dotEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-navy-900"></span>';
                     } else {
-                        dotEl.className = 'w-4 h-4 rounded-full border-2 border-white/50 bg-transparent hover:border-white flex items-center justify-center transition-all';
-                        dotEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-white/60"></span>';
+                        dotEl.className = 'w-4 h-4 rounded-full border-2 border-navy-900/50 bg-transparent hover:border-navy-900 flex items-center justify-center transition-all';
+                        dotEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-navy-900/60"></span>';
                     }
                 }
             }
